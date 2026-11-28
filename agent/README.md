@@ -2,7 +2,7 @@
 
 Account: eggu\_
 Updated: 2026-11-28 15:44:36 KST
-Data status: Fresh
+Data status: Stale
 
 ## Available documents
 
