@@ -2,7 +2,7 @@
 
 ID: steam-220
 Platform: Steam
-Updated: 2026-11-28 15:44:36 KST
+Updated: 2026-12-09 14:42:09 KST
 
 Progress: 6/69 (9%)
 Platinum: N/A

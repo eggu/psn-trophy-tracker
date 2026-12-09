@@ -1,8 +1,8 @@
 # Trophy & Achievement Tracker — Agent View
 
 Account: eggu\_
-Updated: 2026-11-28 15:44:36 KST
-Data status: Stale
+Updated: 2026-12-09 14:42:09 KST
+Data status: Fresh
 
 ## Available documents
 

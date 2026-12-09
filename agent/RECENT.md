@@ -1,9 +1,33 @@
 # Recent Trophies
 
-Updated: 2026-11-28 15:44:36 KST
+Updated: 2026-12-09 14:42:09 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-09 01:57:22 KST | Resident Evil Revelations | The Queen Zenobia | Achievement |
+| 2026-12-09 01:56:03 KST | Resident Evil Revelations | A Packaged Deal | Achievement |
+| 2026-12-09 01:22:18 KST | Resident Evil 5 | There's no "I" in Team | Achievement |
+| 2026-12-08 21:25:08 KST | Resident Evil 5 | It's All About the Points | Achievement |
+| 2026-12-08 16:16:57 KST | Resident Evil 6 | After Her\! | Achievement |
+| 2026-12-08 13:55:40 KST | Resident Evil 6 | J'avo Genocide | Achievement |
+| 2026-12-08 04:32:07 KST | Resident Evil Revelations 2 | 뭐 좋은 아이템 나왔나? | Achievement |
+| 2026-12-08 04:30:16 KST | Resident Evil Revelations 2 | 악을 레이드하는 자 | Achievement |
+| 2026-12-04 03:19:14 KST | Resident Evil Revelations | On Your Way | Achievement |
+| 2026-12-04 02:52:50 KST | Resident Evil Revelations | Bonus Enthusiast | Achievement |
+| 2026-12-04 02:25:54 KST | Resident Evil Revelations | Legendary Find | Achievement |
+| 2026-12-04 02:25:38 KST | Resident Evil Revelations | Three is the Magic Number | Achievement |
+| 2026-12-04 02:25:34 KST | Resident Evil Revelations | The Unbroken Thread | Achievement |
+| 2026-12-04 00:59:50 KST | Resident Evil Revelations | Get Us Out of Here\! | Achievement |
+| 2026-12-03 23:00:47 KST | Resident Evil Revelations | Traces of Tragedy | Achievement |
+| 2026-12-03 22:00:28 KST | Resident Evil Revelations | Die Another Day | Achievement |
+| 2026-12-03 18:10:59 KST | Resident Evil Revelations | We'll Find You, Jill | Achievement |
+| 2026-12-03 17:55:00 KST | Resident Evil Revelations | Dodge Master | Achievement |
+| 2026-12-03 12:34:55 KST | Resident Evil Revelations | B.O.W. Hunter | Achievement |
+| 2026-12-02 12:54:06 KST | Resident Evil 6 | Mad Skillz | Achievement |
+| 2026-12-02 12:16:51 KST | Resident Evil 6 | Tragedy in Europe | Achievement |
+| 2026-12-02 02:28:18 KST | Resident Evil 6 | Give a Little Push | Achievement |
+| 2026-12-02 02:21:48 KST | Resident Evil 6 | Lifesaver | Achievement |
+| 2026-11-29 01:34:31 KST | Resident Evil 6 | Rescue the Hostages | Achievement |
 | 2026-11-26 23:03:36 KST | Resident Evil 6 | Finish What You Start | Achievement |
 | 2026-11-26 22:50:38 KST | Resident Evil 6 | They're ACTION Figures\! | Achievement |
 | 2026-11-25 23:49:29 KST | Resident Evil 6 | The Trouble with Women | Achievement |
@@ -30,27 +54,3 @@ Updated: 2026-11-28 15:44:36 KST
 | 2026-11-17 18:28:39 KST | Resident Evil 5 | Stop, Drop, & Roll | Achievement |
 | 2026-11-17 17:51:17 KST | Resident Evil 5 | Take It to the Max | Achievement |
 | 2026-11-17 17:42:29 KST | Resident Evil 5 | Let's Get This Party Started\! | Achievement |
-| 2026-11-17 17:37:49 KST | Resident Evil 5 | All Dressed Up | Achievement |
-| 2026-11-17 17:23:01 KST | Resident Evil 5 | Badge of Honor | Achievement |
-| 2026-11-17 17:11:40 KST | Resident Evil 5 | It's Just a Bad Dream\! | Achievement |
-| 2026-11-17 16:14:50 KST | Resident Evil 5 | Must've Got Lost | Achievement |
-| 2026-11-16 21:18:54 KST | Resident Evil 5 | Masters of Removing | Achievement |
-| 2026-11-16 20:18:59 KST | Resident Evil 5 | Completed Chapter 6 - 3 | Achievement |
-| 2026-11-16 20:18:59 KST | Resident Evil 5 | Recruit | Achievement |
-| 2026-11-16 20:18:59 KST | Resident Evil 5 | Soldier | Achievement |
-| 2026-11-16 19:13:35 KST | Resident Evil 5 | Completed Chapter 6 - 2 | Achievement |
-| 2026-11-16 18:35:40 KST | Resident Evil 5 | Completed Chapter 6 - 1 | Achievement |
-| 2026-11-16 03:27:13 KST | Resident Evil 5 | Completed Chapter 5 - 3 | Achievement |
-| 2026-11-16 02:10:20 KST | Resident Evil 5 | Completed Chapter 5 - 2 | Achievement |
-| 2026-11-16 01:10:55 KST | Resident Evil 5 | Completed Chapter 5 - 1 | Achievement |
-| 2026-11-15 16:24:14 KST | Resident Evil 5 | Completed Chapter 4 - 2 | Achievement |
-| 2026-11-15 15:23:07 KST | Resident Evil 5 | Completed Chapter 4 - 1 | Achievement |
-| 2026-11-15 06:03:03 KST | Resident Evil 5 | Lifeguard | Achievement |
-| 2026-11-15 02:43:53 KST | Resident Evil 5 | Completed Chapter 3 - 3 | Achievement |
-| 2026-11-14 18:03:10 KST | Resident Evil 5 | Completed Chapter 3 - 2 | Achievement |
-| 2026-11-14 12:51:19 KST | Resident Evil 5 | A Friend in Need | Achievement |
-| 2026-11-14 04:58:35 KST | Resident Evil 6 | Money Talks | Achievement |
-| 2026-11-14 01:50:08 KST | Resident Evil 5 | Completed Chapter 3 - 1 | Achievement |
-| 2026-11-13 21:54:50 KST | Resident Evil 5 | Completed Chapter 2 - 3 | Achievement |
-| 2026-11-13 21:28:48 KST | Resident Evil 5 | Completed Chapter 2 - 2 | Achievement |
-| 2026-11-13 21:19:32 KST | Resident Evil 5 | Exploding Heads | Achievement |

@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-11-28 15:44:36 KST
+Updated: 2026-12-09 14:42:09 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -209,7 +209,7 @@ Dates: KST. Detail: games/{id}.md
 | Warhammer 40,000: Dawn of War II - Chaos Rising | steam-20570 | Steam | 0/73 (0%) | N/A | Unknown |
 | Shatter | steam-20820 | Steam | 0/30 (0%) | N/A | Unknown |
 | The Witcher 2: Assassins of Kings Enhanced Edition | steam-20920 | Steam | 0/52 (0%) | N/A | Unknown |
-| Resident Evil 5 | steam-21690 | Steam | 51/70 (73%) | N/A | 2026-11-24 |
+| Resident Evil 5 | steam-21690 | Steam | 53/70 (76%) | N/A | 2026-12-09 |
 | BRINK | steam-22350 | Steam | 9/43 (21%) | N/A | 2013-10-13 |
 | Fallout: New Vegas | steam-22380 | Steam | 22/75 (29%) | N/A | 2012-11-03 |
 | King's Bounty: The Legend | steam-25900 | Steam | 0/64 (0%) | N/A | Unknown |
@@ -350,11 +350,11 @@ Dates: KST. Detail: games/{id}.md
 | Hotline Miami | steam-219150 | Steam | 2/35 (6%) | N/A | 2013-07-12 |
 | Far Cry® 3 | steam-220240 | Steam | 0/44 (0%) | N/A | Unknown |
 | DmC Devil May Cry | steam-220440 | Steam | 24/58 (41%) | N/A | 2015-03-22 |
-| Resident Evil 6 | steam-221040 | Steam | 18/70 (26%) | N/A | 2026-11-26 |
+| Resident Evil 6 | steam-221040 | Steam | 25/70 (36%) | N/A | 2026-12-08 |
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 2/50 (4%) | N/A | 2016-04-24 |
+| Resident Evil Revelations | steam-222480 | Steam | 15/50 (30%) | N/A | 2026-12-09 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |
@@ -484,7 +484,7 @@ Dates: KST. Detail: games/{id}.md
 | Crimzon Clover  WORLD IGNITION | steam-285440 | Steam | 0/35 (0%) | N/A | Unknown |
 | Tabletop Simulator | steam-286160 | Steam | 1/26 (4%) | N/A | 2019-07-01 |
 | Metro 2033 Redux | steam-286690 | Steam | 0/49 (0%) | N/A | Unknown |
-| Resident Evil Revelations 2 | steam-287290 | Steam | 0/43 (0%) | N/A | Unknown |
+| Resident Evil Revelations 2 | steam-287290 | Steam | 2/43 (5%) | N/A | 2026-12-08 |
 | Metro: Last Light Redux | steam-287390 | Steam | 0/49 (0%) | N/A | Unknown |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | steam-287700 | Steam | 0/42 (0%) | N/A | Unknown |
 | Mini Metro | steam-287980 | Steam | 4/73 (5%) | N/A | 2021-08-22 |
@@ -810,13 +810,13 @@ Dates: KST. Detail: games/{id}.md
 | Unrailed\! | steam-1016920 | Steam | 0/53 (0%) | N/A | Unknown |
 | When the Darkness comes | steam-1021950 | Steam | 13/32 (41%) | N/A | 2019-03-07 |
 | Wingspan | steam-1054490 | Steam | 12/64 (19%) | N/A | 2024-01-13 |
-| Pixel Puzzles Traditional Jigsaw Puzzles | steam-1058200 | Steam | 0/1036 (0%) | N/A | Unknown |
+| Pixel Puzzles Traditional Jigsaw Puzzles | steam-1058200 | Steam | 0/1081 (0%) | N/A | Unknown |
 | Aeon's End | steam-1063580 | Steam | 4/33 (12%) | N/A | 2022-01-24 |
 | A Game of Thrones: The Board Game | steam-1075190 | Steam | 0/22 (0%) | N/A | Unknown |
 | 198X | steam-1086010 | Steam | 0/14 (0%) | N/A | Unknown |
 | The Bard's Tale IV: Director's Cut | steam-1091980 | Steam | 0/59 (0%) | N/A | Unknown |
-| Mini Motorways | steam-1127500 | Steam | 32/170 (19%) | N/A | 2021-09-11 |
-| Total War: WARHAMMER III | steam-1142710 | Steam | 0/138 (0%) | N/A | Unknown |
+| Mini Motorways | steam-1127500 | Steam | 32/175 (18%) | N/A | 2021-09-11 |
+| Total War: WARHAMMER III | steam-1142710 | Steam | 0/145 (0%) | N/A | Unknown |
 | Gas Station Simulator | steam-1149620 | Steam | 41/101 (41%) | N/A | 2021-11-27 |
 | MOLEK-SYNTEZ | steam-1168880 | Steam | 0/6 (0%) | N/A | Unknown |
 | Command & Conquer™ Remastered Collection | steam-1213210 | Steam | 3/33 (9%) | N/A | 2020-06-07 |

@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-11-28T06:44:36.796Z",
-    "lastSuccessfulSync": "2026-11-28T06:44:36.796Z",
+    "generatedAt": "2026-12-09T05:42:09.852Z",
+    "lastSuccessfulSync": "2026-12-09T05:42:09.852Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-11-28T06:36:23.375Z"
+    "lastSuccessfulSync": "2026-12-09T05:35:21.116Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3797,
-      "total": 38710
+      "earned": 3821,
+      "total": 38767
     },
     "games": {
       "total": 664,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-11-28T06:44:36.795Z"
+    "lastSuccessfulSync": "2026-12-09T05:42:09.852Z"
   },
   "games": [
     {
@@ -213183,14 +213183,14 @@
           "localized": {
             "ko-KR": {
               "name": "산업 재해",
-              "description": "스카이후크로 적 20명을 제거했습니다."
+              "description": "메인 캠페인에서 적 20명을 스카이후크로 제거했습니다."
             },
             "en-US": {
               "name": "Industrial Accident",
-              "description": "Killed 20 enemies with a Sky-Hook Execution."
+              "description": "In the Main Campaign, killed 20 enemies with a Sky-Hook Execution."
             }
           },
-          "description": "Killed 20 enemies with a Sky-Hook Execution.",
+          "description": "In the Main Campaign, killed 20 enemies with a Sky-Hook Execution.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213204,14 +213204,14 @@
           "localized": {
             "ko-KR": {
               "name": "공중 암살",
-              "description": "스카이라인 공격으로 적 20명을 제거했습니다."
+              "description": "메인 캠페인에서 적 20명을 스카이라인 공격으로 제거했습니다."
             },
             "en-US": {
               "name": "Aerial Assassin",
-              "description": "Killed 20 enemies with a Sky-Line Strike."
+              "description": "In the Main Campaign, killed 20 enemies with a Sky-Line Strike."
             }
           },
-          "description": "Killed 20 enemies with a Sky-Line Strike.",
+          "description": "In the Main Campaign, killed 20 enemies with a Sky-Line Strike.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213225,14 +213225,14 @@
           "localized": {
             "ko-KR": {
               "name": "진정한 권총",
-              "description": "브로드사이더 권총으로 적 25명을 제거했습니다."
+              "description": "메인 캠페인에서 브로드사이드 피스톨로 적 20명을 제거했습니다."
             },
             "en-US": {
               "name": "A Real Pistol",
-              "description": "Killed 25 enemies with the Broadsider Pistol."
+              "description": "In the Main Campaign, killed 25 enemies with a Broadsider Pistol."
             }
           },
-          "description": "Killed 25 enemies with the Broadsider Pistol.",
+          "description": "In the Main Campaign, killed 25 enemies with a Broadsider Pistol.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213246,14 +213246,14 @@
           "localized": {
             "ko-KR": {
               "name": "격렬한 응답",
-              "description": "건국자 롤스턴 자동 기관총 또는 민중 연발총으로 적 150명을 제거했습니다."
+              "description": "메인 캠페인에서 건국자 트리플 R 기관총 또는 민중 연발총으로 적 150명을 제거했습니다."
             },
             "en-US": {
               "name": "Passionately Reciprocated",
-              "description": "Killed 150 enemies with the Founder Triple R Machine Gun or Vox Repeater."
+              "description": "In the Main Campaign, killed 150 enemies with a Founder Triple R Machine Gun or Vox Repeater."
             }
           },
-          "description": "Killed 150 enemies with the Founder Triple R Machine Gun or Vox Repeater.",
+          "description": "In the Main Campaign, killed 150 enemies with a Founder Triple R Machine Gun or Vox Repeater.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213267,14 +213267,14 @@
           "localized": {
             "ko-KR": {
               "name": "거리의 청소부",
-              "description": "건국자 차이나 브룸 산탄총 또는 민중 히터로 적 50명을 제거했습니다."
+              "description": "메인 캠페인에서 건국자 차이나 브룸 산탄총 또는 민중 히터로 적 50명을 제거했습니다."
             },
             "en-US": {
               "name": "Street Sweeper",
-              "description": "Killed 50 enemies with the Founder China Broom Shotgun or Vox Heater."
+              "description": "In the Main Campaign, killed 50 enemies with the FounderChina Broom Shotgun or Vox Heater."
             }
           },
-          "description": "Killed 50 enemies with the Founder China Broom Shotgun or Vox Heater.",
+          "description": "In the Main Campaign, killed 50 enemies with the FounderChina Broom Shotgun or Vox Heater.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213288,14 +213288,14 @@
           "localized": {
             "ko-KR": {
               "name": "맹수 사냥꾼",
-              "description": "건국자 헌츠맨 카빈총 또는 민중 버스트건으로 적 100명을 제거했습니다."
+              "description": "메인 캠페인에서 적 100명을 건국자 헌츠맨 카빈총 또는 건국자 버스트건으로 제거했습니다."
             },
             "en-US": {
               "name": "Big Game Hunter",
-              "description": "Killed 100 enemies with the Founder Huntsman Carbine or Vox Burstgun."
+              "description": "In the Main Campaign, killed 100 enemies with the Founder Huntsman Carbine or Vox Burstgun."
             }
           },
-          "description": "Killed 100 enemies with the Founder Huntsman Carbine or Vox Burstgun.",
+          "description": "In the Main Campaign, killed 100 enemies with the Founder Huntsman Carbine or Vox Burstgun.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213309,14 +213309,14 @@
           "localized": {
             "ko-KR": {
               "name": "캐넌 사격",
-              "description": "패디웨커 손대포로 적 25명을 제거했습니다."
+              "description": "메인 캠페인에서 적 25명을 패디웨커 손대포로 제거했습니다."
             },
             "en-US": {
               "name": "Loose Cannon",
-              "description": "Killed 25 enemies with the Paddywhacker Hand Cannon."
+              "description": "In the Main Campaign, killed 25 enemies with the Paddywhacker Hand Cannon."
             }
           },
-          "description": "Killed 25 enemies with the Paddywhacker Hand Cannon.",
+          "description": "In the Main Campaign, killed 25 enemies with the Paddywhacker Hand Cannon.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213330,14 +213330,14 @@
           "localized": {
             "ko-KR": {
               "name": "어느 화창한 날...",
-              "description": "버드아이 저격 소총으로 적 30명을 제거했습니다."
+              "description": "메인 캠페인에서 적 30명을 버드아이 저격 소총으로 제거했습니다."
             },
             "en-US": {
               "name": "On a Clear Day...",
-              "description": "Killed 30 enemies with the Bird's Eye Sniper Rifle."
+              "description": "In the Main Campaign, killed 30 enemies with the Bird's Eye Sniper Rifle."
             }
           },
-          "description": "Killed 30 enemies with the Bird's Eye Sniper Rifle.",
+          "description": "In the Main Campaign, killed 30 enemies with the Bird's Eye Sniper Rifle.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213351,14 +213351,14 @@
           "localized": {
             "ko-KR": {
               "name": "작은 돼지",
-              "description": "건국자 피그 발리 건 또는 민중 불의 물결로 적 30명을 제거했습니다."
+              "description": "메인 캠페인에서 적 30명을 건국자 피그 발리 건 또는 민중 불의 물결로 제거했습니다."
             },
             "en-US": {
               "name": "Here Little Piggy",
-              "description": "Killed 30 enemies with the Founder Pig Volley Gun or Vox Hail Fire."
+              "description": "In the Main Campaign, killed 30 enemies with the Founder Pig Volley Gun or Vox Hail Fire."
             }
           },
-          "description": "Killed 30 enemies with the Founder Pig Volley Gun or Vox Hail Fire.",
+          "description": "In the Main Campaign, killed 30 enemies with the Founder Pig Volley Gun or Vox Hail Fire.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213372,14 +213372,14 @@
           "localized": {
             "ko-KR": {
               "name": "불꽃놀이의 달인",
-              "description": "반스토머 RPG로 적 20명을 제거했습니다."
+              "description": "메인 캠페인에서 적 20명을 반스토머 RPG로 제거했습니다."
             },
             "en-US": {
               "name": "Master of Pyrotechnics",
-              "description": "Killed 20 enemies with the Barnstormer RPG."
+              "description": "In the Main Campaign, killed 20 enemies with the Barnstormer RPG."
             }
           },
-          "description": "Killed 20 enemies with the Barnstormer RPG.",
+          "description": "In the Main Campaign, killed 20 enemies with the Barnstormer RPG.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213393,14 +213393,14 @@
           "localized": {
             "ko-KR": {
               "name": "맛을 더하는 양념",
-              "description": "페퍼밀 크랭크 건으로 적 30명을 제거했습니다."
+              "description": "메인 캠페인에서 적 30명을 페퍼밀 크랭크 건으로 제거했습니다."
             },
             "en-US": {
               "name": "Seasoned to Taste",
-              "description": "Killed 30 enemies with the Peppermill Crank Gun."
+              "description": "In the Main Campaign, killed 30 enemies with the Peppermill Crank Gun."
             }
           },
-          "description": "Killed 30 enemies with the Peppermill Crank Gun.",
+          "description": "In the Main Campaign, killed 30 enemies with the Peppermill Crank Gun.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213414,14 +213414,14 @@
           "localized": {
             "ko-KR": {
               "name": "다재다능",
-              "description": "적에게 8개의 활력을 모두 사용했습니다."
+              "description": "메인 캠페인에서 8개의 모든 활력을 적에게 사용했습니다."
             },
             "en-US": {
               "name": "Well Rounded",
-              "description": "Used all 8 Vigors against enemies."
+              "description": "In the Main Campaign, used all 8 Vigors against enemies."
             }
           },
-          "description": "Used all 8 Vigors against enemies.",
+          "description": "In the Main Campaign, used all 8 Vigors against enemies.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213435,14 +213435,14 @@
           "localized": {
             "ko-KR": {
               "name": "격렬한 상대",
-              "description": "활력으로 또는 활력 효과가 걸린 적 75명을 제거했습니다."
+              "description": "메인 캠페인에서 활력 또는 적이 영향을 받는 동안 적 75명을 제거했습니다."
             },
             "en-US": {
               "name": "Vigorous Opposition",
-              "description": "Killed 75 enemies either with a Vigor or while the enemy is under the effects of a Vigor."
+              "description": "In the Main Campaign, killed 75 enemies either with a Vigor or while the enemy is under the effects"
             }
           },
-          "description": "Killed 75 enemies either with a Vigor or while the enemy is under the effects of a Vigor.",
+          "description": "In the Main Campaign, killed 75 enemies either with a Vigor or while the enemy is under the effects",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213456,14 +213456,14 @@
           "localized": {
             "ko-KR": {
               "name": "더 많은 돈을 위해",
-              "description": "하나의 활력으로 3명의 적을 5번 잡았습니다."
+              "description": "메인 캠페인에서 하나의 활력으로 3명의 적을 5번 잡았습니다."
             },
             "en-US": {
               "name": "More for Your Money",
-              "description": "Lured 3 enemies into a single Vigor trap 5 times."
+              "description": "In the Main Campaign, lured 3 enemies into a single Vigor trap 5 times."
             }
           },
-          "description": "Lured 3 enemies into a single Vigor trap 5 times.",
+          "description": "In the Main Campaign, lured 3 enemies into a single Vigor trap 5 times.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213477,14 +213477,14 @@
           "localized": {
             "ko-KR": {
               "name": "결합 쇼크",
-              "description": "8개의 모든 활력 콤보에 성공했습니다."
+              "description": "메인 캠페인에서 8개의 모든 활력 콤보에 성공했습니다."
             },
             "en-US": {
               "name": "Combination Shock",
-              "description": "Performed all 8 of the Vigor combinations."
+              "description": "In the Main Campaign, performed all 8 of the Vigor combinations."
             }
           },
-          "description": "Performed all 8 of the Vigor combinations.",
+          "description": "In the Main Campaign, performed all 8 of the Vigor combinations.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213494,18 +213494,18 @@
         },
         {
           "id": "Achievement_30",
-          "name": "Mind Over Matter",
+          "name": "Mind over Matter",
           "localized": {
             "ko-KR": {
               "name": "정신력 문제",
-              "description": "조종당하는 기계로 적 20명을 제거했습니다."
+              "description": "메인 캠페인에서 적 20명을 조종당하는 기계로 제거했습니다."
             },
             "en-US": {
-              "name": "Mind Over Matter",
-              "description": "Killed 20 enemies using Possessed machines."
+              "name": "Mind over Matter",
+              "description": "In the Main Campaign, killed 20 enemies using Possessed machines."
             }
           },
-          "description": "Killed 20 enemies using Possessed machines.",
+          "description": "In the Main Campaign, killed 20 enemies using Possessed machines.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213519,14 +213519,14 @@
           "localized": {
             "ko-KR": {
               "name": "새로운 균열",
-              "description": "균열 30개를 열었습니다."
+              "description": "메인 캠페인에서 균열 30개를 열었습니다."
             },
             "en-US": {
               "name": "Tear 'em a New One",
-              "description": "Opened 30 Tears."
+              "description": "In the Main Campaign, opened 30 Tears."
             }
           },
-          "description": "Opened 30 Tears.",
+          "description": "In the Main Campaign, opened 30 Tears.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213540,14 +213540,14 @@
           "localized": {
             "ko-KR": {
               "name": "어색한 동반자",
-              "description": "균열을 통해 들어오는 아군을 이용하여 적 20명을 제거했습니다."
+              "description": "메인 캠페인에서 적 20명을 균열을 통해 들어오는 아군을 이용하여 제거했습니다."
             },
             "en-US": {
               "name": "Strange Bedfellows",
-              "description": "Killed 20 enemies using allies brought in through a Tear."
+              "description": "In the Main Campaign, killed 20 enemies using allies brought in through a Tear."
             }
           },
-          "description": "Killed 20 enemies using allies brought in through a Tear.",
+          "description": "In the Main Campaign, killed 20 enemies using allies brought in through a Tear.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213561,14 +213561,14 @@
           "localized": {
             "ko-KR": {
               "name": "하늘에서",
-              "description": "스카이라인을 타는 동안 적 30명을 제거했습니다."
+              "description": "메인 캠페인에서 적 30명을 스카이라인을 타는 동안 제거했습니다."
             },
             "en-US": {
               "name": "On the Fly",
-              "description": "Killed 30 enemies while riding a Sky-Line."
+              "description": "In the Main Campaign, killed 30 enemies while riding a Sky-Line."
             }
           },
-          "description": "Killed 30 enemies while riding a Sky-Line.",
+          "description": "In the Main Campaign, killed 30 enemies while riding a Sky-Line.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213578,18 +213578,18 @@
         },
         {
           "id": "Achievement_34",
-          "name": "Bolt From the Blue",
+          "name": "Bolt from the Blue",
           "localized": {
             "ko-KR": {
               "name": "청천벽력",
-              "description": "스카이라인을 타는 동안 적 5명을 헤드샷으로 제거했습니다."
+              "description": "메인 캠페인에서 적 5명을 스카이라인을 타는 동안 헤드샷으로 제거했습니다."
             },
             "en-US": {
-              "name": "Bolt From the Blue",
-              "description": "Killed 5 enemies with a headshot while riding a Sky-Line."
+              "name": "Bolt from the Blue",
+              "description": "In the Main Campaign, killed 5 enemies with a headshot while riding a Sky-Line."
             }
           },
-          "description": "Killed 5 enemies with a headshot while riding a Sky-Line.",
+          "description": "In the Main Campaign, killed 5 enemies with a headshot while riding a Sky-Line.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213603,14 +213603,14 @@
           "localized": {
             "ko-KR": {
               "name": "위험 수당",
-              "description": "주변의 위험 요소를 이용해 적 10명을 제거했습니다."
+              "description": "메인 캠페인에서 적 10명을 주변의 위험 요소를 이용해 제거했습니다."
             },
             "en-US": {
               "name": "Hazard Pay",
-              "description": "Killed 10 enemies by utilizing environmental hazards."
+              "description": "In the Main Campaign, killed 10 enemies by utilizing environmental hazards."
             }
           },
-          "description": "Killed 10 enemies by utilizing environmental hazards.",
+          "description": "In the Main Campaign, killed 10 enemies by utilizing environmental hazards.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213624,14 +213624,14 @@
           "localized": {
             "ko-KR": {
               "name": "즐거운 여행",
-              "description": "컬럼비아에서 적 20명을 살해해 제거했습니다."
+              "description": "메인 캠페인에서 적 20명을 컴럼비아에서 떨어뜨려 제거했습니다."
             },
             "en-US": {
               "name": "Bon Voyage",
-              "description": "Killed 20 enemies by knocking them off Columbia."
+              "description": "In the Main Campaign, killed 20 enemies by knocking them off Columbia."
             }
           },
-          "description": "Killed 20 enemies by knocking them off Columbia.",
+          "description": "In the Main Campaign, killed 20 enemies by knocking them off Columbia.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213645,14 +213645,14 @@
           "localized": {
             "ko-KR": {
               "name": "스키트 사격",
-              "description": "추락하는 적을 5명 제거했습니다."
+              "description": "메인 캠페인에서 추락하는 적 5명을 제거했습니다."
             },
             "en-US": {
               "name": "Skeet Shoot",
-              "description": "Killed 5 enemies while they are falling."
+              "description": "In the Main Campaign, killed 5 enemies while they are falling."
             }
           },
-          "description": "Killed 5 enemies while they are falling.",
+          "description": "In the Main Campaign, killed 5 enemies while they are falling.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213666,14 +213666,14 @@
           "localized": {
             "ko-KR": {
               "name": "잃어버린 주말",
-              "description": "취한 상태에서 적 5명을 제거했습니다."
+              "description": "메인 캠페인에서 적 5명을 취한 상태에서 제거했습니다."
             },
             "en-US": {
               "name": "Lost Weekend",
-              "description": "Killed 5 enemies while you are drunk."
+              "description": "In the Main Campaign, killed 5 enemies while you are drunk."
             }
           },
-          "description": "Killed 5 enemies while you are drunk.",
+          "description": "In the Main Campaign, killed 5 enemies while you are drunk.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213687,14 +213687,14 @@
           "localized": {
             "ko-KR": {
               "name": "다윗과 골리앗",
-              "description": "\"헤비급\" 적 20명을 제거했습니다."
+              "description": "메인 캠페인에서 헤비급 적 20명을 제거했습니다."
             },
             "en-US": {
               "name": "David & Goliath",
-              "description": "Killed 20 \"Heavy Hitter\" enemies."
+              "description": "In the Main Campaign, killed 20 \"Heavy Hitter\" enemies."
             }
           },
-          "description": "Killed 20 \"Heavy Hitter\" enemies.",
+          "description": "In the Main Campaign, killed 20 \"Heavy Hitter\" enemies.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213708,14 +213708,14 @@
           "localized": {
             "ko-KR": {
               "name": "하트브레이커",
-              "description": "핸디맨의 심장만 쏴서 죽였습니다."
+              "description": "메인 캠페인에서 핸디맨의 심장만을 쏴서 죽였습니다."
             },
             "en-US": {
               "name": "Heartbreaker",
-              "description": "Killed a Handyman by only shooting his heart."
+              "description": "In the Main Campaign, killed a Handyman by only shooting his heart."
             }
           },
-          "description": "Killed a Handyman by only shooting his heart.",
+          "description": "In the Main Campaign, killed a Handyman by only shooting his heart.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213729,14 +213729,14 @@
           "localized": {
             "ko-KR": {
               "name": "성공을 위한 의상",
-              "description": "4개의 모든 슬롯에 장비를 장착했습니다."
+              "description": "메인 캠페인에서 4개의 모든 슬롯에 장비를 장착했습니다."
             },
             "en-US": {
               "name": "Dress for Success",
-              "description": "Equipped a piece of Gear in all four slots."
+              "description": "In the Main Campaign, equipped a piece of Gear in all four slots."
             }
           },
-          "description": "Equipped a piece of Gear in all four slots.",
+          "description": "In the Main Campaign, equipped a piece of Gear in all four slots.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213750,14 +213750,14 @@
           "localized": {
             "ko-KR": {
               "name": "준비 완료",
-              "description": "무기와 활력 각각 하나씩을 완전히 업그레이드했습니다."
+              "description": "메인 캠페인에서 무기와 활력 각각 하나씩을 완전히 업그레이드했습니다."
             },
             "en-US": {
               "name": "Kitted Out",
-              "description": "Fully upgraded one weapon and one Vigor."
+              "description": "In the Main Campaign, fully upgraded one weapon and one Vigor."
             }
           },
-          "description": "Fully upgraded one weapon and one Vigor.",
+          "description": "In the Main Campaign, fully upgraded one weapon and one Vigor.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213771,14 +213771,14 @@
           "localized": {
             "ko-KR": {
               "name": "높은 기대치",
-              "description": "하나의 속성(체력, 실드 또는 소금)을 최고 수준으로 업그레이드했습니다."
+              "description": "메인 캠페인에서 하나의 속성(체력, 실드 또는 소금)을 최대 레벨로 업그레이드했습니다."
             },
             "en-US": {
               "name": "Raising the Bar",
-              "description": "Upgraded one attribute (Health, Shield, or Salts) to its maximum level."
+              "description": "In the Main Campaign, upgraded one attribute (Health, Shield, or Salts) to its maximum level."
             }
           },
-          "description": "Upgraded one attribute (Health, Shield, or Salts) to its maximum level.",
+          "description": "In the Main Campaign, upgraded one attribute (Health, Shield, or Salts) to its maximum level.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213792,14 +213792,14 @@
           "localized": {
             "ko-KR": {
               "name": "중요한 강화약",
-              "description": "1회의 싱글 게임에서 모든 강화약 업그레이드를 모았습니다."
+              "description": "메인 캠페인에서 1회의 게임으로 모든 강화약 업그레이드를 모았습니다."
             },
             "en-US": {
               "name": "Infused with Greatness",
-              "description": "Collected every Infusion upgrade in a single game."
+              "description": "In the Main Campaign, collected every Infusion upgrade in a single game."
             }
           },
-          "description": "Collected every Infusion upgrade in a single game.",
+          "description": "In the Main Campaign, collected every Infusion upgrade in a single game.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213813,14 +213813,14 @@
           "localized": {
             "ko-KR": {
               "name": "관광객",
-              "description": "게임에서 망원경과 활동 사진 영사기를 모두 사용했습니다."
+              "description": "메인 캠페인에서 게임 내의 망원경과 활동사진 영사기를 모두 사용했습니다."
             },
             "en-US": {
               "name": "Sightseer",
-              "description": "Used all telescopes and Kinetoscopes in the game."
+              "description": "In the Main Campaign, used all telescopes and Kinetoscopes in the game."
             }
           },
-          "description": "Used all telescopes and Kinetoscopes in the game.",
+          "description": "In the Main Campaign, used all telescopes and Kinetoscopes in the game.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213834,14 +213834,14 @@
           "localized": {
             "ko-KR": {
               "name": "악동 스타일",
-              "description": "엘리자베스가 자물쇠 30개를 땄습니다."
+              "description": "메인 캠페인에서 엘리자베스가 자물쇠 30개를 땄습니다."
             },
             "en-US": {
               "name": "The Roguish Type",
-              "description": "Used Elizabeth to pick 30 locks."
+              "description": "In the Main Campaign, used Elizabeth to pick 30 locks."
             }
           },
-          "description": "Used Elizabeth to pick 30 locks.",
+          "description": "In the Main Campaign, used Elizabeth to pick 30 locks.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213855,14 +213855,14 @@
           "localized": {
             "ko-KR": {
               "name": "엿듣는 사람",
-              "description": "녹음기를 모두 획득했습니다."
+              "description": "메인 캠페인에서 녹음기를 모두 획득했습니다."
             },
             "en-US": {
               "name": "Eavesdropper",
-              "description": "Collected every Voxophone."
+              "description": "In the Main Campaign, collected every Voxophone."
             }
           },
-          "description": "Collected every Voxophone.",
+          "description": "In the Main Campaign, collected every Voxophone.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213876,14 +213876,14 @@
           "localized": {
             "ko-KR": {
               "name": "엄청난 후원금",
-              "description": "컬럼비아의 자판기에 10,000달러를 썼습니다."
+              "description": "메인 캠페인에서 컬럼비아의 자판기에 10,000달러를 썼습니다."
             },
             "en-US": {
               "name": "Grand Largesse",
-              "description": "Spent $10,000 at the vending machines of Columbia."
+              "description": "In the Main Campaign, spent $10,000 at the vending machines of Columbia."
             }
           },
-          "description": "Spent $10,000 at the vending machines of Columbia.",
+          "description": "In the Main Campaign, spent $10,000 at the vending machines of Columbia.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213897,14 +213897,14 @@
           "localized": {
             "ko-KR": {
               "name": "쿠션 속 동전",
-              "description": "보관함 200개를 훔쳤습니다."
+              "description": "메인 캠페인에서 보관함 200개를 훔쳤습니다."
             },
             "en-US": {
               "name": "Coins in the Cushion",
-              "description": "Looted 200 containers."
+              "description": "In the Main Campaign, looted 200 containers."
             }
           },
-          "description": "Looted 200 containers.",
+          "description": "In the Main Campaign, looted 200 containers.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -213914,18 +213914,18 @@
         },
         {
           "id": "Achievement_50",
-          "name": "Scavenger Hunt",
+          "name": "Scavenger hunt",
           "localized": {
             "ko-KR": {
-              "name": "물건 찾기 게임",
-              "description": "1999 모드에서 자판기에서 아무것도 사지 않고 게임을 완료하십시오."
+              "name": "청소부 사냥",
+              "description": "자판기에서 아무것도 사지 않고 1999 모드로 메인 캠페인을 완료했습니다."
             },
             "en-US": {
-              "name": "Scavenger Hunt",
-              "description": "Complete the game in 1999 Mode without purchasing anything from a Dollar Bill vending machine."
+              "name": "Scavenger hunt",
+              "description": "Completed the Main Campaign in 1999 Mode without purchasing anything from a Dollar Bill machine."
             }
           },
-          "description": "Complete the game in 1999 Mode without purchasing anything from a Dollar Bill vending machine.",
+          "description": "Completed the Main Campaign in 1999 Mode without purchasing anything from a Dollar Bill machine.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -213956,14 +213956,14 @@
         },
         {
           "id": "ACHIEVEMENT_52",
-          "name": "Duke or Dimwit?",
+          "name": "Duke or Dimwit",
           "localized": {
             "ko-KR": {
               "name": "용감이냐 띨띨이냐?",
               "description": "용감이와 띨띨이 극장에서 모든 공세를 완료했습니다."
             },
             "en-US": {
-              "name": "Duke or Dimwit?",
+              "name": "Duke or Dimwit",
               "description": "Defeated all waves in Duke and Dimwit Theater."
             }
           },
@@ -214023,7 +214023,7 @@
           "localized": {
             "ko-KR": {
               "name": "박물관 큐레이터",
-              "description": "CitC에서 갤러리 아이템을 모두 잠금 해제했습니다."
+              "description": "구름 속 전투에서 갤러리 아이템을 모두 잠금 해제했습니다."
             },
             "en-US": {
               "name": "Museum Curator",
@@ -214044,7 +214044,7 @@
           "localized": {
             "ko-KR": {
               "name": "왕실 수위관",
-              "description": "CitC에서 모든 무기와 활력으로 한 번씩 적을 처치했습니다. (날뛰는 야생마는 제외)"
+              "description": "구름 속 전투에서 모든 무기와 활력으로 한 번씩 적을 처치했습니다. (날뛰는 야생마는 제외)"
             },
             "en-US": {
               "name": "Sergeant-at-Arms",
@@ -214065,7 +214065,7 @@
           "localized": {
             "ko-KR": {
               "name": "식은 죽 먹기",
-              "description": "CitC에서 역류로 적을 도시에서 날려버렸다가 구해낸 뒤 다시 날려버렸습니다."
+              "description": "구름 속 전투에서 역류로 적을 도시에서 날려버렸다가 구해낸 뒤 다시 날려버렸습니다."
             },
             "en-US": {
               "name": "Rope-a-Dope",
@@ -214086,7 +214086,7 @@
           "localized": {
             "ko-KR": {
               "name": "원투 펀치",
-              "description": "CitC에서 각기 다른 여덟 가지 활력 콤보로 적에게 치명타를 가했습니다."
+              "description": "구름 속 전투에서 각기 다른 여덟 가지 활력 콤보로 적에게 치명타를 가했습니다."
             },
             "en-US": {
               "name": "The Ol' One-Two",
@@ -214107,7 +214107,7 @@
           "localized": {
             "ko-KR": {
               "name": "미사일 방어 시스템",
-              "description": "CitC에서 공중에 로켓을 발사하여 스플래시 대미지로 적을 처치했습니다."
+              "description": "구름 속 전투에서 공중에 로켓을 발사하여 스플래시 대미지로 적을 처치했습니다."
             },
             "en-US": {
               "name": "Missile Defense System",
@@ -214128,7 +214128,7 @@
           "localized": {
             "ko-KR": {
               "name": "파란 리본 챔피언",
-              "description": "CitC에서 파란 리본 도전 과제를 모두 완료했습니다."
+              "description": "구름 속 전투에서 파란 리본 도전을 모두 완료했습니다."
             },
             "en-US": {
               "name": "Blue Ribbon Champ",
@@ -214296,14 +214296,14 @@
           "localized": {
             "ko-KR": {
               "name": "얼음 부수기",
-              "description": "올드맨 윈터로 얼린 적 5명을 파괴했습니다."
+              "description": "바다의 무덤 – 제1화에서 올드맨 윈터로 얼린 적 5명을 파괴했습니다."
             },
             "en-US": {
               "name": "Break the Ice",
-              "description": "Shattered 5 enemies who had been frozen with Old Man Winter."
+              "description": "Shattered 5 enemies who had been frozen with Old Man Winter in Burial at Sea - Episode 1."
             }
           },
-          "description": "Shattered 5 enemies who had been frozen with Old Man Winter.",
+          "description": "Shattered 5 enemies who had been frozen with Old Man Winter in Burial at Sea - Episode 1.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -214317,14 +214317,14 @@
           "localized": {
             "ko-KR": {
               "name": "눈뭉치 효과",
-              "description": "올드맨 윈터 함정 하나로 적 2명을 얼렸습니다."
+              "description": "바다의 무덤 – 제1화에서 올드맨 윈터 함정 하나로 적 2명을 얼렸습니다."
             },
             "en-US": {
               "name": "Snowball Effect",
-              "description": "Froze 2 enemies with the same Old Man Winter trap."
+              "description": "Froze 2 enemies with the same Old Man Winter trap in Burial at Sea - Episode 1."
             }
           },
-          "description": "Froze 2 enemies with the same Old Man Winter trap.",
+          "description": "Froze 2 enemies with the same Old Man Winter trap in Burial at Sea - Episode 1.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -214379,7 +214379,7 @@
           "name": "Mein Hair",
           "localized": {
             "ko-KR": {
-              "name": "나의 체모",
+              "name": "웨이브 머리",
               "description": ""
             },
             "en-US": {
@@ -214422,14 +214422,14 @@
           "localized": {
             "ko-KR": {
               "name": "모든 이야기",
-              "description": "바다의 무덤 – 에피소드 2에서 음성 일지를 모두 수집했습니다."
+              "description": "바다의 무덤 – 제2화에서 음성 일지와 녹음기를 모두 수집했습니다."
             },
             "en-US": {
               "name": "The Whole Story",
-              "description": "Collected all Audio Diaries and Voxophones in Burial at Sea - Episode 2. "
+              "description": "Collected all Audio Diaries and Voxophones in Burial at Sea - Episode 2."
             }
           },
-          "description": "Collected all Audio Diaries and Voxophones in Burial at Sea - Episode 2. ",
+          "description": "Collected all Audio Diaries and Voxophones in Burial at Sea - Episode 2.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -214489,10 +214489,10 @@
             },
             "en-US": {
               "name": "Twofer",
-              "description": "Knocked out two or more enemies using the same Gas Bolt. "
+              "description": "Knocked out two or more enemies using the same Gas Bolt."
             }
           },
-          "description": "Knocked out two or more enemies using the same Gas Bolt. ",
+          "description": "Knocked out two or more enemies using the same Gas Bolt.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -214506,14 +214506,14 @@
           "localized": {
             "ko-KR": {
               "name": "사서 고생하기",
-              "description": "바다의 무덤 – 에피소드 2에서 아이언사이드를 사용해 20발 이상의 탄약을 획득했습니다."
+              "description": "바다의 무덤 – 제2화에서 아이언사이드를 사용해 20발 이상의 탄약을 획득했습니다."
             },
             "en-US": {
               "name": "Glutton for Punishment",
-              "description": "Used Ironsides to collect 20 rounds of ammo or more in Burial at Sea - Episode 2. "
+              "description": "Used Ironsides to collect 20 rounds of ammo or more in Burial at Sea - Episode 2."
             }
           },
-          "description": "Used Ironsides to collect 20 rounds of ammo or more in Burial at Sea - Episode 2. ",
+          "description": "Used Ironsides to collect 20 rounds of ammo or more in Burial at Sea - Episode 2.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -214531,10 +214531,10 @@
             },
             "en-US": {
               "name": "Dead Drop",
-              "description": "On three occasions, knocked out an enemy after silently dropping off a Freight Hook.  "
+              "description": "On three occasions, knocked out an enemy after silently dropping off a Freight Hook."
             }
           },
-          "description": "On three occasions, knocked out an enemy after silently dropping off a Freight Hook.  ",
+          "description": "On three occasions, knocked out an enemy after silently dropping off a Freight Hook.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -214552,10 +214552,10 @@
             },
             "en-US": {
               "name": "Never Saw It Coming",
-              "description": "While invisible, used Peeping Tom to knock out 15 enemies with a melee attack. "
+              "description": "While invisible, used Peeping Tom to knock out 15 enemies with a melee attack."
             }
           },
-          "description": "While invisible, used Peeping Tom to knock out 15 enemies with a melee attack. ",
+          "description": "While invisible, used Peeping Tom to knock out 15 enemies with a melee attack.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -233820,13 +233820,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/21690/header.jpg",
       "progress": {
-        "earned": 51,
+        "earned": 53,
         "total": 70,
-        "percentage": 73
+        "percentage": 76
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-11-24T10:44:31.000Z",
-      "lastPlayedAt": "2026-11-28T03:15:41.000Z",
+      "lastTrophyAt": "2026-12-08T16:22:18.000Z",
+      "lastPlayedAt": "2026-12-08T18:23:13.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -234810,9 +234810,9 @@
           "description": "Score at least 40,000 points in Survivors.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/12051888e0efa349f945956c2aac5bdb1d229d06.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-08T12:25:08.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/ea29704e0535e788df51c42dcba8c5c41bc306b9.jpg",
           "groupId": "default"
         },
         {
@@ -234827,9 +234827,9 @@
           "description": "Score at least 80,000 points in Team Survivors.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/cd675e1009779d5a1f1f3f6761439b8b168b0134.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-08T16:22:18.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/0c9d374e9f36e884d7a8fe99d63ebaf673dc94fc.jpg",
           "groupId": "default"
         },
         {
@@ -367959,13 +367959,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 18,
+        "earned": 25,
         "total": 70,
-        "percentage": 26
+        "percentage": 36
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-11-26T14:03:36.000Z",
-      "lastPlayedAt": "2026-11-28T06:15:52.000Z",
+      "lastTrophyAt": "2026-12-08T07:16:57.000Z",
+      "lastPlayedAt": "2026-12-08T11:04:22.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -368099,9 +368099,9 @@
           "description": "Complete Chapter 1 in Chris' campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/c3c5e3ed9ca2d3330e3f7dde875044e2283ea66a.jpg",
+          "earned": true,
+          "earnedAt": "2026-11-28T16:34:31.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/75e4959d1ddd7726ec05829fddfdb21fc1553b5f.jpg",
           "groupId": "default"
         },
         {
@@ -368116,9 +368116,9 @@
           "description": "Complete Chapter 2 in Chris' campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/3f5309ffd9fe077846009b131b93a2c2441851dd.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-02T03:16:51.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/edcb0f86f61c4031d8e66b31a32cb9bc1b5e0f7c.jpg",
           "groupId": "default"
         },
         {
@@ -368133,9 +368133,9 @@
           "description": "Complete Chapter 3 in Chris' campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/93f6904353e7b30ddccb96d4f62c5f3f3768e92a.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-08T07:16:57.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/42f85b629bace93003106f064949c60cbe043e89.jpg",
           "groupId": "default"
         },
         {
@@ -368473,9 +368473,9 @@
           "description": "Max out all the skills that allow you to level up.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/8cf62e73fe5f90407c1bb112df16527a7a3a533d.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-02T03:54:06.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/49858792d844123f2d6ee61cdb78a2f674bdab10.jpg",
           "groupId": "default"
         },
         {
@@ -368558,9 +368558,9 @@
           "description": "Help or rescue your partner ten times.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/5075c57c129e66261749166970ead152cfdcc255.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-01T17:21:48.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/48aea11b752e0479e64dd651efd352ba4cb5d2e0.jpg",
           "groupId": "default"
         },
         {
@@ -368592,9 +368592,9 @@
           "description": "Knock ten enemies off a high place.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/a7c87d44e834cea351236bfc1e516d4a38d74f6e.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-01T17:28:18.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/79404df1800135a8d2f381beb0b36c60ed62b486.jpg",
           "groupId": "default"
         },
         {
@@ -368711,9 +368711,9 @@
           "description": "Defeat 500 J'avo.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/21083101cfb721f23efe3f693040da13ea375f64.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-08T04:55:40.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/59748d106507ab61ce32538fd8ff88f255fb83c0.jpg",
           "groupId": "default"
         },
         {
@@ -370840,13 +370840,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 2,
+        "earned": 15,
         "total": 50,
-        "percentage": 4
+        "percentage": 30
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2016-04-24T07:00:42.000Z",
-      "lastPlayedAt": "2026-11-13T18:11:39.000Z",
+      "lastTrophyAt": "2026-12-08T16:57:22.000Z",
+      "lastPlayedAt": "2026-12-09T05:21:18.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370878,9 +370878,9 @@
           "description": "【CAMPAIGN】Clear Episodes 1 - 3.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/165f346faedf5bce857e66268ac2f019ec5a640a.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T09:10:59.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/b40d406f95fcacb974aa68ce9f0e4fd91a154af3.jpg",
           "groupId": "default"
         },
         {
@@ -370895,9 +370895,9 @@
           "description": "【CAMPAIGN】Clear Episodes 4 - 6.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/17ee9430a7044e4f37e5ae9de98db9b1534a4623.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T15:59:50.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/cbb81d8ae4a559e0d90b62212559a67adc2acb73.jpg",
           "groupId": "default"
         },
         {
@@ -370912,9 +370912,9 @@
           "description": "【CAMPAIGN】Clear Episodes 7 - 9.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/e43150a84a964829afa64b349e7990721ae09900.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-08T16:57:22.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/776d005f16f84b92e8ed0bdb98077638cc987aec.jpg",
           "groupId": "default"
         },
         {
@@ -371031,9 +371031,9 @@
           "description": "【CAMPAIGN】Scan 15 hidden hand prints.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/bd9a22b0b0e6c8a6625bbd5f89fe28b557e4c6bd.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T14:00:47.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/fe9472fbf310083e361ce34e89160cc3b1acba03.jpg",
           "groupId": "default"
         },
         {
@@ -371099,9 +371099,9 @@
           "description": "【CAMPAIGN】Defeat 150 enemies.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/0cdcd6deae553979fae175bd7ad8239f7ff3b8dc.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T03:34:55.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/e4a6b3c15ab96016888f97af1366d712b4be8729.jpg",
           "groupId": "default"
         },
         {
@@ -371167,9 +371167,9 @@
           "description": "【CAMPAIGN】Evade a Scagdead's instant-death attack.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/63129253c5fd9053c56dd3366caa3b3578346297.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T13:00:28.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/fd7fbef14a38616fadbe21d8de1730c0f6184ccb.jpg",
           "groupId": "default"
         },
         {
@@ -371201,9 +371201,9 @@
           "description": "【CAMPAIGN】Defeat a Scarmiglione as a whole without killing both parts of its body separately.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/10f86d344223e30ef3fdcd0c8e566487dc41e6fe.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-08T16:56:03.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/139247d2317434106b9da741c639660075df2029.jpg",
           "groupId": "default"
         },
         {
@@ -371252,9 +371252,9 @@
           "description": "【CAMPAIGN】Dodge 20 times.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/e4c0da7e46a9dfa6b6e7c085b352ce62b383331c.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T08:55:00.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/a308edea82f462485d97a3d57c6cf53ce40bceaa.jpg",
           "groupId": "default"
         },
         {
@@ -371405,9 +371405,9 @@
           "description": "【RAID MODE】Reach player level 5.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/fee02216eb79b50d1ae6f354b4e27f5a1ac06b34.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T18:19:14.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/c3f83a36fe1eb4200aeb632e24df030901cc550a.jpg",
           "groupId": "default"
         },
         {
@@ -371558,9 +371558,9 @@
           "description": "【RAID MODE】Obtain a super rare weapon.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/f0ae041d1d7c61568211998d0c609285303d96a0.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T17:25:54.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/aff88a8be896d95c7f5f97abd0ba2cccc7aff9f6.jpg",
           "groupId": "default"
         },
         {
@@ -371609,9 +371609,9 @@
           "description": "【RAID MODE】Acquire No Damage Bonus for the first time.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/4eaa3ec14fb1c3ff0ce023ddc1638cd48d223366.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T17:25:34.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/5dfd7d862ce293d5e079660deb29770cc0573005.jpg",
           "groupId": "default"
         },
         {
@@ -371643,9 +371643,9 @@
           "description": "【RAID MODE】Acquire Trinity Bonus for the first time.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/4b0993f494c5d46383db0b3ad64977076463475b.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T17:25:38.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/9e44da3a13db3700e81ddfe9aea255a6ea5d5205.jpg",
           "groupId": "default"
         },
         {
@@ -371660,9 +371660,9 @@
           "description": "【RAID MODE】Acquire 10 bonuses.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/66c71817ded585b61caa1fed180175767a8dd86b.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-03T17:52:50.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/522663fc8cf3795f286e34af12c2e890b9dfa4f9.jpg",
           "groupId": "default"
         },
         {
@@ -485527,7 +485527,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2016-04-13T10:57:36.000Z",
-      "lastPlayedAt": "2026-11-13T05:19:42.000Z",
+      "lastPlayedAt": "2026-12-08T09:26:04.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -566746,13 +566746,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/287290/header.jpg",
       "progress": {
-        "earned": 0,
+        "earned": 2,
         "total": 43,
-        "percentage": 0
+        "percentage": 5
       },
       "platinumEarned": false,
-      "lastTrophyAt": null,
-      "lastPlayedAt": null,
+      "lastTrophyAt": "2026-12-07T19:32:07.000Z",
+      "lastPlayedAt": "2026-12-08T03:13:22.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -567250,9 +567250,9 @@
           "description": "Clear one Raid Mode mission.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/57fd22c989a4a849b7e638a838b6fc422e230d46.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-07T19:30:16.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/fc51fa7047dc2ce6f4d1765b862355db2ada5730.jpg",
           "groupId": "default"
         },
         {
@@ -567271,9 +567271,9 @@
           "description": "Evaluate an item in Raid Mode.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/8c66993f23b1ba400141aaeea23699e4e594617e.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-07T19:32:07.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/fd3c8a8fef190fe6995d7c9e09b09d65701e81ff.jpg",
           "groupId": "default"
         },
         {
@@ -591772,7 +591772,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-11-11T14:39:52.000Z",
-      "lastPlayedAt": "2026-11-23T04:04:31.000Z",
+      "lastPlayedAt": "2026-12-09T04:30:11.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -617113,7 +617113,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-11-11T13:57:00.000Z",
-      "lastPlayedAt": "2026-11-26T04:51:21.000Z",
+      "lastPlayedAt": "2026-11-29T06:55:09.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -701340,14 +701340,18 @@
       "trophies": [
         {
           "id": "ACHIEVEMENT_7",
-          "name": "Completed Welcome to Rapture",
+          "name": "Completed Welcome",
           "localized": {
+            "ko-KR": {
+              "name": "환영 완료",
+              "description": "랩처의 환영 레벨을 완료하세요."
+            },
             "en-US": {
-              "name": "Completed Welcome to Rapture",
-              "description": "Successfully complete the Welcome To Rapture Level"
+              "name": "Completed Welcome",
+              "description": "Successfully complete the Welcome To Rapture Level."
             }
           },
-          "description": "Successfully complete the Welcome To Rapture Level",
+          "description": "Successfully complete the Welcome To Rapture Level.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -701359,6 +701363,10 @@
           "id": "ACHIEVEMENT_20",
           "name": "Defeated Dr. Steinman",
           "localized": {
+            "ko-KR": {
+              "name": "스타인먼 박사 처치",
+              "description": ""
+            },
             "en-US": {
               "name": "Defeated Dr. Steinman",
               "description": ""
@@ -701376,6 +701384,10 @@
           "id": "ACHIEVEMENT_22",
           "name": "Defeated Peach Wilkins",
           "localized": {
+            "ko-KR": {
+              "name": "피치 윌킨스 처치",
+              "description": ""
+            },
             "en-US": {
               "name": "Defeated Peach Wilkins",
               "description": ""
@@ -701393,6 +701405,10 @@
           "id": "ACHIEVEMENT_55",
           "name": "Defeated Atlas",
           "localized": {
+            "ko-KR": {
+              "name": "아틀라스 처치",
+              "description": ""
+            },
             "en-US": {
               "name": "Defeated Atlas",
               "description": ""
@@ -701410,6 +701426,10 @@
           "id": "ACHIEVEMENT_24",
           "name": "Restored the Forest",
           "localized": {
+            "ko-KR": {
+              "name": "숲 복원",
+              "description": ""
+            },
             "en-US": {
               "name": "Restored the Forest",
               "description": ""
@@ -701427,6 +701447,10 @@
           "id": "ACHIEVEMENT_26",
           "name": "Completed Cohen's Masterpiece",
           "localized": {
+            "ko-KR": {
+              "name": "코헨의 걸작 완료",
+              "description": ""
+            },
             "en-US": {
               "name": "Completed Cohen's Masterpiece",
               "description": ""
@@ -701444,6 +701468,10 @@
           "id": "ACHIEVEMENT_28",
           "name": "Defeated Andrew Ryan",
           "localized": {
+            "ko-KR": {
+              "name": "앤드루 라이언 처치",
+              "description": ""
+            },
             "en-US": {
               "name": "Defeated Andrew Ryan",
               "description": ""
@@ -701461,12 +701489,16 @@
           "id": "ACHIEVEMENT_103",
           "name": "Weapon Specialist",
           "localized": {
+            "ko-KR": {
+              "name": "무기 전문가",
+              "description": "모든 무기의 업그레이드를 전부 획득하세요."
+            },
             "en-US": {
               "name": "Weapon Specialist",
-              "description": "Acquire all upgrades for all weapons"
+              "description": "Acquire all upgrades for all weapons."
             }
           },
-          "description": "Acquire all upgrades for all weapons",
+          "description": "Acquire all upgrades for all weapons.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701478,12 +701510,16 @@
           "id": "ACHIEVEMENT_97",
           "name": "Upgraded a Weapon",
           "localized": {
+            "ko-KR": {
+              "name": "무기 업그레이드",
+              "description": "플레이어가 무기 업그레이드를 한 개 이상 획득했습니다."
+            },
             "en-US": {
               "name": "Upgraded a Weapon",
-              "description": "Acquire at least one weapon upgrade"
+              "description": "Acquire at least one weapon upgrade."
             }
           },
-          "description": "Acquire at least one weapon upgrade",
+          "description": "Acquire at least one weapon upgrade.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701493,14 +701529,18 @@
         },
         {
           "id": "ACHIEVEMENT_111",
-          "name": "Fully Researched a Bouncer",
+          "name": "Fully Researched Bouncer",
           "localized": {
+            "ko-KR": {
+              "name": "바운서 연구 완료",
+              "description": "바운서를 완전히 연구하세요."
+            },
             "en-US": {
-              "name": "Fully Researched a Bouncer",
-              "description": "Fully research the Bouncer"
+              "name": "Fully Researched Bouncer",
+              "description": "Fully research the Bouncer."
             }
           },
-          "description": "Fully research the Bouncer",
+          "description": "Fully research the Bouncer.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701512,12 +701552,16 @@
           "id": "ACHIEVEMENT_114",
           "name": "Prolific Photographer",
           "localized": {
+            "ko-KR": {
+              "name": "열렬한 사진가",
+              "description": "모든 연구 그룹에서 사진을 한 장 이상 촬영하세요."
+            },
             "en-US": {
               "name": "Prolific Photographer",
-              "description": "Take at least one photo in every research group"
+              "description": "Take at least one photo in every research group."
             }
           },
-          "description": "Take at least one photo in every research group",
+          "description": "Take at least one photo in every research group.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701529,12 +701573,16 @@
           "id": "ACHIEVEMENT_118",
           "name": "One Successful Hack",
           "localized": {
+            "ko-KR": {
+              "name": "해킹 한 번 성공",
+              "description": "플레이어가 해킹을 한 번 이상 성공했습니다."
+            },
             "en-US": {
               "name": "One Successful Hack",
-              "description": "Perform at least one successful hack"
+              "description": "Perform at least one successful hack."
             }
           },
-          "description": "Perform at least one successful hack",
+          "description": "Perform at least one successful hack.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701544,14 +701592,18 @@
         },
         {
           "id": "ACHIEVEMENT_104",
-          "name": "Fully Researched a Thuggish Splicer",
+          "name": "Fully Researched Thug Splicer",
           "localized": {
+            "ko-KR": {
+              "name": "몽둥이 스플라이서 연구 완료",
+              "description": "폭도 스플라이서를 완전히 연구하세요."
+            },
             "en-US": {
-              "name": "Fully Researched a Thuggish Splicer",
-              "description": "Fully research the Thuggish Splicer"
+              "name": "Fully Researched Thug Splicer",
+              "description": "Fully research the Thuggish Splicer."
             }
           },
-          "description": "Fully research the Thuggish Splicer",
+          "description": "Fully research the Thuggish Splicer.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701561,14 +701613,18 @@
         },
         {
           "id": "ACHIEVEMENT_106",
-          "name": "Fully Researched a Spider Splicer",
+          "name": "Fully Researched Spider Splicer",
           "localized": {
+            "ko-KR": {
+              "name": "거미 스플라이서 연구 완료",
+              "description": "플레이어가 거미 스플라이서를 완전히 연구했습니다."
+            },
             "en-US": {
-              "name": "Fully Researched a Spider Splicer",
-              "description": "Fully research the Spider Splicer"
+              "name": "Fully Researched Spider Splicer",
+              "description": "Fully research the Spider Splicer."
             }
           },
-          "description": "Fully research the Spider Splicer",
+          "description": "Fully research the Spider Splicer.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701578,14 +701634,18 @@
         },
         {
           "id": "ACHIEVEMENT_107",
-          "name": "Fully Researched a Houdini Splicer",
+          "name": "Fully Researched Houdini Splicer",
           "localized": {
+            "ko-KR": {
+              "name": "마술 스플라이서 연구 완료",
+              "description": "마술 스플라이서를 완전히 연구하세요."
+            },
             "en-US": {
-              "name": "Fully Researched a Houdini Splicer",
-              "description": "Fully research the Houdini Splicer"
+              "name": "Fully Researched Houdini Splicer",
+              "description": "Fully research the Houdini Splicer."
             }
           },
-          "description": "Fully research the Houdini Splicer",
+          "description": "Fully research the Houdini Splicer.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701595,14 +701655,18 @@
         },
         {
           "id": "ACHIEVEMENT_105",
-          "name": "Fully Researched a Leadhead Splicer",
+          "name": "Fully Researched Gun Splicer",
           "localized": {
+            "ko-KR": {
+              "name": "총잡이 스플라이서 연구 완료",
+              "description": "플레이어가 총잡이 스플라이서를 완전히 연구했습니다."
+            },
             "en-US": {
-              "name": "Fully Researched a Leadhead Splicer",
-              "description": "Fully research the Leadhead Splicer"
+              "name": "Fully Researched Gun Splicer",
+              "description": "Fully research the Leadhead Splicer."
             }
           },
-          "description": "Fully research the Leadhead Splicer",
+          "description": "Fully research the Leadhead Splicer.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701612,14 +701676,18 @@
         },
         {
           "id": "ACHIEVEMENT_108",
-          "name": "Fully Researched a Nitro Splicer",
+          "name": "Fully Researched Nitro Splicer",
           "localized": {
+            "ko-KR": {
+              "name": "폭탄 스플라이서 연구 완료",
+              "description": "폭탄 스플라이서를 완전히 연구하세요."
+            },
             "en-US": {
-              "name": "Fully Researched a Nitro Splicer",
-              "description": "Fully research the Nitro Splicer"
+              "name": "Fully Researched Nitro Splicer",
+              "description": "Fully research the Nitro Splicer."
             }
           },
-          "description": "Fully research the Nitro Splicer",
+          "description": "Fully research the Nitro Splicer.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701629,14 +701697,18 @@
         },
         {
           "id": "ACHIEVEMENT_110",
-          "name": "Fully Researched a Rosie",
+          "name": "Fully Researched Rosie",
           "localized": {
+            "ko-KR": {
+              "name": "로지 연구 완료",
+              "description": "로지를 완전히 연구하세요."
+            },
             "en-US": {
-              "name": "Fully Researched a Rosie",
-              "description": "Fully research the Rosie"
+              "name": "Fully Researched Rosie",
+              "description": "Fully research the Rosie."
             }
           },
-          "description": "Fully research the Rosie",
+          "description": "Fully research the Rosie.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701646,14 +701718,18 @@
         },
         {
           "id": "ACHIEVEMENT_113",
-          "name": "Fully Researched a Little Sister",
+          "name": "Fully Researched Little Sister",
           "localized": {
+            "ko-KR": {
+              "name": "리틀 시스터 연구 완료",
+              "description": "리틀 시스터를 완전히 연구하세요."
+            },
             "en-US": {
-              "name": "Fully Researched a Little Sister",
-              "description": "Fully research the Little Sister"
+              "name": "Fully Researched Little Sister",
+              "description": "Fully research the Little Sister."
             }
           },
-          "description": "Fully research the Little Sister",
+          "description": "Fully research the Little Sister.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701665,12 +701741,16 @@
           "id": "ACHIEVEMENT_116",
           "name": "Quality Research Photo",
           "localized": {
+            "ko-KR": {
+              "name": "최고의 연구 사진",
+              "description": "플레이어가 최고 등급의 연구 사진을 촬영했습니다."
+            },
             "en-US": {
               "name": "Quality Research Photo",
-              "description": "Take a Research Photo of the highest grade"
+              "description": "Take a Research Photo of the highest grade."
             }
           },
-          "description": "Take a Research Photo of the highest grade",
+          "description": "Take a Research Photo of the highest grade.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701682,12 +701762,16 @@
           "id": "ACHIEVEMENT_119",
           "name": "Hacked a Security Bot",
           "localized": {
+            "ko-KR": {
+              "name": "보안 로봇이 해킹됨",
+              "description": "플레이어가 보안 로봇을 해킹했습니다."
+            },
             "en-US": {
               "name": "Hacked a Security Bot",
-              "description": "Successfully hack a security bot"
+              "description": "Successfully hack a security bot."
             }
           },
-          "description": "Successfully hack a security bot",
+          "description": "Successfully hack a security bot.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701699,12 +701783,16 @@
           "id": "ACHIEVEMENT_121",
           "name": "Hacked a Turret",
           "localized": {
+            "ko-KR": {
+              "name": "포탑이 해킹됨",
+              "description": "플레이어가 포탑을 해킹했습니다."
+            },
             "en-US": {
               "name": "Hacked a Turret",
-              "description": "Successfully hack a Turret"
+              "description": "Successfully hack a turret."
             }
           },
-          "description": "Successfully hack a Turret",
+          "description": "Successfully hack a turret.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701716,12 +701804,16 @@
           "id": "ACHIEVEMENT_120",
           "name": "Hacked a Security Camera",
           "localized": {
+            "ko-KR": {
+              "name": "보안 카메라가 해킹됨",
+              "description": "플레이어가 보안 카메라를 해킹했습니다."
+            },
             "en-US": {
               "name": "Hacked a Security Camera",
-              "description": "Successfully hack a Security Camera"
+              "description": "Successfully hack a security camera."
             }
           },
-          "description": "Successfully hack a Security Camera",
+          "description": "Successfully hack a security camera.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701731,14 +701823,18 @@
         },
         {
           "id": "ACHIEVEMENT_122",
-          "name": "Hacked a Vending Machine",
+          "name": "Hacked a Vending machine",
           "localized": {
+            "ko-KR": {
+              "name": "자판기가 해킹됨",
+              "description": "자판기를 해킹하세요."
+            },
             "en-US": {
-              "name": "Hacked a Vending Machine",
-              "description": "Successfully hack a Vending Machine"
+              "name": "Hacked a Vending machine",
+              "description": "Successfully hack a vending machine."
             }
           },
-          "description": "Successfully hack a Vending Machine",
+          "description": "Successfully hack a vending machine.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701750,12 +701846,16 @@
           "id": "ACHIEVEMENT_123",
           "name": "Hacked a Safe",
           "localized": {
+            "ko-KR": {
+              "name": "금고가 해킹됨",
+              "description": "플레이어가 금고를 해킹했습니다."
+            },
             "en-US": {
               "name": "Hacked a Safe",
-              "description": "Successfully hack a safe"
+              "description": "Successfully hack a safe."
             }
           },
-          "description": "Successfully hack a safe",
+          "description": "Successfully hack a safe.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701767,12 +701867,16 @@
           "id": "ACHIEVEMENT_129",
           "name": "Ammo Inventor",
           "localized": {
+            "ko-KR": {
+              "name": "탄약 제작자",
+              "description": "가능한 모든 탄약 유형을 제작하세요."
+            },
             "en-US": {
               "name": "Ammo Inventor",
-              "description": "Invent all possible ammunication types"
+              "description": "Successfully invented all possible ammo types."
             }
           },
-          "description": "Invent all possible ammunication types",
+          "description": "Successfully invented all possible ammo types.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701782,14 +701886,18 @@
         },
         {
           "id": "ACHIEVEMENT_133",
-          "name": "Seriously Good at This",
+          "name": "Seriously Good At This",
           "localized": {
+            "ko-KR": {
+              "name": "타고난 실력자",
+              "description": "플레이어가 어려움 난이도 설정으로 게임을 완료했습니다."
+            },
             "en-US": {
-              "name": "Seriously Good at This",
-              "description": "Complete the game on the hardest difficulty setting"
+              "name": "Seriously Good At This",
+              "description": "Complete the game on the hardest difficulty setting."
             }
           },
-          "description": "Complete the game on the hardest difficulty setting",
+          "description": "Complete the game on the hardest difficulty setting.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701799,14 +701907,18 @@
         },
         {
           "id": "ACHIEVEMENT_125",
-          "name": "Basic Inventer",
+          "name": "Basic Inventor",
           "localized": {
+            "ko-KR": {
+              "name": "초보 제작자",
+              "description": "아이템을 한 개 이상 제작하세요."
+            },
             "en-US": {
-              "name": "Basic Inventer",
-              "description": "Invent at least one item"
+              "name": "Basic Inventor",
+              "description": "Successfully invent at least one item."
             }
           },
-          "description": "Invent at least one item",
+          "description": "Successfully invent at least one item.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701818,6 +701930,10 @@
           "id": "ACHIEVEMENT_30",
           "name": "Broke Fontaine's Mind Control",
           "localized": {
+            "ko-KR": {
+              "name": "폰테인의 정신 지배 파괴",
+              "description": ""
+            },
             "en-US": {
               "name": "Broke Fontaine's Mind Control",
               "description": ""
@@ -701835,12 +701951,16 @@
           "id": "ACHIEVEMENT_96",
           "name": "Bought One Slot",
           "localized": {
+            "ko-KR": {
+              "name": "슬롯 한 개 구매",
+              "description": "플레이어가 플라스미드 또는 강화제 트랙에서 슬롯을 한 개 구매했습니다."
+            },
             "en-US": {
               "name": "Bought One Slot",
-              "description": "Purchase a Plasmid Slot or Tonic Slot in any track"
+              "description": "Purchase one slot in any Plasmid or Tonic track."
             }
           },
-          "description": "Purchase a Plasmid Slot or Tonic Slot in any track",
+          "description": "Purchase one slot in any Plasmid or Tonic track.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701852,12 +701972,16 @@
           "id": "ACHIEVEMENT_117",
           "name": "Researched a Splicer",
           "localized": {
+            "ko-KR": {
+              "name": "스플라이서 연구",
+              "description": "플레이어가 스플라이서의 연구 사진을 한 장 이상 촬영했습니다."
+            },
             "en-US": {
               "name": "Researched a Splicer",
-              "description": "Take at least one Research Photo of a Splicer"
+              "description": "Take at least one Research Photo of a Splicer."
             }
           },
-          "description": "Take at least one Research Photo of a Splicer",
+          "description": "Take at least one Research Photo of a Splicer.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701869,12 +701993,16 @@
           "id": "ACHIEVEMENT_134",
           "name": "Dealt with every Little Sister",
           "localized": {
+            "ko-KR": {
+              "name": "모든 리틀 시스터 처리",
+              "description": "플레이어가 모든 리틀 시스터를 채취하거나 구원했습니다."
+            },
             "en-US": {
               "name": "Dealt with every Little Sister",
-              "description": "Either Harvest or Rescue every Little Sister in the game"
+              "description": "Either Harvest or Rescue every Little Sister in the game."
             }
           },
-          "description": "Either Harvest or Rescue every Little Sister in the game",
+          "description": "Either Harvest or Rescue every Little Sister in the game.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701886,12 +702014,16 @@
           "id": "ACHIEVEMENT_72",
           "name": "Maxed One Track",
           "localized": {
+            "ko-KR": {
+              "name": "트랙 한 개 완성",
+              "description": "플레이어가 플라스미드 또는 강화제 트랙 중 하나에서 모든 슬롯을 구매했습니다."
+            },
             "en-US": {
               "name": "Maxed One Track",
-              "description": "Purchased every slot in one of the Plasmid or Tonic tracks"
+              "description": "Purchased every slot in one of the Plasmid or Tonic tracks."
             }
           },
-          "description": "Purchased every slot in one of the Plasmid or Tonic tracks",
+          "description": "Purchased every slot in one of the Plasmid or Tonic tracks.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701903,12 +702035,16 @@
           "id": "ACHIEVEMENT_94",
           "name": "Maxed All Tracks",
           "localized": {
+            "ko-KR": {
+              "name": "모든 트랙 완성",
+              "description": "네 개의 플라스미드 및 강화제 트랙에서 모든 슬롯을 구매했습니다."
+            },
             "en-US": {
               "name": "Maxed All Tracks",
-              "description": "Purchase every slot in all four Plasmid and Tonic tracks"
+              "description": "Purchased every slot in all four Plasmid and Tonic tracks."
             }
           },
-          "description": "Purchase every slot in all four Plasmid and Tonic tracks",
+          "description": "Purchased every slot in all four Plasmid and Tonic tracks.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701920,12 +702056,16 @@
           "id": "ACHIEVEMENT_98",
           "name": "One Fully Upgraded Weapon",
           "localized": {
+            "ko-KR": {
+              "name": "무기 한 개 업그레이드 완료",
+              "description": "플레이어가 무기를 한 개를 완전히 업그레이드했습니다."
+            },
             "en-US": {
               "name": "One Fully Upgraded Weapon",
-              "description": "Fully upgrade one weapon"
+              "description": "Fully upgrade one weapon."
             }
           },
-          "description": "Fully upgrade one weapon",
+          "description": "Fully upgrade one weapon.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701937,12 +702077,16 @@
           "id": "ACHIEVEMENT_99",
           "name": "Two Fully Upgraded Weapons",
           "localized": {
+            "ko-KR": {
+              "name": "무기 두 개 업그레이드 완료",
+              "description": "플레이어가 무기 두 개를 완전히 업그레이드했습니다."
+            },
             "en-US": {
               "name": "Two Fully Upgraded Weapons",
-              "description": "Fully upgrade two weapons"
+              "description": "Fully upgrade two weapons."
             }
           },
-          "description": "Fully upgrade two weapons",
+          "description": "Fully upgrade two weapons.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701954,12 +702098,16 @@
           "id": "ACHIEVEMENT_100",
           "name": "Three Fully Upgraded Weapons",
           "localized": {
+            "ko-KR": {
+              "name": "무기 세 개 업그레이드 완료",
+              "description": "플레이어가 무기 세 개를 완전히 업그레이드했습니다."
+            },
             "en-US": {
               "name": "Three Fully Upgraded Weapons",
-              "description": "Fully upgrade three weapons"
+              "description": "Fully upgrade three weapons."
             }
           },
-          "description": "Fully upgrade three weapons",
+          "description": "Fully upgrade three weapons.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701969,14 +702117,18 @@
         },
         {
           "id": "ACHIEVEMENT_101",
-          "name": "Four Fully Upgraded Weapons",
+          "name": "Four Fully upgraded Weapons",
           "localized": {
+            "ko-KR": {
+              "name": "무기 네 개 업그레이드 완료",
+              "description": "무기 네 개를 완전히 업그레이드하세요."
+            },
             "en-US": {
-              "name": "Four Fully Upgraded Weapons",
-              "description": "Fully upgrade four weapons"
+              "name": "Four Fully upgraded Weapons",
+              "description": "Fully upgrade four weapons."
             }
           },
-          "description": "Fully upgrade four weapons",
+          "description": "Fully upgrade four weapons.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -701988,12 +702140,16 @@
           "id": "ACHIEVEMENT_102",
           "name": "Five Fully Upgraded Weapons",
           "localized": {
+            "ko-KR": {
+              "name": "무기 다섯 개 업그레이드 완료",
+              "description": "무기 다섯 개를 완전히 업그레이드하세요."
+            },
             "en-US": {
               "name": "Five Fully Upgraded Weapons",
-              "description": "Fully upgrade five weapons"
+              "description": "Fully upgrade five weapons."
             }
           },
-          "description": "Fully upgrade five weapons",
+          "description": "Fully upgrade five weapons.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702005,6 +702161,10 @@
           "id": "ACHIEVEMENT_135",
           "name": "Became a Big Daddy",
           "localized": {
+            "ko-KR": {
+              "name": "빅 대디 되기",
+              "description": ""
+            },
             "en-US": {
               "name": "Became a Big Daddy",
               "description": ""
@@ -702022,12 +702182,16 @@
           "id": "ACHIEVEMENT_136",
           "name": "Lucky Winner",
           "localized": {
+            "ko-KR": {
+              "name": "행운의 승자",
+              "description": "슬롯 머신에서 대박을 터뜨렸습니다."
+            },
             "en-US": {
               "name": "Lucky Winner",
-              "description": "Hit the jackpot at a slot machine"
+              "description": "Hit the jackpot at a slot machine."
             }
           },
-          "description": "Hit the jackpot at a slot machine",
+          "description": "Hit the jackpot at a slot machine.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702039,6 +702203,10 @@
           "id": "ACHIEVEMENT_137",
           "name": "Irony",
           "localized": {
+            "ko-KR": {
+              "name": "아이러니",
+              "description": ""
+            },
             "en-US": {
               "name": "Irony",
               "description": ""
@@ -702056,6 +702224,10 @@
           "id": "ACHIEVEMENT_138",
           "name": "Found Cohen's Room",
           "localized": {
+            "ko-KR": {
+              "name": "코헨의 방 발견",
+              "description": ""
+            },
             "en-US": {
               "name": "Found Cohen's Room",
               "description": ""
@@ -702073,12 +702245,16 @@
           "id": "ACHIEVEMENT_139",
           "name": "Toaster in the Tub",
           "localized": {
+            "ko-KR": {
+              "name": "욕조 속 토스터",
+              "description": "플레이어가 물 속의 적에게 충격을 주었습니다."
+            },
             "en-US": {
               "name": "Toaster in the Tub",
-              "description": "Shock an enemy in the water"
+              "description": "Shock an enemy in the water."
             }
           },
-          "description": "Shock an enemy in the water",
+          "description": "Shock an enemy in the water.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -702090,12 +702266,16 @@
           "id": "ACHIEVEMENT_132",
           "name": "Historian",
           "localized": {
+            "ko-KR": {
+              "name": "역사가",
+              "description": "오디오 일지를 전부 찾으세요."
+            },
             "en-US": {
               "name": "Historian",
-              "description": "Find every audio diary"
+              "description": "Find every audio diary."
             }
           },
-          "description": "Find every audio diary",
+          "description": "Find every audio diary.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702107,12 +702287,16 @@
           "id": "ACHIEVEMENT_124",
           "name": "Skilled Hacker",
           "localized": {
+            "ko-KR": {
+              "name": "숙련된 해커",
+              "description": "플레이어가 해킹을 50회 완료했습니다."
+            },
             "en-US": {
               "name": "Skilled Hacker",
-              "description": "Successfully complete 50 hacks"
+              "description": "Successfully complete 50 hacks."
             }
           },
-          "description": "Successfully complete 50 hacks",
+          "description": "Successfully complete 50 hacks.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702124,12 +702308,16 @@
           "id": "ACHIEVEMENT_130",
           "name": "Little Sister Savior",
           "localized": {
+            "ko-KR": {
+              "name": "리틀 시스터 구원자",
+              "description": "플레이어가 리틀 시스터를 하나도 채취하지 않고 게임을 완료했습니다."
+            },
             "en-US": {
               "name": "Little Sister Savior",
-              "description": "Complete the game without harvesting any Little Sisters"
+              "description": "Complete the game without harvesting any Little Sisters."
             }
           },
-          "description": "Complete the game without harvesting any Little Sisters",
+          "description": "Complete the game without harvesting any Little Sisters.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702141,12 +702329,16 @@
           "id": "ACHIEVEMENT_128",
           "name": "Avid Inventor",
           "localized": {
+            "ko-KR": {
+              "name": "열정적인 제작자",
+              "description": "아이템을 100개 이상 제작했습니다."
+            },
             "en-US": {
               "name": "Avid Inventor",
-              "description": "Successfully invent at least 100 items"
+              "description": "Successfully invent at least 100 items."
             }
           },
-          "description": "Successfully invent at least 100 items",
+          "description": "Successfully invent at least 100 items.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702158,12 +702350,16 @@
           "id": "ACHIEVEMENT_131",
           "name": "Tonic Collector",
           "localized": {
+            "ko-KR": {
+              "name": "강화제 수집가",
+              "description": "신체, 기술, 전투 트랙에서 53개의 강화제를 수집하거나 제작하세요."
+            },
             "en-US": {
               "name": "Tonic Collector",
-              "description": "Collect or Invent 53 Tonics in the Physical, Engineering and Combat tracks"
+              "description": "Collect or Invent 53 Tonics in the Physical, Engineering and Combat tracks."
             }
           },
-          "description": "Collect or Invent 53 Tonics in the Physical, Engineering and Combat tracks",
+          "description": "Collect or Invent 53 Tonics in the Physical, Engineering and Combat tracks.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702175,12 +702371,16 @@
           "id": "ACHIEVEMENT_115",
           "name": "Research PhD",
           "localized": {
+            "ko-KR": {
+              "name": "연구 박사",
+              "description": "모든 연구를 최대로 진행하세요."
+            },
             "en-US": {
               "name": "Research PhD",
-              "description": "Max out all possible research"
+              "description": "Max out all possible research."
             }
           },
-          "description": "Max out all possible research",
+          "description": "Max out all possible research.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702192,6 +702392,10 @@
           "id": "ACHIEVEMENT_141",
           "name": "Brass Balls",
           "localized": {
+            "ko-KR": {
+              "name": "천하무적",
+              "description": ""
+            },
             "en-US": {
               "name": "Brass Balls",
               "description": ""
@@ -702209,6 +702413,10 @@
           "id": "ACHIEVEMENT_142",
           "name": "I Chose the Impossible",
           "localized": {
+            "ko-KR": {
+              "name": "불가능은 없다",
+              "description": ""
+            },
             "en-US": {
               "name": "I Chose the Impossible",
               "description": ""
@@ -702224,14 +702432,18 @@
         },
         {
           "id": "ACHIEVEMENT_143",
-          "name": "“The ‘I’ in Team” - Rescuer",
+          "name": "\"The ‘I’ in Team\" - Rescuer",
           "localized": {
+            "ko-KR": {
+              "name": "'팀에서의 '나'' - 구원자",
+              "description": "'팀에서의 '나''에서 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
-              "name": "“The ‘I’ in Team” - Rescuer",
-              "description": "Rescued the Little Sister in “The ‘I’ in Team”"
+              "name": "\"The ‘I’ in Team\" - Rescuer",
+              "description": "Rescued the Little Sister in \"The ‘I’ in Team\""
             }
           },
-          "description": "Rescued the Little Sister in “The ‘I’ in Team”",
+          "description": "Rescued the Little Sister in \"The ‘I’ in Team\"",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702241,14 +702453,18 @@
         },
         {
           "id": "ACHIEVEMENT_144",
-          "name": "“The ‘I’ in Team” – Expert",
+          "name": "\"The ‘I’ in Team\" – Expert",
           "localized": {
+            "ko-KR": {
+              "name": "'팀에서의 '나'' - 전문가",
+              "description": "'팀에서의 '나''에서 3분 이내에 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
-              "name": "“The ‘I’ in Team” – Expert",
-              "description": "Rescued the Little Sister in “The ‘I’ in Team” in under 3:00"
+              "name": "\"The ‘I’ in Team\" – Expert",
+              "description": "Rescued the Little Sister in \"The ‘I’ in Team\" in under 3:00"
             }
           },
-          "description": "Rescued the Little Sister in “The ‘I’ in Team” in under 3:00",
+          "description": "Rescued the Little Sister in \"The ‘I’ in Team\" in under 3:00",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702258,14 +702474,18 @@
         },
         {
           "id": "ACHIEVEMENT_145",
-          "name": "“The ‘I’ in Team” – Collector",
+          "name": "\"The ‘I’ in Team\" – Collector",
           "localized": {
+            "ko-KR": {
+              "name": "'팀에서의 '나'' - 수집가",
+              "description": "'팀에서의 '나''에서 수집 가능한 장미를 모두 발견했습니다."
+            },
             "en-US": {
-              "name": "“The ‘I’ in Team” – Collector",
-              "description": "Found all collectable Roses in “The ‘I’ in Team”"
+              "name": "\"The ‘I’ in Team\" – Collector",
+              "description": "Found all collectable Roses in \"The ‘I’ in Team\""
             }
           },
-          "description": "Found all collectable Roses in “The ‘I’ in Team”",
+          "description": "Found all collectable Roses in \"The ‘I’ in Team\"",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702275,14 +702495,18 @@
         },
         {
           "id": "ACHIEVEMENT_146",
-          "name": "“The ‘I’ in Team” – Pacifist",
+          "name": "\"The ‘I’ in Team\" – Pacifist",
           "localized": {
+            "ko-KR": {
+              "name": "'팀에서의 '나'' - 평화주의자",
+              "description": "'팀에서의 '나''에서 기관총 포탑을 파괴하지 않고 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
-              "name": "“The ‘I’ in Team” – Pacifist",
-              "description": "Rescued the Little Sister in “The ‘I’ in Team” without destroying any Machine Gun Turrets"
+              "name": "\"The ‘I’ in Team\" – Pacifist",
+              "description": "Rescued the Little Sister in \"The ‘I’ in Team\" without destroying any Machine Gun Turrets"
             }
           },
-          "description": "Rescued the Little Sister in “The ‘I’ in Team” without destroying any Machine Gun Turrets",
+          "description": "Rescued the Little Sister in \"The ‘I’ in Team\" without destroying any Machine Gun Turrets",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702294,12 +702518,16 @@
           "id": "ACHIEVEMENT_147",
           "name": "\"A Shocking Turn of Events\" - Rescuer",
           "localized": {
+            "ko-KR": {
+              "name": "'충격적인 사태 전환' - 구원자",
+              "description": "'충격적인 사태 전환'에서 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
               "name": "\"A Shocking Turn of Events\" - Rescuer",
-              "description": "Rescued the Little Sister in “A Shocking Turn of Events”"
+              "description": "Rescued the Little Sister in \"A Shocking Turn of Events\""
             }
           },
-          "description": "Rescued the Little Sister in “A Shocking Turn of Events”",
+          "description": "Rescued the Little Sister in \"A Shocking Turn of Events\"",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702309,14 +702537,18 @@
         },
         {
           "id": "ACHIEVEMENT_148",
-          "name": "“A Shocking Turn of Events” – Expert",
+          "name": "\"A Shocking Turn of Events\" – Expert",
           "localized": {
+            "ko-KR": {
+              "name": "'충격적인 사태 전환' - 전문가",
+              "description": "플레이어가 '충격적인 사태 전환'에서 4분 이내에 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
-              "name": "“A Shocking Turn of Events” – Expert",
-              "description": "The player has rescued the Little Sister in “A Shocking Turn of Events” in under 4:00"
+              "name": "\"A Shocking Turn of Events\" – Expert",
+              "description": "The player has rescued the Little Sister in \"A Shocking Turn of Events\" in under 4:00"
             }
           },
-          "description": "The player has rescued the Little Sister in “A Shocking Turn of Events” in under 4:00",
+          "description": "The player has rescued the Little Sister in \"A Shocking Turn of Events\" in under 4:00",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702326,14 +702558,18 @@
         },
         {
           "id": "ACHIEVEMENT_149",
-          "name": "“A Shocking Turn of Events” – Collector",
+          "name": "\"A Shocking Turn of Events\" – Collector",
           "localized": {
+            "ko-KR": {
+              "name": "'충격적인 사태 전환' - 수집가",
+              "description": "'충격적인 사태 전환'에서 수집 가능한 장미를 모두 발견했습니다."
+            },
             "en-US": {
-              "name": "“A Shocking Turn of Events” – Collector",
-              "description": "Found all collectable Roses in “A Shocking Turn of Events”"
+              "name": "\"A Shocking Turn of Events\" – Collector",
+              "description": "Found all collectable Roses in \"A Shocking Turn of Events\""
             }
           },
-          "description": "Found all collectable Roses in “A Shocking Turn of Events”",
+          "description": "Found all collectable Roses in \"A Shocking Turn of Events\"",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702343,14 +702579,18 @@
         },
         {
           "id": "ACHIEVEMENT_150",
-          "name": "“A Shocking Turn of Events” – Master Electrician",
+          "name": "\"A Shocking Turn of Events\" – Electrician",
           "localized": {
+            "ko-KR": {
+              "name": "'충격적인 사태 전환' - 마스터 전기공",
+              "description": "'충격적인 사태 전환'에서 대회전 관람차에 9번 이상 올라갔습니다."
+            },
             "en-US": {
-              "name": "“A Shocking Turn of Events” – Master Electrician",
-              "description": "Charged up the Ferris Wheel 9 different times in “A Shocking Turn of Events”"
+              "name": "\"A Shocking Turn of Events\" – Electrician",
+              "description": "Charged up the Ferris Wheel 9 different times in \"A Shocking Turn of Events\""
             }
           },
-          "description": "Charged up the Ferris Wheel 9 different times in “A Shocking Turn of Events”",
+          "description": "Charged up the Ferris Wheel 9 different times in \"A Shocking Turn of Events\"",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702360,14 +702600,18 @@
         },
         {
           "id": "ACHIEVEMENT_151",
-          "name": "“Worlds of Hurt” - Rescuer",
+          "name": "\"Worlds of Hurt\" - Rescuer",
           "localized": {
+            "ko-KR": {
+              "name": "'고통의 세계' - 구원자",
+              "description": "'고통의 세계'에서 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
-              "name": "“Worlds of Hurt” - Rescuer",
-              "description": "Rescued the Little Sister in “Worlds of Hurt”"
+              "name": "\"Worlds of Hurt\" - Rescuer",
+              "description": "Rescued the Little Sister in \"Worlds of Hurt\""
             }
           },
-          "description": "Rescued the Little Sister in “Worlds of Hurt”",
+          "description": "Rescued the Little Sister in \"Worlds of Hurt\"",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702377,14 +702621,18 @@
         },
         {
           "id": "ACHIEVEMENT_152",
-          "name": "“Worlds of Hurt” – Expert",
+          "name": "\"Worlds of Hurt\" – Expert",
           "localized": {
+            "ko-KR": {
+              "name": "'고통의 세계' - 전문가",
+              "description": "'고통의 세계'에서 보통 이상의 난이도로 15분 이내에 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
-              "name": "“Worlds of Hurt” – Expert",
-              "description": "Rescued the Little Sister in “Worlds of Hurt” in under 15:00, on Medium or higher difficulty"
+              "name": "\"Worlds of Hurt\" – Expert",
+              "description": "Rescued the Little Sister in \"Worlds of Hurt\" in under 15:00, on Medium or higher difficulty"
             }
           },
-          "description": "Rescued the Little Sister in “Worlds of Hurt” in under 15:00, on Medium or higher difficulty",
+          "description": "Rescued the Little Sister in \"Worlds of Hurt\" in under 15:00, on Medium or higher difficulty",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702394,14 +702642,18 @@
         },
         {
           "id": "ACHIEVEMENT_153",
-          "name": "“Worlds of Hurt” – Collector",
+          "name": "\"Worlds of Hurt\" – Collector",
           "localized": {
+            "ko-KR": {
+              "name": "'고통의 세계' - 수집가",
+              "description": "'고통의 세계'에서 수집 가능한 장미를 모두 발견했습니다."
+            },
             "en-US": {
-              "name": "“Worlds of Hurt” – Collector",
-              "description": "Found all collectable Roses in “Worlds of Hurt”"
+              "name": "\"Worlds of Hurt\" – Collector",
+              "description": "Found all collectable Roses in \"Worlds of Hurt\""
             }
           },
-          "description": "Found all collectable Roses in “Worlds of Hurt”",
+          "description": "Found all collectable Roses in \"Worlds of Hurt\"",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702411,14 +702663,18 @@
         },
         {
           "id": "ACHIEVEMENT_154",
-          "name": "“Worlds of Hurt” – Tough Guy",
+          "name": "\"Worlds of Hurt\" – Tough Guy",
           "localized": {
+            "ko-KR": {
+              "name": "'고통의 세계' - 터프가이",
+              "description": "'고통의 세계'에서 보통 이상의 난이도로 렌치만 사용하여 리틀 시스터를 구원했습니다."
+            },
             "en-US": {
-              "name": "“Worlds of Hurt” – Tough Guy",
-              "description": "Rescued the Little Sister in “Worlds of Hurt” using only plasmids, tonics, the wrench, and the research camera, on Medium or higher difficulty"
+              "name": "\"Worlds of Hurt\" – Tough Guy",
+              "description": "Rescued the Little Sister in \"Worlds of Hurt\" on medium or higher difficulty using only the wrench."
             }
           },
-          "description": "Rescued the Little Sister in “Worlds of Hurt” using only plasmids, tonics, the wrench, and the research camera, on Medium or higher difficulty",
+          "description": "Rescued the Little Sister in \"Worlds of Hurt\" on medium or higher difficulty using only the wrench.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702430,6 +702686,10 @@
           "id": "ACHIEVEMENT_200",
           "name": "A Man Chooses",
           "localized": {
+            "ko-KR": {
+              "name": "인간의 선택",
+              "description": ""
+            },
             "en-US": {
               "name": "A Man Chooses",
               "description": ""
@@ -702483,6 +702743,10 @@
           "id": "ACHIEVEMENT_141",
           "name": "Daddy's Home",
           "localized": {
+            "ko-KR": {
+              "name": "대디의 집",
+              "description": ""
+            },
             "en-US": {
               "name": "Daddy's Home",
               "description": ""
@@ -702500,6 +702764,10 @@
           "id": "ACHIEVEMENT_142",
           "name": "Protector",
           "localized": {
+            "ko-KR": {
+              "name": "보호자",
+              "description": ""
+            },
             "en-US": {
               "name": "Protector",
               "description": ""
@@ -702517,6 +702785,10 @@
           "id": "ACHIEVEMENT_143",
           "name": "Sinclair's Solution",
           "localized": {
+            "ko-KR": {
+              "name": "싱클레어 솔루션",
+              "description": ""
+            },
             "en-US": {
               "name": "Sinclair's Solution",
               "description": ""
@@ -702534,6 +702806,10 @@
           "id": "ACHIEVEMENT_144",
           "name": "Confronted Grace",
           "localized": {
+            "ko-KR": {
+              "name": "그레이스와의 대면",
+              "description": ""
+            },
             "en-US": {
               "name": "Confronted Grace",
               "description": ""
@@ -702551,6 +702827,10 @@
           "id": "ACHIEVEMENT_145",
           "name": "Defeated the Preacher",
           "localized": {
+            "ko-KR": {
+              "name": "웨일즈 신부 처치",
+              "description": ""
+            },
             "en-US": {
               "name": "Defeated the Preacher",
               "description": ""
@@ -702568,6 +702848,10 @@
           "id": "ACHIEVEMENT_146",
           "name": "Nose for News",
           "localized": {
+            "ko-KR": {
+              "name": "뛰어난 육감",
+              "description": ""
+            },
             "en-US": {
               "name": "Nose for News",
               "description": ""
@@ -702585,6 +702869,10 @@
           "id": "ACHIEVEMENT_147",
           "name": "Found Lamb's Hideout",
           "localized": {
+            "ko-KR": {
+              "name": "소피아의 본거지",
+              "description": ""
+            },
             "en-US": {
               "name": "Found Lamb's Hideout",
               "description": ""
@@ -702602,6 +702890,10 @@
           "id": "ACHIEVEMENT_148",
           "name": "Reunion",
           "localized": {
+            "ko-KR": {
+              "name": "재회",
+              "description": ""
+            },
             "en-US": {
               "name": "Reunion",
               "description": ""
@@ -702619,6 +702911,10 @@
           "id": "ACHIEVEMENT_149",
           "name": "Heading to the Surface",
           "localized": {
+            "ko-KR": {
+              "name": "지상으로",
+              "description": ""
+            },
             "en-US": {
               "name": "Heading to the Surface",
               "description": ""
@@ -702636,6 +702932,10 @@
           "id": "ACHIEVEMENT_150",
           "name": "Escape",
           "localized": {
+            "ko-KR": {
+              "name": "탈출",
+              "description": ""
+            },
             "en-US": {
               "name": "Escape",
               "description": ""
@@ -702653,12 +702953,16 @@
           "id": "ACHIEVEMENT_151",
           "name": "Bought a Slot",
           "localized": {
+            "ko-KR": {
+              "name": "슬롯 구매",
+              "description": "수확자의 정원에서 플라스미드 혹은 강화제 슬롯 한 개를 구매하세요."
+            },
             "en-US": {
               "name": "Bought a Slot",
-              "description": "Bought one Plasmid Slot or Tonic Slot at a Gatherer's Garden."
+              "description": "Buy one Plasmid or Tonic Slot at a Gatherer's Garden."
             }
           },
-          "description": "Bought one Plasmid Slot or Tonic Slot at a Gatherer's Garden.",
+          "description": "Buy one Plasmid or Tonic Slot at a Gatherer's Garden.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702670,12 +702974,16 @@
           "id": "ACHIEVEMENT_152",
           "name": "Max Plasmid Slots",
           "localized": {
+            "ko-KR": {
+              "name": "플라스미드 슬롯 최대화",
+              "description": "플라스미드 슬롯 개수를 최대로 업그레이드했습니다."
+            },
             "en-US": {
               "name": "Max Plasmid Slots",
-              "description": "Fully upgraded to the maximum number of Plasmid Slots."
+              "description": "Fully upgrade to the maximum number of Plasmid Slots."
             }
           },
-          "description": "Fully upgraded to the maximum number of Plasmid Slots.",
+          "description": "Fully upgrade to the maximum number of Plasmid Slots.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702687,12 +702995,16 @@
           "id": "ACHIEVEMENT_154",
           "name": "Upgraded a Weapon",
           "localized": {
+            "ko-KR": {
+              "name": "무기 업그레이드",
+              "description": "무기 업그레이드 장치에서 무기를 업그레이드했습니다."
+            },
             "en-US": {
               "name": "Upgraded a Weapon",
-              "description": "Upgraded a weapon at a Power to the People Station."
+              "description": "Upgrade any weapon at a Power to the People Station."
             }
           },
-          "description": "Upgraded a weapon at a Power to the People Station.",
+          "description": "Upgrade any weapon at a Power to the People Station.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702704,12 +703016,16 @@
           "id": "ACHIEVEMENT_155",
           "name": "Fully Upgraded a Weapon",
           "localized": {
+            "ko-KR": {
+              "name": "무기 업그레이드 완료",
+              "description": "무기에 세번째 업그레이드를 장착했습니다."
+            },
             "en-US": {
               "name": "Fully Upgraded a Weapon",
-              "description": "Installed the third upgrade to a weapon."
+              "description": "Install the third and final upgrade to any of your weapons."
             }
           },
-          "description": "Installed the third upgrade to a weapon.",
+          "description": "Install the third and final upgrade to any of your weapons.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702721,6 +703037,10 @@
           "id": "ACHIEVEMENT_157",
           "name": "Distance Hacker",
           "localized": {
+            "ko-KR": {
+              "name": "원거리 해커",
+              "description": ""
+            },
             "en-US": {
               "name": "Distance Hacker",
               "description": ""
@@ -702738,12 +703058,16 @@
           "id": "ACHIEVEMENT_158",
           "name": "Prolific Hacker",
           "localized": {
+            "ko-KR": {
+              "name": "맥가이버",
+              "description": "각 기계 장치를 하나씩 해킹했습니다."
+            },
             "en-US": {
               "name": "Prolific Hacker",
-              "description": "Hacked one of each kind of machine."
+              "description": "Successfully hack at least one of every type of machine"
             }
           },
-          "description": "Hacked one of each kind of machine.",
+          "description": "Successfully hack at least one of every type of machine",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702755,12 +703079,16 @@
           "id": "ACHIEVEMENT_159",
           "name": "Master Hacker",
           "localized": {
+            "ko-KR": {
+              "name": "해킹의 제왕",
+              "description": "해킹 도구로 원거리에 있는 기계 장치를 30대 해킹하세요."
+            },
             "en-US": {
               "name": "Master Hacker",
-              "description": "Hacked 30 machines at a distance with the Hack Tool."
+              "description": "Hack 30 machines at a distance with the Hack Tool."
             }
           },
-          "description": "Hacked 30 machines at a distance with the Hack Tool.",
+          "description": "Hack 30 machines at a distance with the Hack Tool.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702772,12 +703100,16 @@
           "id": "ACHIEVEMENT_156",
           "name": "All Weapon Upgrades",
           "localized": {
+            "ko-KR": {
+              "name": "모든 무기 업그레이드",
+              "description": "게임 진행 중 등장하는 14개의 무기 업그레이드를 모두 찾아냈습니다."
+            },
             "en-US": {
               "name": "All Weapon Upgrades",
-              "description": "Found every Power to the People weapon upgrades in the game."
+              "description": "Find all 14 Power to the People weapon upgrades in the game."
             }
           },
-          "description": "Found every Power to the People weapon upgrades in the game.",
+          "description": "Find all 14 Power to the People weapon upgrades in the game.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702789,12 +703121,16 @@
           "id": "ACHIEVEMENT_160",
           "name": "First Research",
           "localized": {
+            "ko-KR": {
+              "name": "첫 번째 연구",
+              "description": "연구용 카메라로 스플라이서를 연구했습니다."
+            },
             "en-US": {
               "name": "First Research",
-              "description": "Researched a Splicer with the Research Camera."
+              "description": "Research a Splicer with the Research Camera."
             }
           },
-          "description": "Researched a Splicer with the Research Camera.",
+          "description": "Research a Splicer with the Research Camera.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702806,12 +703142,16 @@
           "id": "ACHIEVEMENT_161",
           "name": "One Research Track",
           "localized": {
+            "ko-KR": {
+              "name": "연구 트랙 한 개 완성",
+              "description": "연구 트랙 하나를 완성했습니다."
+            },
             "en-US": {
               "name": "One Research Track",
-              "description": "Maxed out one Research Track."
+              "description": "Max out one Research Track."
             }
           },
-          "description": "Maxed out one Research Track.",
+          "description": "Max out one Research Track.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702823,12 +703163,16 @@
           "id": "ACHIEVEMENT_162",
           "name": "Research Master",
           "localized": {
+            "ko-KR": {
+              "name": "박사님 탄생",
+              "description": "9가지의 랩처 내부의 모든 실험체에 대한 연구를 완료했습니다."
+            },
             "en-US": {
               "name": "Research Master",
-              "description": "Completed all research on every subject in Rapture."
+              "description": "Max out research on all 9 research subjects."
             }
           },
-          "description": "Completed all research on every subject in Rapture.",
+          "description": "Max out research on all 9 research subjects.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702840,12 +703184,16 @@
           "id": "ACHIEVEMENT_163",
           "name": "Grand Daddy",
           "localized": {
+            "ko-KR": {
+              "name": "그랜드 대디",
+              "description": "전투 중 한 번도 안 죽고 빅 대디 3명을 처치했습니다."
+            },
             "en-US": {
               "name": "Grand Daddy",
-              "description": "Defeated 3 Big Daddies without dying during a fight."
+              "description": "Defeat 3 Big Daddies without dying during the fight."
             }
           },
-          "description": "Defeated 3 Big Daddies without dying during a fight.",
+          "description": "Defeat 3 Big Daddies without dying during the fight.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702857,6 +703205,10 @@
           "id": "ACHIEVEMENT_164",
           "name": "Adopted a Little Sister",
           "localized": {
+            "ko-KR": {
+              "name": "리틀 시스터 입양",
+              "description": ""
+            },
             "en-US": {
               "name": "Adopted a Little Sister",
               "description": ""
@@ -702874,6 +703226,10 @@
           "id": "ACHIEVEMENT_165",
           "name": "Master Gatherer",
           "localized": {
+            "ko-KR": {
+              "name": "채취의 달인",
+              "description": "리틀 시스터와 함께 아담 600개를 모았습니다."
+            },
             "en-US": {
               "name": "Master Gatherer",
               "description": "Gather 600 ADAM with Little Sisters."
@@ -702891,12 +703247,16 @@
           "id": "ACHIEVEMENT_166",
           "name": "Fully Upgraded a Plasmid",
           "localized": {
+            "ko-KR": {
+              "name": "플라스미드 업그레이드 완료",
+              "description": "수확자의 정원에서 플라스미드 하나를 3단계로 업그레이드하세요."
+            },
             "en-US": {
               "name": "Fully Upgraded a Plasmid",
-              "description": "Fully upgraded one Plasmid to the Level 3 version."
+              "description": "Fully upgrade one of your Plasmids to the level 3 version at a Gatherer's Garden."
             }
           },
-          "description": "Fully upgraded one Plasmid to the Level 3 version.",
+          "description": "Fully upgrade one of your Plasmids to the level 3 version at a Gatherer's Garden.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702908,12 +703268,16 @@
           "id": "ACHIEVEMENT_167",
           "name": "All Plasmids",
           "localized": {
+            "ko-KR": {
+              "name": "모든 플라스미드",
+              "description": "기본 플라스미드 11종을 모두 찾거나 구매했습니다."
+            },
             "en-US": {
               "name": "All Plasmids",
-              "description": "Found or purchased all 11 basic Plasmid types."
+              "description": "Find or purchase all 11 basic Plasmid types."
             }
           },
-          "description": "Found or purchased all 11 basic Plasmid types.",
+          "description": "Find or purchase all 11 basic Plasmid types.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702925,6 +703289,10 @@
           "id": "ACHIEVEMENT_168",
           "name": "Unbreakable",
           "localized": {
+            "ko-KR": {
+              "name": "죽지 않아",
+              "description": ""
+            },
             "en-US": {
               "name": "Unbreakable",
               "description": ""
@@ -702942,6 +703310,10 @@
           "id": "ACHIEVEMENT_170",
           "name": "Look at You, Hacker",
           "localized": {
+            "ko-KR": {
+              "name": "살인 해커",
+              "description": ""
+            },
             "en-US": {
               "name": "Look at You, Hacker",
               "description": ""
@@ -702959,12 +703331,16 @@
           "id": "ACHIEVEMENT_171",
           "name": "Trap Master",
           "localized": {
+            "ko-KR": {
+              "name": "개미귀신",
+              "description": "함정만 이용해서 30명의 적을 죽였습니다."
+            },
             "en-US": {
               "name": "Trap Master",
-              "description": "Killed 30 enemies using only Traps."
+              "description": "Kill 30 enemies using only Traps."
             }
           },
-          "description": "Killed 30 enemies using only Traps.",
+          "description": "Kill 30 enemies using only Traps.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -702976,6 +703352,10 @@
           "id": "ACHIEVEMENT_172",
           "name": "Counterattack",
           "localized": {
+            "ko-KR": {
+              "name": "역습의 대디",
+              "description": ""
+            },
             "en-US": {
               "name": "Counterattack",
               "description": ""
@@ -702993,12 +703373,16 @@
           "id": "ACHIEVEMENT_173",
           "name": "Master Protector",
           "localized": {
+            "ko-KR": {
+              "name": "궁극의 수호자",
+              "description": "리틀 시스터에게 아무도 접근 못하게 하여 피해 없이 채취를 끝냈습니다."
+            },
             "en-US": {
               "name": "Master Protector",
-              "description": "Got through a Gather with no damage and no one getting to the Little Sister."
+              "description": "Get through a Gather with no damage and no one getting to the Little Sister."
             }
           },
-          "description": "Got through a Gather with no damage and no one getting to the Little Sister.",
+          "description": "Get through a Gather with no damage and no one getting to the Little Sister.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703010,12 +703394,16 @@
           "id": "ACHIEVEMENT_174",
           "name": "Big Spender",
           "localized": {
+            "ko-KR": {
+              "name": "우수 구매고객",
+              "description": "자판기에서 2,000달러를 사용하세요."
+            },
             "en-US": {
               "name": "Big Spender",
-              "description": "Spent 2000 Dollars at Vending Machines."
+              "description": "Spend 2000 dollars at Vending Machines."
             }
           },
-          "description": "Spent 2000 Dollars at Vending Machines.",
+          "description": "Spend 2000 dollars at Vending Machines.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703027,12 +703415,16 @@
           "id": "ACHIEVEMENT_175",
           "name": "Dealt with Every Little Sister",
           "localized": {
+            "ko-KR": {
+              "name": "모든 리틀 시스터 처리",
+              "description": "게임 내의 모든 리틀 시스터를 채취하거나 구원했습니다."
+            },
             "en-US": {
               "name": "Dealt with Every Little Sister",
-              "description": "Dealt with every Little Sister."
+              "description": "Either Harvest or Save every Little Sister in the game."
             }
           },
-          "description": "Dealt with every Little Sister.",
+          "description": "Either Harvest or Save every Little Sister in the game.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703044,12 +703436,16 @@
           "id": "ACHIEVEMENT_176",
           "name": "Against All Odds",
           "localized": {
+            "ko-KR": {
+              "name": "바쇽 귀신",
+              "description": "최고 난이도로 게임을 완료했습니다."
+            },
             "en-US": {
               "name": "Against All Odds",
-              "description": "Finished the game on the hardest difficulty level."
+              "description": "Finish the game on the hardest difficulty level."
             }
           },
-          "description": "Finished the game on the hardest difficulty level.",
+          "description": "Finish the game on the hardest difficulty level.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703061,6 +703457,10 @@
           "id": "ACHIEVEMENT_177",
           "name": "Savior",
           "localized": {
+            "ko-KR": {
+              "name": "구세주",
+              "description": ""
+            },
             "en-US": {
               "name": "Savior",
               "description": ""
@@ -703078,12 +703478,16 @@
           "id": "ACHIEVEMENT_178",
           "name": "Big Brass Balls",
           "localized": {
+            "ko-KR": {
+              "name": "천하무적",
+              "description": "부활의 방을 사용하지 않고 게임을 완료하세요."
+            },
             "en-US": {
               "name": "Big Brass Balls",
-              "description": "Finished the game without using Vita-Chambers."
+              "description": "Finish the game without using Vita-Chambers."
             }
           },
-          "description": "Finished the game without using Vita-Chambers.",
+          "description": "Finish the game without using Vita-Chambers.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703095,12 +703499,16 @@
           "id": "ACHIEVEMENT_181",
           "name": "Rapture Historian",
           "localized": {
+            "ko-KR": {
+              "name": "랩처 역사가",
+              "description": "오디오 일지 100개를 찾았습니다."
+            },
             "en-US": {
               "name": "Rapture Historian",
-              "description": "Find 100 Audio Diaries."
+              "description": "Find 100 audio diaries."
             }
           },
-          "description": "Find 100 Audio Diaries.",
+          "description": "Find 100 audio diaries.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703112,6 +703520,10 @@
           "id": "ACHIEVEMENT_193",
           "name": "9-Irony",
           "localized": {
+            "ko-KR": {
+              "name": "돌+아이",
+              "description": ""
+            },
             "en-US": {
               "name": "9-Irony",
               "description": ""
@@ -703129,12 +703541,16 @@
           "id": "ACHIEVEMENT_203",
           "name": "Litmus Test",
           "localized": {
+            "ko-KR": {
+              "name": "기본 실험",
+              "description": "보호자의 시련에서 별 6개를 획득하세요."
+            },
             "en-US": {
               "name": "Litmus Test",
-              "description": "Earned 6 stars in the Protector Trials"
+              "description": "Earn 6 stars in the Protector Trials."
             }
           },
-          "description": "Earned 6 stars in the Protector Trials",
+          "description": "Earn 6 stars in the Protector Trials.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703146,12 +703562,16 @@
           "id": "ACHIEVEMENT_204",
           "name": "Acid Test",
           "localized": {
+            "ko-KR": {
+              "name": "강화 실험",
+              "description": "보호자의 시련에서 별 18개를 획득하세요."
+            },
             "en-US": {
               "name": "Acid Test",
-              "description": "Earned 18 stars in the Protector Trials"
+              "description": "Earn 18 stars in the Protector Trials."
             }
           },
-          "description": "Earned 18 stars in the Protector Trials",
+          "description": "Earn 18 stars in the Protector Trials.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703161,14 +703581,18 @@
         },
         {
           "id": "ACHIEVEMENT_205",
-          "name": "Trial by Fire",
+          "name": "Trial By Fire",
           "localized": {
+            "ko-KR": {
+              "name": "진정한 시련",
+              "description": "보호자의 시련에서 별 36개를 획득하세요."
+            },
             "en-US": {
-              "name": "Trial by Fire",
-              "description": "Earned 36 stars in the Protector Trials"
+              "name": "Trial By Fire",
+              "description": "Earn 36 stars in the Protector Trials."
             }
           },
-          "description": "Earned 36 stars in the Protector Trials",
+          "description": "Earn 36 stars in the Protector Trials.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703178,14 +703602,18 @@
         },
         {
           "id": "ACHIEVEMENT_206",
-          "name": "Enemy of the Familiy",
+          "name": "Enemy of the Family",
           "localized": {
+            "ko-KR": {
+              "name": "가족의 원수",
+              "description": "모든 보호자의 시련에서 A 등급을 달성하세요."
+            },
             "en-US": {
-              "name": "Enemy of the Familiy",
-              "description": "Earned an A rank in all Protector Trials"
+              "name": "Enemy of the Family",
+              "description": "Earn an A rank in all Protector Trials"
             }
           },
-          "description": "Earned an A rank in all Protector Trials",
+          "description": "Earn an A rank in all Protector Trials",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703197,6 +703625,10 @@
           "id": "ACHIEVEMENT_207",
           "name": "Guardian Angel",
           "localized": {
+            "ko-KR": {
+              "name": "수호 천사",
+              "description": ""
+            },
             "en-US": {
               "name": "Guardian Angel",
               "description": ""
@@ -703214,12 +703646,16 @@
           "id": "ACHIEVEMENT_208",
           "name": "Perfect Protector",
           "localized": {
+            "ko-KR": {
+              "name": "완벽한 보호자",
+              "description": "한번의 보호자의 시련에서 아담을 100% 수집하세요."
+            },
             "en-US": {
               "name": "Perfect Protector",
-              "description": "Collected 100% of the ADAM in a single Protector Trial."
+              "description": "Collect 100% of the ADAM in a single Protector Trial"
             }
           },
-          "description": "Collected 100% of the ADAM in a single Protector Trial.",
+          "description": "Collect 100% of the ADAM in a single Protector Trial",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703231,12 +703667,16 @@
           "id": "ACHIEVEMENT_209",
           "name": "Get a Bigger Bucket",
           "localized": {
+            "ko-KR": {
+              "name": "대단한 업적",
+              "description": "모든 보호자의 시련에서 구할 수 있는 아담을 50% 수집하세요."
+            },
             "en-US": {
               "name": "Get a Bigger Bucket",
-              "description": "Collected 50% of the ADAM available in all Protector Trials."
+              "description": "Collect 50% of the ADAM available in all Protector Trials"
             }
           },
-          "description": "Collected 50% of the ADAM available in all Protector Trials.",
+          "description": "Collect 50% of the ADAM available in all Protector Trials",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703248,12 +703688,16 @@
           "id": "ACHIEVEMENT_210",
           "name": "ADAM Addict",
           "localized": {
+            "ko-KR": {
+              "name": "아담 중독",
+              "description": "미네르바의 동굴에 있는 모든 리틀 시스터의 운명을 결정하세요"
+            },
             "en-US": {
               "name": "ADAM Addict",
-              "description": "Resolved all the Little Sisters in Minerva's Den"
+              "description": "Resolve all the Little Sisters in Minerva's Den"
             }
           },
-          "description": "Resolved all the Little Sisters in Minerva's Den",
+          "description": "Resolve all the Little Sisters in Minerva's Den",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703265,6 +703709,10 @@
           "id": "ACHIEVEMENT_211",
           "name": "Lancer Killer",
           "localized": {
+            "ko-KR": {
+              "name": "랜서 킬러",
+              "description": "랜서 빅 대디를 처치하세요."
+            },
             "en-US": {
               "name": "Lancer Killer",
               "description": "Kill a Lancer Big Daddy"
@@ -703282,12 +703730,16 @@
           "id": "ACHIEVEMENT_213",
           "name": "Garbage Collection",
           "localized": {
+            "ko-KR": {
+              "name": "쓰레기 수거",
+              "description": "미네르바의 동굴에서 청소기 로봇 10개를 모두 파괴하세요."
+            },
             "en-US": {
               "name": "Garbage Collection",
-              "description": "Destroyed all 10 Vacuum Bots in Minerva's Den"
+              "description": "Destroy all 10 Vacuum Bots in Minerva's Den"
             }
           },
-          "description": "Destroyed all 10 Vacuum Bots in Minerva's Den",
+          "description": "Destroy all 10 Vacuum Bots in Minerva's Den",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -703299,6 +703751,10 @@
           "id": "ACHIEVEMENT_214",
           "name": "Login",
           "localized": {
+            "ko-KR": {
+              "name": "로그인",
+              "description": ""
+            },
             "en-US": {
               "name": "Login",
               "description": ""
@@ -703316,6 +703772,10 @@
           "id": "ACHIEVEMENT_215",
           "name": "Root Access Granted",
           "localized": {
+            "ko-KR": {
+              "name": "가장 깊숙한 곳으로",
+              "description": ""
+            },
             "en-US": {
               "name": "Root Access Granted",
               "description": ""
@@ -703333,6 +703793,10 @@
           "id": "ACHIEVEMENT_212",
           "name": "SUDO",
           "localized": {
+            "ko-KR": {
+              "name": "해킹",
+              "description": ""
+            },
             "en-US": {
               "name": "SUDO",
               "description": ""
@@ -703350,6 +703814,10 @@
           "id": "ACHIEVEMENT_217",
           "name": "High Score",
           "localized": {
+            "ko-KR": {
+              "name": "하이 스코어",
+              "description": ""
+            },
             "en-US": {
               "name": "High Score",
               "description": ""
@@ -703367,6 +703835,10 @@
           "id": "ACHIEVEMENT_216",
           "name": "Logout",
           "localized": {
+            "ko-KR": {
+              "name": "로그아웃",
+              "description": ""
+            },
             "en-US": {
               "name": "Logout",
               "description": ""
@@ -860246,7 +860718,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2019-02-16T09:51:30.000Z",
-      "lastPlayedAt": "2019-04-30T03:37:13.000Z",
+      "lastPlayedAt": "2026-12-08T13:52:40.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -867585,7 +868057,7 @@
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1058200/header.jpg",
       "progress": {
         "earned": 0,
-        "total": 1036,
+        "total": 1081,
         "percentage": 0
       },
       "platinumEarned": false,
@@ -885221,6 +885693,771 @@
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/b8d4e85adc55f70ede6d6ce4a861de0b65b518df.jpg",
           "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58",
+          "name": "All Animals Complete!",
+          "localized": {
+            "en-US": {
+              "name": "All Animals Complete!",
+              "description": "Complete Pack: Animals"
+            }
+          },
+          "description": "Complete Pack: Animals",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/7d284a48ccdf843fafa4b0c188a655a71e57a417.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_1",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 1"
+            }
+          },
+          "description": "Animals 1",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/1803ccd53085f6f5e1a1e27f5ecd9ac2015c5959.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_2",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 2"
+            }
+          },
+          "description": "Animals 2",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/9dbb9ed91359bbab047c6a44427daf3db0a2e360.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_3",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 3"
+            }
+          },
+          "description": "Animals 3",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/2792b015bc472b97e54bef8598fba05763f0384b.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_4",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 4"
+            }
+          },
+          "description": "Animals 4",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/595f41e75b4ef7113ecaa2eee7c0fe38787b63dc.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_5",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 5"
+            }
+          },
+          "description": "Animals 5",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/3e85195624560e6cbe3d4a3e3e4f500dea4ebaf3.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_6",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 6"
+            }
+          },
+          "description": "Animals 6",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/a04d32451d9438b56f12c8df29621674f1b7b09e.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_7",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 7"
+            }
+          },
+          "description": "Animals 7",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/25bd4c8bdc4ec83fb2c6d6cff50e7a49d5875d7d.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_8",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 8"
+            }
+          },
+          "description": "Animals 8",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/25bd4c8bdc4ec83fb2c6d6cff50e7a49d5875d7d.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_9",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 9"
+            }
+          },
+          "description": "Animals 9",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/bb6cd12a50c0e552ab604052d274f8b1224bc8dc.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_10",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 10"
+            }
+          },
+          "description": "Animals 10",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/05eccd0070bdb1ad7796d1e74c0ce0cdcf7291c6.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_11",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 11"
+            }
+          },
+          "description": "Animals 11",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/8a67da0a53c54f414e3b2aeaa67506a25ee431d4.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_12",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 12"
+            }
+          },
+          "description": "Animals 12",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/352312697a9f5409f8621b60e69bf11b48c06bf9.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_13",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 13"
+            }
+          },
+          "description": "Animals 13",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/d6cc84f59fdcf1e470dfdaf8e8a600ee5ddb4db6.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_14",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 14"
+            }
+          },
+          "description": "Animals 14",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/b3b4cc7b07fe28df3b3d547cd5eed539c94bdb83.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_15",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 15"
+            }
+          },
+          "description": "Animals 15",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/2f2b96b67cfdd6e8bf7676e3712a6b96b143f96c.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_16",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 16"
+            }
+          },
+          "description": "Animals 16",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/baa680457a48775e77bd329231ef8ea4d5b0461f.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_17",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 17"
+            }
+          },
+          "description": "Animals 17",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/f012520ae85edfa98e7c002e0eacc80fd974fed4.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_18",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 18"
+            }
+          },
+          "description": "Animals 18",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/34a35111d40eb8956b582c74bd80911a8026eefd.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_19",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 19"
+            }
+          },
+          "description": "Animals 19",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/10982abb29d56ddbbb4aa4f73883a3f587a8d9ee.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_20",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 20"
+            }
+          },
+          "description": "Animals 20",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/f100a42fc10ace720bca21c773037395bfbe334d.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_21",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 21"
+            }
+          },
+          "description": "Animals 21",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/7c8fbf9cce83cf48153692ee4a8149b1bf403bf3.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_22",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 22"
+            }
+          },
+          "description": "Animals 22",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/ba46ca43127853bf967ae733e5f6859d596eeb6c.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_23",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 23"
+            }
+          },
+          "description": "Animals 23",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/eb263f9a29836756c74d0feb2e4aff212e2ba6b2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_24",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 24"
+            }
+          },
+          "description": "Animals 24",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/3a44e63b7a828f705373b057a509ff028e70e362.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_58_puzzle_25",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Animals 25"
+            }
+          },
+          "description": "Animals 25",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/e9f0c068b822b9153b3fe66abc2f38fae6a283f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_1",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 1"
+            }
+          },
+          "description": "Buddha 1",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/34b5b51102d97054c8d231472d798d5a63c3342b.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_2",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 2"
+            }
+          },
+          "description": "Buddha 2",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/c6ce159d0926565831792faf743c61ccc8500710.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_3",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 3"
+            }
+          },
+          "description": "Buddha 3",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/ed26c4b5b101a6c4e5d25c99446e2733817655d5.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_4",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 4"
+            }
+          },
+          "description": "Buddha 4",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/85a88ef64bfe95224017f530eb2f6c7caffbac9e.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_5",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 5"
+            }
+          },
+          "description": "Buddha 5",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/a4567ed62d2213838b1d1b4db57237b260ba9599.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_6",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 6"
+            }
+          },
+          "description": "Buddha 6",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/5271bec120ed0bb9dd32d842fa725c13bc624acf.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_7",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 7"
+            }
+          },
+          "description": "Buddha 7",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/99afeb9bbb3c79c43391cb6818a8e48845bf511c.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_8",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 8"
+            }
+          },
+          "description": "Buddha 8",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/6933ddcb74284ebff1d7368ba483ce5a048be454.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_9",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 9"
+            }
+          },
+          "description": "Buddha 9",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/67fa4c5e00058733b0dbd03a1c009ca8dfbf632b.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_10",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 10"
+            }
+          },
+          "description": "Buddha 10",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/19a8bf3289c2583c8f2b52dea3e023f1b1b6f932.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_11",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 11"
+            }
+          },
+          "description": "Buddha 11",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/cb8a9f47924af8567b2a9ca7dafe714aae84d8bc.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_12",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 12"
+            }
+          },
+          "description": "Buddha 12",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/7184078d752a9fe3cc9148c1ce89aaa3baa049a2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_13",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 13"
+            }
+          },
+          "description": "Buddha 13",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/fc76e502f42341d0fa49ce9af4bf268e68448e73.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_14",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 14"
+            }
+          },
+          "description": "Buddha 14",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/9ff58aba5a5f0beb8667f717ce054b4eaa85cf12.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_15",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 15"
+            }
+          },
+          "description": "Buddha 15",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/8e0335ac0fa3438a0465242106c0559082481417.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_16",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 16"
+            }
+          },
+          "description": "Buddha 16",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/e705d96d3ea7dd077e8be35ffa6b2ea097d59642.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_17",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 17"
+            }
+          },
+          "description": "Buddha 17",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/7b59d6c7e2e866626b3883f5a7b79f56f421d03a.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59_puzzle_18",
+          "name": "Puzzle Complete!",
+          "localized": {
+            "en-US": {
+              "name": "Puzzle Complete!",
+              "description": "Buddha 18"
+            }
+          },
+          "description": "Buddha 18",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/baa65b73062dae403c05b6acb4abf29da1852516.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "complete_pack_59",
+          "name": "All Buddha Complete!",
+          "localized": {
+            "en-US": {
+              "name": "All Buddha Complete!",
+              "description": "Complete Pack: Buddha"
+            }
+          },
+          "description": "Complete Pack: Buddha",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1058200/f64252c4c0fc9ed88b8215936a8dae351087bc33.jpg",
+          "groupId": "default"
         }
       ]
     },
@@ -887553,8 +888790,8 @@
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1127500/header.jpg",
       "progress": {
         "earned": 32,
-        "total": 170,
-        "percentage": 19
+        "total": 175,
+        "percentage": 18
       },
       "platinumEarned": false,
       "lastTrophyAt": "2021-09-11T08:00:05.000Z",
@@ -887584,14 +888821,14 @@
           "localized": {
             "ko-KR": {
               "name": "운전면허증",
-              "description": "튜토리얼을 완료합니다."
+              "description": "튜토리얼을 완료하고 플레이 방법을 배워 보세요."
             },
             "en-US": {
               "name": "Driver's License",
-              "description": "Complete the tutorial."
+              "description": "Learn how to play by completing the tutorial."
             }
           },
-          "description": "Complete the tutorial.",
+          "description": "Learn how to play by completing the tutorial.",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -888378,14 +889615,14 @@
         },
         {
           "id": "upgrade_roadtiles_use100",
-          "name": "A Tile a Minute",
+          "name": "A Tile a Minute ",
           "localized": {
             "ko-KR": {
-              "name": "분당 타일 하나",
+              "name": "분당 타일 하나 ",
               "description": "복수의 게임을 통틀어 도로 타일 100개를 사용합니다."
             },
             "en-US": {
-              "name": "A Tile a Minute",
+              "name": "A Tile a Minute ",
               "description": "Use 100 road tiles over multiple games."
             }
           },
@@ -888407,10 +889644,10 @@
             },
             "en-US": {
               "name": "Seven is a Place on Earth",
-              "description": "Post a score in a daily challenge 7 times."
+              "description": "Post a score in a daily challenge 7 times. "
             }
           },
-          "description": "Post a score in a daily challenge 7 times.",
+          "description": "Post a score in a daily challenge 7 times. ",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -888487,14 +889724,14 @@
           "localized": {
             "ko-KR": {
               "name": "오직 하나씩",
-              "description": "지도에서 사용 가능한 업그레이드를 최소 하나씩 사용합니다."
+              "description": "지도에서 사용 가능한 업그레이드를 최소 하나씩 사용합니다. "
             },
             "en-US": {
               "name": "One of Everything",
-              "description": "Use at least 1 of each available upgrade on a map."
+              "description": "Use at least 1 of each available upgrade on a map. "
             }
           },
-          "description": "Use at least 1 of each available upgrade on a map.",
+          "description": "Use at least 1 of each available upgrade on a map. ",
           "grade": "achievement",
           "hidden": false,
           "earned": true,
@@ -888651,14 +889888,14 @@
         },
         {
           "id": "upgrade_tunnel_use100",
-          "name": "Tunnel Through",
+          "name": "Tunnel Through ",
           "localized": {
             "ko-KR": {
               "name": "터널링",
               "description": "복수의 게임을 통틀어 터널 100개를 건설합니다."
             },
             "en-US": {
-              "name": "Tunnel Through",
+              "name": "Tunnel Through ",
               "description": "Build 100 tunnels over multiple games."
             }
           },
@@ -891070,7 +892307,7 @@
           "localized": {
             "ko-KR": {
               "name": "싱가포르 전문가",
-              "description": "싱가포르 전문가 모드에서 여행을 600번 완료합니다."
+              "description": "싱가포르 전문가 모드에서 여행을 500번 완료합니다."
             },
             "en-US": {
               "name": "Singapore Expert",
@@ -891147,6 +892384,111 @@
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1127500/92295db182f39501d0657d0d2f3277e06efcad78.jpg",
           "groupId": "default"
+        },
+        {
+          "id": "rome_score400",
+          "name": "Rome Tourist",
+          "localized": {
+            "ko-KR": {
+              "name": "로마 관광객",
+              "description": "로마에서 400번의 여행을 완료합니다."
+            },
+            "en-US": {
+              "name": "Rome Tourist",
+              "description": "Complete 400 trips in Rome."
+            }
+          },
+          "description": "Complete 400 trips in Rome.",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1127500/c34bd05f6e59047683082602f6ef7cc0cca9f3be.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "rome_expert_score500",
+          "name": "Rome Expert",
+          "localized": {
+            "ko-KR": {
+              "name": "로마 전문가",
+              "description": "로마 전문가 모드에서 여행을 500번 완료합니다."
+            },
+            "en-US": {
+              "name": "Rome Expert",
+              "description": "Complete 500 trips in expert mode in Rome."
+            }
+          },
+          "description": "Complete 500 trips in expert mode in Rome.",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1127500/42fcf10cbd23855ccbe38fe1b88d72303b032495.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "rome_challenge_score600",
+          "name": "Rome Challenger",
+          "localized": {
+            "ko-KR": {
+              "name": "로마 도전자",
+              "description": "로마에서 수행한 임의의 챌린지에서 600번의 여행을 완료합니다."
+            },
+            "en-US": {
+              "name": "Rome Challenger",
+              "description": "Complete 600 trips in any challenge in Rome."
+            }
+          },
+          "description": "Complete 600 trips in any challenge in Rome.",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1127500/0c50f7ff4f7d24bd3e092726b78093f26a013a26.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "rome_score1000",
+          "name": "Rome Commuter",
+          "localized": {
+            "ko-KR": {
+              "name": "로마 통근자",
+              "description": "로마에서 1000번의 여행을 완료합니다."
+            },
+            "en-US": {
+              "name": "Rome Commuter",
+              "description": "Complete 1000 trips in Rome."
+            }
+          },
+          "description": "Complete 1000 trips in Rome.",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1127500/48e2f4c3104aa352428dc6382a3028a004e81c42.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "rome_score2000",
+          "name": "Rome Driver",
+          "localized": {
+            "ko-KR": {
+              "name": "로마 운전자",
+              "description": "로마에서 2000번의 여행을 완료합니다."
+            },
+            "en-US": {
+              "name": "Rome Driver",
+              "description": "Complete 2000 trips in Rome."
+            }
+          },
+          "description": "Complete 2000 trips in Rome.",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1127500/92295db182f39501d0657d0d2f3277e06efcad78.jpg",
+          "groupId": "default"
         }
       ]
     },
@@ -891159,7 +892501,7 @@
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/1142710/header.jpg",
       "progress": {
         "earned": 0,
-        "total": 138,
+        "total": 145,
         "percentage": 0
       },
       "platinumEarned": false,
@@ -894080,6 +895422,153 @@
           "earned": false,
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/9191aef1dc18b41f7b1ddafe4b4e83c284d5b443.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WH3_ACHIEVEMENT_UNDEAD_LEGIONS_BOOKS_NAGASH",
+          "name": "Forbidden Knowledge",
+          "localized": {
+            "ko-KR": {
+              "name": "금지된 지식",
+              "description": "언데드 군단으로 플레이하면서 나가쉬의 책을 전부 모으십시오."
+            },
+            "en-US": {
+              "name": "Forbidden Knowledge",
+              "description": "Playing as the Undead Legions, collect all Books of Nagash."
+            }
+          },
+          "description": "Playing as the Undead Legions, collect all Books of Nagash.",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/aed3e2d919b451c5ca0dcd8709c623248e41d8ed.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WH3_ACHIEVEMENT_UNDEAD_LEGIONS_DEFEAT_SETTRA",
+          "name": "The Perishable",
+          "localized": {
+            "ko-KR": {
+              "name": "필멸",
+              "description": "언데드 군단으로 플레이하면서 불멸의 세트라를 격파하십시오."
+            },
+            "en-US": {
+              "name": "The Perishable",
+              "description": "Playing as the Undead Legions, defeat Settra the Imperishable in battle.\n"
+            }
+          },
+          "description": "Playing as the Undead Legions, defeat Settra the Imperishable in battle.\n",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/aed3e2d919b451c5ca0dcd8709c623248e41d8ed.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WH3_ACHIEVEMENT_UNDEAD_LEGIONS_EMPOWER_SIGILS",
+          "name": "Sigil Supremacy",
+          "localized": {
+            "ko-KR": {
+              "name": "표식의 패권",
+              "description": "언데드 군단으로 플레이하면서 강화된 표식을 한 번에 300개 갖추십시오."
+            },
+            "en-US": {
+              "name": "Sigil Supremacy",
+              "description": "Playing as the Undead Legions, have 300 empowered Sigils at once.\n"
+            }
+          },
+          "description": "Playing as the Undead Legions, have 300 empowered Sigils at once.\n",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/aed3e2d919b451c5ca0dcd8709c623248e41d8ed.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WH3_ACHIEVEMENT_UNDEAD_LEGIONS_HAVE_10_NECROPOLISES",
+          "name": "Cities of the Dead",
+          "localized": {
+            "ko-KR": {
+              "name": "망자의 도시",
+              "description": "언데드 군단으로 플레이하면서 불사도시를 10개 갖추십시오."
+            },
+            "en-US": {
+              "name": "Cities of the Dead",
+              "description": "Playing as the Undead Legions, control 10 Necropolises.\n"
+            }
+          },
+          "description": "Playing as the Undead Legions, control 10 Necropolises.\n",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/aed3e2d919b451c5ca0dcd8709c623248e41d8ed.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WH3_ACHIEVEMENT_UNDEAD_LEGIONS_OCCUPY_3_REGIONS",
+          "name": "The Three Thrones",
+          "localized": {
+            "ko-KR": {
+              "name": "세 개의 옥좌",
+              "description": "언데드 군단으로 플레이하면서 켐리, 나가쉬자르, 라미아를 점령하십시오."
+            },
+            "en-US": {
+              "name": "The Three Thrones",
+              "description": "Playing as the Undead Legions, occupy Khemri, Nagashizzar and Lahmia.\n"
+            }
+          },
+          "description": "Playing as the Undead Legions, occupy Khemri, Nagashizzar and Lahmia.\n",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/aed3e2d919b451c5ca0dcd8709c623248e41d8ed.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WH3_ACHIEVEMENT_WINNING_UNDEAD_LEGIONS_1",
+          "name": "The Undying King",
+          "localized": {
+            "ko-KR": {
+              "name": "죽지 않는 왕",
+              "description": "언데드 군단으로 플레이하면서 싱글 플레이 캠페인을 승리하십시오."
+            },
+            "en-US": {
+              "name": "The Undying King",
+              "description": "Playing as the Undead Legions, win a singleplayer campaign.\n"
+            }
+          },
+          "description": "Playing as the Undead Legions, win a singleplayer campaign.\n",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/aed3e2d919b451c5ca0dcd8709c623248e41d8ed.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WH3_ACHIEVEMENT_WINNING_UNDEAD_LEGIONS_2",
+          "name": "Lord of Undeath",
+          "localized": {
+            "ko-KR": {
+              "name": "불사의 군주",
+              "description": "언데드 군단으로 플레이하면서 싱글 플레이어 캠페인을 매우 어려움이나 전설 난이도로 승리하십시오.\n"
+            },
+            "en-US": {
+              "name": "Lord of Undeath",
+              "description": "Playing as the Undead Legions, win a singleplayer campaign on Very Hard or Legendary difficulty.\n"
+            }
+          },
+          "description": "Playing as the Undead Legions, win a singleplayer campaign on Very Hard or Legendary difficulty.\n",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1142710/aed3e2d919b451c5ca0dcd8709c623248e41d8ed.jpg",
           "groupId": "default"
         }
       ]
