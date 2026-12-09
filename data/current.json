@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-09T05:42:09.852Z",
-    "lastSuccessfulSync": "2026-12-09T05:42:09.852Z",
+    "generatedAt": "2026-12-09T20:12:58.571Z",
+    "lastSuccessfulSync": "2026-12-09T20:12:58.571Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-09T05:35:21.116Z"
+    "lastSuccessfulSync": "2026-12-09T20:05:04.989Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3821,
-      "total": 38767
+      "earned": 3825,
+      "total": 38884
     },
     "games": {
-      "total": 664,
+      "total": 665,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-09T05:42:09.852Z"
+    "lastSuccessfulSync": "2026-12-09T20:12:58.571Z"
   },
   "games": [
     {
@@ -213225,7 +213225,7 @@
           "localized": {
             "ko-KR": {
               "name": "진정한 권총",
-              "description": "메인 캠페인에서 브로드사이드 피스톨로 적 20명을 제거했습니다."
+              "description": "메인 캠페인에서 브로드사이드 피스톨로 적 25명을 제거했습니다."
             },
             "en-US": {
               "name": "A Real Pistol",
@@ -233826,7 +233826,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-08T16:22:18.000Z",
-      "lastPlayedAt": "2026-12-08T18:23:13.000Z",
+      "lastPlayedAt": "2026-12-09T18:41:50.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -289656,6 +289656,2031 @@
           "earned": false,
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63800/20e2868bdaa03f1ae3c75c875adc643adff28903.jpg",
+          "groupId": "default"
+        }
+      ]
+    },
+    {
+      "id": "steam-63910",
+      "name": "King's Bounty: Crossworlds",
+      "platform": [
+        "Steam"
+      ],
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/63910/header.jpg",
+      "progress": {
+        "earned": 0,
+        "total": 117,
+        "percentage": 0
+      },
+      "platinumEarned": false,
+      "lastTrophyAt": null,
+      "lastPlayedAt": null,
+      "trophySummary": {
+        "platinum": {
+          "earned": 0,
+          "total": 0
+        },
+        "gold": {
+          "earned": 0,
+          "total": 0
+        },
+        "silver": {
+          "earned": 0,
+          "total": 0
+        },
+        "bronze": {
+          "earned": 0,
+          "total": 0
+        }
+      },
+      "trophies": [
+        {
+          "id": "ACH_GOLD_1M",
+          "name": "More gold is required",
+          "localized": {
+            "en-US": {
+              "name": "More gold is required",
+              "description": "Have 1.000.000 gold"
+            }
+          },
+          "description": "Have 1.000.000 gold",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_GOLD_5M",
+          "name": "Swimming in Wealth",
+          "localized": {
+            "en-US": {
+              "name": "Swimming in Wealth",
+              "description": "Have 5.000.000 gold"
+            }
+          },
+          "description": "Have 5.000.000 gold",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_GOLD_10M",
+          "name": "Curse of Midas",
+          "localized": {
+            "en-US": {
+              "name": "Curse of Midas",
+              "description": "Have 10.000.000 gold"
+            }
+          },
+          "description": "Have 10.000.000 gold",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MANA_50",
+          "name": "Ordinary offensive magic",
+          "localized": {
+            "en-US": {
+              "name": "Ordinary offensive magic",
+              "description": "Have 50 mana"
+            }
+          },
+          "description": "Have 50 mana",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MANA_75",
+          "name": "Advanced Techniques",
+          "localized": {
+            "en-US": {
+              "name": "Advanced Techniques",
+              "description": "Have 75 mana"
+            }
+          },
+          "description": "Have 75 mana",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MANA_100",
+          "name": "Source of Magic",
+          "localized": {
+            "en-US": {
+              "name": "Source of Magic",
+              "description": "Have 100 mana"
+            }
+          },
+          "description": "Have 100 mana",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_RAGE_50",
+          "name": "Throwing caution to the wind",
+          "localized": {
+            "en-US": {
+              "name": "Throwing caution to the wind",
+              "description": "Have 50 rage"
+            }
+          },
+          "description": "Have 50 rage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_RAGE_75",
+          "name": "Walking the Road of Fury",
+          "localized": {
+            "en-US": {
+              "name": "Walking the Road of Fury",
+              "description": "Have 75 rage"
+            }
+          },
+          "description": "Have 75 rage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_RAGE_100",
+          "name": "I'm always angry",
+          "localized": {
+            "en-US": {
+              "name": "I'm always angry",
+              "description": "Have 100 rage"
+            }
+          },
+          "description": "Have 100 rage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEAD_10K",
+          "name": "Charismatic Leader",
+          "localized": {
+            "en-US": {
+              "name": "Charismatic Leader",
+              "description": "Have 10.000 leadership"
+            }
+          },
+          "description": "Have 10.000 leadership",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEAD_20K",
+          "name": "Princess-Commander",
+          "localized": {
+            "en-US": {
+              "name": "Princess-Commander",
+              "description": "Have 20.000 leadership"
+            }
+          },
+          "description": "Have 20.000 leadership",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEAD_30K",
+          "name": "Messiah Of Bright and Majesty",
+          "localized": {
+            "en-US": {
+              "name": "Messiah Of Bright and Majesty",
+              "description": "Have 30.000 leadership"
+            }
+          },
+          "description": "Have 30.000 leadership",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEVEL_10",
+          "name": "I'll make a fighter out of you",
+          "localized": {
+            "en-US": {
+              "name": "I'll make a fighter out of you",
+              "description": "Reach level 10"
+            }
+          },
+          "description": "Reach level 10",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEVEL_20",
+          "name": "Hardened",
+          "localized": {
+            "en-US": {
+              "name": "Hardened",
+              "description": "Reach level 20"
+            }
+          },
+          "description": "Reach level 20",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEVEL_30",
+          "name": "So Here We Are",
+          "localized": {
+            "en-US": {
+              "name": "So Here We Are",
+              "description": "Reach level 30"
+            }
+          },
+          "description": "Reach level 30",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEVEL_40",
+          "name": "Teacher Would be Proud",
+          "localized": {
+            "en-US": {
+              "name": "Teacher Would be Proud",
+              "description": "Reach level 40"
+            }
+          },
+          "description": "Reach level 40",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEVEL_50",
+          "name": "Round Number",
+          "localized": {
+            "en-US": {
+              "name": "Round Number",
+              "description": "Reach level 50"
+            }
+          },
+          "description": "Reach level 50",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_LEVEL_60",
+          "name": "Unlimited power",
+          "localized": {
+            "en-US": {
+              "name": "Unlimited power",
+              "description": "Reach level 60"
+            }
+          },
+          "description": "Reach level 60",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ARMY_1K",
+          "name": "Saga of the Banners",
+          "localized": {
+            "en-US": {
+              "name": "Saga of the Banners",
+              "description": "Have at least 1.000 troops in the army"
+            }
+          },
+          "description": "Have at least 1.000 troops in the army",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ARMY_5K",
+          "name": "How often do you think about the Empire?",
+          "localized": {
+            "en-US": {
+              "name": "How often do you think about the Empire?",
+              "description": "Have at least 5.000 troops in the army"
+            }
+          },
+          "description": "Have at least 5.000 troops in the army",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ARMY_10K",
+          "name": "Over 9000",
+          "localized": {
+            "en-US": {
+              "name": "Over 9000",
+              "description": "Have at least 10.000 troops in the army"
+            }
+          },
+          "description": "Have at least 10.000 troops in the army",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_AGVARES",
+          "name": "Not Today",
+          "localized": {
+            "en-US": {
+              "name": "Not Today",
+              "description": "Take Agvares as a companion"
+            }
+          },
+          "description": "Take Agvares as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_GAUDI",
+          "name": "You have my sword",
+          "localized": {
+            "en-US": {
+              "name": "You have my sword",
+              "description": "Take Gaudi as a companion"
+            }
+          },
+          "description": "Take Gaudi as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_JIMMY_KRAUD",
+          "name": "Fear No Jaws",
+          "localized": {
+            "en-US": {
+              "name": "Fear No Jaws",
+              "description": "Take Jimmy Kraud as a companion"
+            }
+          },
+          "description": "Take Jimmy Kraud as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_MORO_DARK",
+          "name": "Path of Redemption",
+          "localized": {
+            "en-US": {
+              "name": "Path of Redemption",
+              "description": "Take Moro Dark as a companion"
+            }
+          },
+          "description": "Take Moro Dark as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_MOLDOK",
+          "name": "Nasty Goblin",
+          "localized": {
+            "en-US": {
+              "name": "Nasty Goblin",
+              "description": "Take Moldok as a companion"
+            }
+          },
+          "description": "Take Moldok as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_TRIGGER",
+          "name": "No Need To Get Closer",
+          "localized": {
+            "en-US": {
+              "name": "No Need To Get Closer",
+              "description": "Take Trigger as a companion"
+            }
+          },
+          "description": "Take Trigger as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_ELENHEL",
+          "name": "The Loyal Disciple",
+          "localized": {
+            "en-US": {
+              "name": "The Loyal Disciple",
+              "description": "Take Elenhel as a companion"
+            }
+          },
+          "description": "Take Elenhel as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_COMPANION_TRIGGER_LENS4",
+          "name": "Clarity of Purpose",
+          "localized": {
+            "en-US": {
+              "name": "Clarity of Purpose",
+              "description": "Upgrade the Trigger Lens to the maximum level"
+            }
+          },
+          "description": "Upgrade the Trigger Lens to the maximum level",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_TOP_LEADERBOARD",
+          "name": "I Have the High Ground",
+          "localized": {
+            "en-US": {
+              "name": "I Have the High Ground",
+              "description": "Take the top spot on the leaderboard"
+            }
+          },
+          "description": "Take the top spot on the leaderboard",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_SPEEDRUN_25DAYS",
+          "name": "No Time for 80 Days",
+          "localized": {
+            "en-US": {
+              "name": "No Time for 80 Days",
+              "description": "Complete the game in no more than 25 days (in-game)"
+            }
+          },
+          "description": "Complete the game in no more than 25 days (in-game)",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_SEVEN_COMPANIONS",
+          "name": "Princess and the Seven Companions",
+          "localized": {
+            "en-US": {
+              "name": "Princess and the Seven Companions",
+              "description": "Complete the game with seven different companions"
+            }
+          },
+          "description": "Complete the game with seven different companions",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_QUESTS_80",
+          "name": "It Was the Longest Journey",
+          "localized": {
+            "en-US": {
+              "name": "It Was the Longest Journey",
+              "description": "Complete the game having completed at least 80 quests"
+            }
+          },
+          "description": "Complete the game having completed at least 80 quests",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_EASY",
+          "name": "Story Mode",
+          "localized": {
+            "en-US": {
+              "name": "Story Mode",
+              "description": "Complete the game on Easy difficulty"
+            }
+          },
+          "description": "Complete the game on Easy difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_NORMAL",
+          "name": "The Stainless Parable",
+          "localized": {
+            "en-US": {
+              "name": "The Stainless Parable",
+              "description": "Complete the game on Normal difficulty"
+            }
+          },
+          "description": "Complete the game on Normal difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_HARD",
+          "name": "Weight of the World",
+          "localized": {
+            "en-US": {
+              "name": "Weight of the World",
+              "description": "Complete the game on Hard difficulty"
+            }
+          },
+          "description": "Complete the game on Hard difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_IMPOSSIBLE",
+          "name": "By the blood, sweat, and tears",
+          "localized": {
+            "en-US": {
+              "name": "By the blood, sweat, and tears",
+              "description": "Complete the game on Impossible difficulty"
+            }
+          },
+          "description": "Complete the game on Impossible difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_WARRIOR",
+          "name": "Warrior Princess",
+          "localized": {
+            "en-US": {
+              "name": "Warrior Princess",
+              "description": "Complete the game as a Warrior"
+            }
+          },
+          "description": "Complete the game as a Warrior",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_PALADIN",
+          "name": "Child of the gods",
+          "localized": {
+            "en-US": {
+              "name": "Child of the gods",
+              "description": "Complete the game as a Paladin"
+            }
+          },
+          "description": "Complete the game as a Paladin",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_MAGE",
+          "name": "Princess, Sorceress and Monster Hunter",
+          "localized": {
+            "en-US": {
+              "name": "Princess, Sorceress and Monster Hunter",
+              "description": "Complete the game as a Mage"
+            }
+          },
+          "description": "Complete the game as a Mage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_NO_LOSSES",
+          "name": "The Art of War",
+          "localized": {
+            "en-US": {
+              "name": "The Art of War",
+              "description": "Complete the game without losing any troops"
+            }
+          },
+          "description": "Complete the game without losing any troops",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_STRATEGIST",
+          "name": "The Test of Compassion",
+          "localized": {
+            "en-US": {
+              "name": "The Test of Compassion",
+              "description": "Receive the \"Strategist\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Strategist\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_HEADHUNTER",
+          "name": "This is the Way",
+          "localized": {
+            "en-US": {
+              "name": "This is the Way",
+              "description": "Receive the \"Headhunter\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Headhunter\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_DRAGON_SLAYER",
+          "name": "Dragonborn",
+          "localized": {
+            "en-US": {
+              "name": "Dragonborn",
+              "description": "Receive the \"Dragon Slayer\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Dragon Slayer\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_TREASURE",
+          "name": "Raider of the Lost Chest",
+          "localized": {
+            "en-US": {
+              "name": "Raider of the Lost Chest",
+              "description": "Receive the \"Treasure Searcher\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Treasure Searcher\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_GUARDIAN",
+          "name": "Lux Perpetua",
+          "localized": {
+            "en-US": {
+              "name": "Lux Perpetua",
+              "description": "Receive the \"Guardian Angel\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Guardian Angel\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_ALCHEMY",
+          "name": "Equivalent Exchange",
+          "localized": {
+            "en-US": {
+              "name": "Equivalent Exchange",
+              "description": "Receive the \"Battle Alchemy\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Battle Alchemy\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_TRAPPER",
+          "name": "It's a trap!",
+          "localized": {
+            "en-US": {
+              "name": "It's a trap!",
+              "description": "Receive the \"Trapper\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Trapper\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_REPTILE",
+          "name": "Princess vs. Lizards",
+          "localized": {
+            "en-US": {
+              "name": "Princess vs. Lizards",
+              "description": "Receive the \"Reptile Slayer\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Reptile Slayer\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_UNDEAD",
+          "name": "No More Walking Dead",
+          "localized": {
+            "en-US": {
+              "name": "No More Walking Dead",
+              "description": "Receive the \"Undead Slayer\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Undead Slayer\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_IRON_WARRIOR",
+          "name": "Who are you without your armor?",
+          "localized": {
+            "en-US": {
+              "name": "Who are you without your armor?",
+              "description": "Receive the \"Iron Warrior\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Iron Warrior\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_FIRE_MAGE",
+          "name": "Fireball is always the answer",
+          "localized": {
+            "en-US": {
+              "name": "Fireball is always the answer",
+              "description": "Receive the \"Fire Mage\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Fire Mage\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_HOLY_KNIGHT",
+          "name": "The Once and Future Princess",
+          "localized": {
+            "en-US": {
+              "name": "The Once and Future Princess",
+              "description": "Receive the \"Holy Knight\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Holy Knight\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_STUPID_SLAYER",
+          "name": "One Does Not Simply Learn to Read",
+          "localized": {
+            "en-US": {
+              "name": "One Does Not Simply Learn to Read",
+              "description": "Receive the \"Stupid Slayer\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Stupid Slayer\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_MEDAL_BLIND_RAGE",
+          "name": "A dragon in a small package",
+          "localized": {
+            "en-US": {
+              "name": "A dragon in a small package",
+              "description": "Receive the \"Blind Rage\" III tier medal"
+            }
+          },
+          "description": "Receive the \"Blind Rage\" III tier medal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_HEAL_JIMMY_KRAUD",
+          "name": "Plastic Surgery",
+          "localized": {
+            "en-US": {
+              "name": "Plastic Surgery",
+              "description": "Heal Jimmy Kraud's scars"
+            }
+          },
+          "description": "Heal Jimmy Kraud's scars",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_ELENHEL_DUEL",
+          "name": "Always two, there are",
+          "localized": {
+            "en-US": {
+              "name": "Always two, there are",
+              "description": "Defeat Elenhel in battle"
+            }
+          },
+          "description": "Defeat Elenhel in battle",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_MORON_CLEANSE",
+          "name": "I Used To Be Dark",
+          "localized": {
+            "en-US": {
+              "name": "I Used To Be Dark",
+              "description": "Cleanse Moro Dark's soul"
+            }
+          },
+          "description": "Cleanse Moro Dark's soul",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_MAGNET_KILL",
+          "name": "Shakespearean Tragedy",
+          "localized": {
+            "en-US": {
+              "name": "Shakespearean Tragedy",
+              "description": "Kill Lady Magnet"
+            }
+          },
+          "description": "Kill Lady Magnet",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_MAGNET_SPARE",
+          "name": "Macbeth Reverse",
+          "localized": {
+            "en-US": {
+              "name": "Macbeth Reverse",
+              "description": "Spare Lady Magnet"
+            }
+          },
+          "description": "Spare Lady Magnet",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_VEGET_KILL",
+          "name": "Non-Veget",
+          "localized": {
+            "en-US": {
+              "name": "Non-Veget",
+              "description": "Kill Vlad Veget"
+            }
+          },
+          "description": "Kill Vlad Veget",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_VEGET_ALLY",
+          "name": "Veget Friendly",
+          "localized": {
+            "en-US": {
+              "name": "Veget Friendly",
+              "description": "Form an alliance with Vlad Veget"
+            }
+          },
+          "description": "Form an alliance with Vlad Veget",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_ROLF_REDEEM",
+          "name": "Family Therapy",
+          "localized": {
+            "en-US": {
+              "name": "Family Therapy",
+              "description": "Convince Rolf to change his ways"
+            }
+          },
+          "description": "Convince Rolf to change his ways",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_ERIKA_RETURN",
+          "name": "Till Death Do They Part",
+          "localized": {
+            "en-US": {
+              "name": "Till Death Do They Part",
+              "description": "Make Erika return to her husband"
+            }
+          },
+          "description": "Make Erika return to her husband",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_TIME_PORTAL",
+          "name": "Worldline Shifter",
+          "localized": {
+            "en-US": {
+              "name": "Worldline Shifter",
+              "description": "Travel through the Time Portal"
+            }
+          },
+          "description": "Travel through the Time Portal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_DRAGON_CHOICE",
+          "name": "Dragon, I Choose You!",
+          "localized": {
+            "en-US": {
+              "name": "Dragon, I Choose You!",
+              "description": "Choose your dragon"
+            }
+          },
+          "description": "Choose your dragon",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_GODS_OF_TEANA",
+          "name": "What Did It Cost?",
+          "localized": {
+            "en-US": {
+              "name": "What Did It Cost?",
+              "description": "Collect all eight Stones of the Gods and summon the gods of Teana"
+            }
+          },
+          "description": "Collect all eight Stones of the Gods and summon the gods of Teana",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_KTAHU_DEFEATED",
+          "name": "Ktahu Fhtang",
+          "localized": {
+            "en-US": {
+              "name": "Ktahu Fhtang",
+              "description": "Defeat Ktahu"
+            }
+          },
+          "description": "Defeat Ktahu",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_ZILGADIS_DEFEATED",
+          "name": "We Have Maeglin at Home",
+          "localized": {
+            "en-US": {
+              "name": "We Have Maeglin at Home",
+              "description": "Defeat Zilgadis"
+            }
+          },
+          "description": "Defeat Zilgadis",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_DEMENION_DEFEATED",
+          "name": "Sic semper tyrannis",
+          "localized": {
+            "en-US": {
+              "name": "Sic semper tyrannis",
+              "description": "Defeat Demenion"
+            }
+          },
+          "description": "Defeat Demenion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_BAAL_DEFEATED",
+          "name": "Endless Quest",
+          "localized": {
+            "en-US": {
+              "name": "Endless Quest",
+              "description": "Defeat Baal"
+            }
+          },
+          "description": "Defeat Baal",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_GIANT_SPIDER_DEFEATED",
+          "name": "Spider-Not-Man",
+          "localized": {
+            "en-US": {
+              "name": "Spider-Not-Man",
+              "description": "Defeat Giant spider"
+            }
+          },
+          "description": "Defeat Giant spider",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_GIANT_FROG_DEFEATED",
+          "name": "Frog of War",
+          "localized": {
+            "en-US": {
+              "name": "Frog of War",
+              "description": "Defeat Giant frog"
+            }
+          },
+          "description": "Defeat Giant frog",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_STORY_DRILLER_DEFEATED",
+          "name": "Get Out of the Robot",
+          "localized": {
+            "en-US": {
+              "name": "Get Out of the Robot",
+              "description": "Defeat Driller"
+            }
+          },
+          "description": "Defeat Driller",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_WIN_ALL_CLASSES",
+          "name": "Jill of All Trades",
+          "localized": {
+            "en-US": {
+              "name": "Jill of All Trades",
+              "description": "Complete the game as a Warrior, a Paladin and a Mage"
+            }
+          },
+          "description": "Complete the game as a Warrior, a Paladin and a Mage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_TOWER_OF_EVENTUS",
+          "name": "Game of Death",
+          "localized": {
+            "en-US": {
+              "name": "Game of Death",
+              "description": "Clear all 7 floors of the Tower of Eventus"
+            }
+          },
+          "description": "Clear all 7 floors of the Tower of Eventus",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_MARCH_OF_THE_ORCS",
+          "name": "WAAAGH!",
+          "localized": {
+            "en-US": {
+              "name": "WAAAGH!",
+              "description": "Complete the quest \"Red Scrounger and the March of the Orcs\""
+            }
+          },
+          "description": "Complete the quest \"Red Scrounger and the March of the Orcs\"",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_MEANS_WARRIOR",
+          "name": "Wax On, Wax Off",
+          "localized": {
+            "en-US": {
+              "name": "Wax On, Wax Off",
+              "description": "Complete Captain Means' quest \"Secrets of the Martial Arts\" (Warrior)"
+            }
+          },
+          "description": "Complete Captain Means' quest \"Secrets of the Martial Arts\" (Warrior)",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_MEANS_PALADIN",
+          "name": "Lawful Good",
+          "localized": {
+            "en-US": {
+              "name": "Lawful Good",
+              "description": "Complete Captain Means' quest \"Secrets of the Warriors of Light\" (Paladin)"
+            }
+          },
+          "description": "Complete Captain Means' quest \"Secrets of the Warriors of Light\" (Paladin)",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_MEANS_MAGE",
+          "name": "You're a Wizard, Amelie",
+          "localized": {
+            "en-US": {
+              "name": "You're a Wizard, Amelie",
+              "description": "Complete Captain Means' quest \"Secrets of the Magical Arts\" (Mage)"
+            }
+          },
+          "description": "Complete Captain Means' quest \"Secrets of the Magical Arts\" (Mage)",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_MEANS_ALL",
+          "name": "Triforce",
+          "localized": {
+            "en-US": {
+              "name": "Triforce",
+              "description": "Complete all three of Captain Means' quests"
+            }
+          },
+          "description": "Complete all three of Captain Means' quests",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_ACADEMY_CADET",
+          "name": "An Officer and a Gentlewoman",
+          "localized": {
+            "en-US": {
+              "name": "An Officer and a Gentlewoman",
+              "description": "Complete the quest \"Admission to the Military Academy\""
+            }
+          },
+          "description": "Complete the quest \"Admission to the Military Academy\"",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_MASTER_LOTHAR",
+          "name": "Great Scott!",
+          "localized": {
+            "en-US": {
+              "name": "Great Scott!",
+              "description": "Complete the quest \"The Efforts of Master Lothar\""
+            }
+          },
+          "description": "Complete the quest \"The Efforts of Master Lothar\"",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_WHITE_KRAKEN",
+          "name": "Release the Kraken!",
+          "localized": {
+            "en-US": {
+              "name": "Release the Kraken!",
+              "description": "Defeat the White Kraken"
+            }
+          },
+          "description": "Defeat the White Kraken",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_COMPANION_RAKUSH",
+          "name": "Happy Hour",
+          "localized": {
+            "en-US": {
+              "name": "Happy Hour",
+              "description": "Take Rakush as a companion"
+            }
+          },
+          "description": "Take Rakush as a companion",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_LIVING_SHIELD",
+          "name": "Feed Me, Seymour",
+          "localized": {
+            "en-US": {
+              "name": "Feed Me, Seymour",
+              "description": "Grow the Living Shield to level IV"
+            }
+          },
+          "description": "Grow the Living Shield to level IV",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_LIVING_BOW",
+          "name": "I Am Groot",
+          "localized": {
+            "en-US": {
+              "name": "I Am Groot",
+              "description": "Get a Fruit or a Sprig of the Tree of Life from the Living Bow"
+            }
+          },
+          "description": "Get a Fruit or a Sprig of the Tree of Life from the Living Bow",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_RAVEN_SCROLL",
+          "name": "Quoth the Raven",
+          "localized": {
+            "en-US": {
+              "name": "Quoth the Raven",
+              "description": "Get a Wanderer scroll from the Raven"
+            }
+          },
+          "description": "Get a Wanderer scroll from the Raven",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_DESTROYER_GLOVES",
+          "name": "The Infinity Gauntlets",
+          "localized": {
+            "en-US": {
+              "name": "The Infinity Gauntlets",
+              "description": "Assemble the Gloves of the Destroyer"
+            }
+          },
+          "description": "Assemble the Gloves of the Destroyer",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_HOLY_RING",
+          "name": "One Ring to Rule Them All",
+          "localized": {
+            "en-US": {
+              "name": "One Ring to Rule Them All",
+              "description": "Assemble the Ring of the Holy"
+            }
+          },
+          "description": "Assemble the Ring of the Holy",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_VICTOR_BELT",
+          "name": "Eye of the Tiger",
+          "localized": {
+            "en-US": {
+              "name": "Eye of the Tiger",
+              "description": "Assemble the Belt of the Victor"
+            }
+          },
+          "description": "Assemble the Belt of the Victor",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_SET_INVISIBLE",
+          "name": "Now You See Me",
+          "localized": {
+            "en-US": {
+              "name": "Now You See Me",
+              "description": "Wear all three items of the Invisible Set"
+            }
+          },
+          "description": "Wear all three items of the Invisible Set",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_SET_LIVING",
+          "name": "Circle of Life",
+          "localized": {
+            "en-US": {
+              "name": "Circle of Life",
+              "description": "Wear all three items of the Living Set"
+            }
+          },
+          "description": "Wear all three items of the Living Set",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_SET_LIGHT",
+          "name": "Praise the Sun!",
+          "localized": {
+            "en-US": {
+              "name": "Praise the Sun!",
+              "description": "Wear all three items of the Light Set"
+            }
+          },
+          "description": "Wear all three items of the Light Set",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_SET_LUCKY",
+          "name": "Do You Feel Lucky?",
+          "localized": {
+            "en-US": {
+              "name": "Do You Feel Lucky?",
+              "description": "Wear all three items of the Lucky Set"
+            }
+          },
+          "description": "Wear all three items of the Lucky Set",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_SET_WINTER",
+          "name": "Winter Is Coming",
+          "localized": {
+            "en-US": {
+              "name": "Winter Is Coming",
+              "description": "Wear all three items of the Winter Set"
+            }
+          },
+          "description": "Wear all three items of the Winter Set",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_ORCS_METAMORPH_ALL_FORMS",
+          "name": "The Neverending Axe",
+          "localized": {
+            "en-US": {
+              "name": "The Neverending Axe",
+              "description": "See the Metamorphic Axe in all 7 of its forms"
+            }
+          },
+          "description": "See the Metamorphic Axe in all 7 of its forms",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_CHAMPION_WARRIOR",
+          "name": "Are You Not Entertained?",
+          "localized": {
+            "en-US": {
+              "name": "Are You Not Entertained?",
+              "description": "Become the Champion of the Arena as a Warrior"
+            }
+          },
+          "description": "Become the Champion of the Arena as a Warrior",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_CHAMPION_PALADIN",
+          "name": "Knight in Shining Armor",
+          "localized": {
+            "en-US": {
+              "name": "Knight in Shining Armor",
+              "description": "Become the Champion of the Arena as a Paladin"
+            }
+          },
+          "description": "Become the Champion of the Arena as a Paladin",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_CHAMPION_MAGE",
+          "name": "It's a Kind of Magic",
+          "localized": {
+            "en-US": {
+              "name": "It's a Kind of Magic",
+              "description": "Become the Champion of the Arena as a Mage"
+            }
+          },
+          "description": "Become the Champion of the Arena as a Mage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_CHAMPION_ALL",
+          "name": "There Can Be Only One",
+          "localized": {
+            "en-US": {
+              "name": "There Can Be Only One",
+              "description": "Become the Champion of the Arena as a Warrior, a Paladin and a Mage"
+            }
+          },
+          "description": "Become the Champion of the Arena as a Warrior, a Paladin and a Mage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_WIN_EASY",
+          "name": "Rookie of the Year",
+          "localized": {
+            "en-US": {
+              "name": "Rookie of the Year",
+              "description": "Become the Champion of the Arena on Easy difficulty"
+            }
+          },
+          "description": "Become the Champion of the Arena on Easy difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_WIN_NORMAL",
+          "name": "Raging Bull",
+          "localized": {
+            "en-US": {
+              "name": "Raging Bull",
+              "description": "Become the Champion of the Arena on Normal difficulty"
+            }
+          },
+          "description": "Become the Champion of the Arena on Normal difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_WIN_HARD",
+          "name": "Now I am Free",
+          "localized": {
+            "en-US": {
+              "name": "Now I am Free",
+              "description": "Become the Champion of the Arena on Hard difficulty"
+            }
+          },
+          "description": "Become the Champion of the Arena on Hard difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_WIN_IMPOSSIBLE",
+          "name": "The Suicide Mission",
+          "localized": {
+            "en-US": {
+              "name": "The Suicide Mission",
+              "description": "Become the Champion of the Arena on Impossible difficulty"
+            }
+          },
+          "description": "Become the Champion of the Arena on Impossible difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_UGRYUMY_LOYALTY",
+          "name": "True Neutral",
+          "localized": {
+            "en-US": {
+              "name": "True Neutral",
+              "description": "Fight 4 battles for Grim's school without joining another guild"
+            }
+          },
+          "description": "Fight 4 battles for Grim's school without joining another guild",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_VETERAN",
+          "name": "I'll Be Back",
+          "localized": {
+            "en-US": {
+              "name": "I'll Be Back",
+              "description": "Die in a battle outside the Arena and return as a veteran"
+            }
+          },
+          "description": "Die in a battle outside the Arena and return as a veteran",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_CHAMP_HUNTER_ALL_CONTRACTS",
+          "name": "Skellige Syndrome",
+          "localized": {
+            "en-US": {
+              "name": "Skellige Syndrome",
+              "description": "Complete all 7 contracts of the Hunters' Guild"
+            }
+          },
+          "description": "Complete all 7 contracts of the Hunters' Guild",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_BRIST",
+          "name": "Brist Unchained",
+          "localized": {
+            "en-US": {
+              "name": "Brist Unchained",
+              "description": "Drive the enemy from Brist Island"
+            }
+          },
+          "description": "Drive the enemy from Brist Island",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_CROWN_WARRIOR",
+          "name": "Veni, Vidi, Vici",
+          "localized": {
+            "en-US": {
+              "name": "Veni, Vidi, Vici",
+              "description": "Free Castle Mirr as a Warrior"
+            }
+          },
+          "description": "Free Castle Mirr as a Warrior",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_CROWN_PALADIN",
+          "name": "Crusader Princess",
+          "localized": {
+            "en-US": {
+              "name": "Crusader Princess",
+              "description": "Free Castle Mirr as a Paladin"
+            }
+          },
+          "description": "Free Castle Mirr as a Paladin",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_CROWN_MAGE",
+          "name": "Enchantment!",
+          "localized": {
+            "en-US": {
+              "name": "Enchantment!",
+              "description": "Free Castle Mirr as a Mage"
+            }
+          },
+          "description": "Free Castle Mirr as a Mage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_CROWN_ALL",
+          "name": "You Are Being Rescued",
+          "localized": {
+            "en-US": {
+              "name": "You Are Being Rescued",
+              "description": "Free Castle Mirr as a Warrior, a Paladin and a Mage"
+            }
+          },
+          "description": "Free Castle Mirr as a Warrior, a Paladin and a Mage",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_WIN_EASY",
+          "name": "The Cavalry Has Arrived",
+          "localized": {
+            "en-US": {
+              "name": "The Cavalry Has Arrived",
+              "description": "Free Castle Mirr on Easy difficulty"
+            }
+          },
+          "description": "Free Castle Mirr on Easy difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_WIN_NORMAL",
+          "name": "Die Hard",
+          "localized": {
+            "en-US": {
+              "name": "Die Hard",
+              "description": "Free Castle Mirr on Normal difficulty"
+            }
+          },
+          "description": "Free Castle Mirr on Normal difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_WIN_HARD",
+          "name": "Last Stand",
+          "localized": {
+            "en-US": {
+              "name": "Last Stand",
+              "description": "Free Castle Mirr on Hard difficulty"
+            }
+          },
+          "description": "Free Castle Mirr on Hard difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACH_DEF_WIN_IMPOSSIBLE",
+          "name": "Melioran's Deep",
+          "localized": {
+            "en-US": {
+              "name": "Melioran's Deep",
+              "description": "Free Castle Mirr on Impossible difficulty"
+            }
+          },
+          "description": "Free Castle Mirr on Impossible difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/63910/d45ed4579eefe46d70150d6b5a7d8b5f13c327f2.jpg",
           "groupId": "default"
         }
       ]
@@ -370840,13 +372865,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 15,
+        "earned": 19,
         "total": 50,
-        "percentage": 30
+        "percentage": 38
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-08T16:57:22.000Z",
-      "lastPlayedAt": "2026-12-09T05:21:18.000Z",
+      "lastTrophyAt": "2026-12-09T09:13:24.000Z",
+      "lastPlayedAt": "2026-12-09T09:31:17.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370929,9 +372954,9 @@
           "description": "【CAMPAIGN】Clear Episodes 10 - 12.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/ed26ccfbaa0b2b34c0052d89e3cfdb167c71f5cd.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-09T08:46:57.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/0a95e8408ba12ba6a3c1f6d025b4b61878854514.jpg",
           "groupId": "default"
         },
         {
@@ -370946,9 +372971,9 @@
           "description": "【CAMPAIGN】Clear Casual difficulty or higher.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/bb87c1f23a87a4922a9938f11da0e5aa3081e33f.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-09T08:57:17.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/552fec306e4592c13f936a9394fb03daf5b679b3.jpg",
           "groupId": "default"
         },
         {
@@ -370963,9 +372988,9 @@
           "description": "【CAMPAIGN】Clear Normal difficulty or higher.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/0c667abb077d92a14cf89a5e47171fa28f610ac3.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-09T08:57:17.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/fdfe6c6b412aed8ce3089c2132cd0e66bfb8e296.jpg",
           "groupId": "default"
         },
         {
@@ -371116,9 +373141,9 @@
           "description": "【CAMPAIGN】Stop an enemy bullet with your knife.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/e4128e9946b7d0147b136eb2353edfa195d74766.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-09T09:13:24.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/142c099175f50db745b71ae207b18764f2f99c9b.jpg",
           "groupId": "default"
         },
         {
@@ -591772,7 +593797,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-11-11T14:39:52.000Z",
-      "lastPlayedAt": "2026-12-09T04:30:11.000Z",
+      "lastPlayedAt": "2026-12-09T06:47:56.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,

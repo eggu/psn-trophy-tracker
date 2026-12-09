@@ -1,9 +1,13 @@
 # Recent Trophies
 
-Updated: 2026-12-09 14:42:09 KST
+Updated: 2026-12-10 05:12:58 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-09 18:13:24 KST | Resident Evil Revelations | Living on the Edge | Achievement |
+| 2026-12-09 17:57:17 KST | Resident Evil Revelations | The Dark Forest | Achievement |
+| 2026-12-09 17:57:17 KST | Resident Evil Revelations | The Shores of Purgatory | Achievement |
+| 2026-12-09 17:46:57 KST | Resident Evil Revelations | The Storm is Gone | Achievement |
 | 2026-12-09 01:57:22 KST | Resident Evil Revelations | The Queen Zenobia | Achievement |
 | 2026-12-09 01:56:03 KST | Resident Evil Revelations | A Packaged Deal | Achievement |
 | 2026-12-09 01:22:18 KST | Resident Evil 5 | There's no "I" in Team | Achievement |
@@ -50,7 +54,3 @@ Updated: 2026-12-09 14:42:09 KST
 | 2026-11-18 01:31:43 KST | Resident Evil 5 | Lead Aspirin | Achievement |
 | 2026-11-17 23:58:57 KST | Resident Evil 5 | Stockpile | Achievement |
 | 2026-11-17 19:34:08 KST | Resident Evil 5 | Getaway | Achievement |
-| 2026-11-17 19:34:08 KST | Resident Evil 5 | The Great Escape | Achievement |
-| 2026-11-17 18:28:39 KST | Resident Evil 5 | Stop, Drop, & Roll | Achievement |
-| 2026-11-17 17:51:17 KST | Resident Evil 5 | Take It to the Max | Achievement |
-| 2026-11-17 17:42:29 KST | Resident Evil 5 | Let's Get This Party Started\! | Achievement |

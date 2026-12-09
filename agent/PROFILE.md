@@ -1,6 +1,6 @@
 # PSN Profile — eggu\_
 
-Updated: 2026-12-09 14:35:21 KST
+Updated: 2026-12-10 05:05:04 KST
 
 Level: 287
 Level progress: 3%
@@ -18,9 +18,9 @@ Completed games: 7
 
 ## Steam — Eggu
 
-Updated: 2026-12-09 14:42:09 KST
-Achievements: 3821/38767
-Games with achievements: 664
+Updated: 2026-12-10 05:12:58 KST
+Achievements: 3825/38884
+Games with achievements: 665
 Completed games: 19
 
-Combined earned: 6333
+Combined earned: 6337

@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-09 14:42:09 KST
+Updated: 2026-12-10 05:12:58 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -263,6 +263,7 @@ Dates: KST. Detail: games/{id}.md
 | BIT.TRIP BEAT | steam-63700 | Steam | 7/26 (27%) | N/A | 2013-06-26 |
 | BIT.TRIP RUNNER | steam-63710 | Steam | 0/26 (0%) | N/A | Unknown |
 | Delve Deeper | steam-63800 | Steam | 12/50 (24%) | N/A | 2014-05-17 |
+| King's Bounty: Crossworlds | steam-63910 | Steam | 0/117 (0%) | N/A | Unknown |
 | Dungeon Defenders | steam-65800 | Steam | 6/171 (4%) | N/A | 2011-11-18 |
 | The Bureau: XCOM Declassified | steam-65930 | Steam | 12/41 (29%) | N/A | 2018-09-03 |
 | Sid Meier's Civilization: Beyond Earth | steam-65980 | Steam | 53/90 (59%) | N/A | 2021-09-19 |
@@ -354,7 +355,7 @@ Dates: KST. Detail: games/{id}.md
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 15/50 (30%) | N/A | 2026-12-09 |
+| Resident Evil Revelations | steam-222480 | Steam | 19/50 (38%) | N/A | 2026-12-09 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |
