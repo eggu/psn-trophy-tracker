@@ -12,14 +12,15 @@ it('renders compact Korean views with remaining first, precise KST dates and mea
   expect(docs.changes).toContain('No trophy changes since previous sync.');
   expect(docs.games.split('\n').filter(line => line.startsWith('| '))).toHaveLength(current.games.length + 2);
   expect(docs.games).not.toContain('iconUrl');
-  expect(docs.recent.split('\n').filter(line => line.startsWith('| '))).toHaveLength(52);
+  const earnedCount = current.games.flatMap(game => game.trophies).filter(trophy => trophy.earned).length;
+  expect(docs.recent.split('\n').filter(line => line.startsWith('| '))).toHaveLength(Math.min(earnedCount, 50) + 2);
   const detail = docs[`game/${code.id}`];
   const earned = code.trophies.filter(trophy => trophy.earned);
   const remaining = code.trophies.filter(trophy => !trophy.earned);
   const lastEarned = earned.reduce<string | null>((latest, trophy) => trophy.earnedAt && (!latest || Date.parse(trophy.earnedAt) > Date.parse(latest)) ? trophy.earnedAt : latest, null);
   expect(detail.indexOf('Remaining Trophies')).toBeLessThan(detail.indexOf('Earned Trophies'));
-  expect(detail.match(/- \[ \]/g)).toHaveLength(remaining.length);
-  expect(detail.match(/- \[x\]/g)).toHaveLength(earned.length);
+  expect(detail.match(/- \[ \]/g) ?? []).toHaveLength(remaining.length);
+  expect(detail.match(/- \[x\]/g) ?? []).toHaveLength(earned.length);
   expect(detail).toContain(`Updated: ${kst(current.profile.lastSuccessfulSync)}`);
   expect(detail).toContain(`Progress: ${code.progress.earned}/${code.progress.total} (${code.progress.percentage}%)`);
   expect(detail).toContain(`Last trophy: ${kst(lastEarned)}`);
@@ -118,7 +119,7 @@ it('writes the requested repository Markdown layout with working relative links'
     expect(readme).not.toContain('](/agent/');
     expect((await fs.readdir(path.join(dir, 'games'))).sort()).toEqual(current.games.map(game => `${game.id}.md`).sort());
     const code = await fs.readFile(path.join(dir, 'games/NPWR12310_00.md'), 'utf8');
-    expect(code.match(/- \[ \]/g)).toHaveLength(game.trophies.filter(trophy => !trophy.earned).length);
-    expect(code.match(/- \[x\]/g)).toHaveLength(game.trophies.filter(trophy => trophy.earned).length);
+    expect(code.match(/- \[ \]/g) ?? []).toHaveLength(game.trophies.filter(trophy => !trophy.earned).length);
+    expect(code.match(/- \[x\]/g) ?? []).toHaveLength(game.trophies.filter(trophy => trophy.earned).length);
   } finally { await fs.rm(dir, { recursive: true, force: true }); }
 });

@@ -2,6 +2,7 @@ import { it, expect } from 'vitest';
 import fs from 'node:fs/promises';
 import worker from '../worker/src/index.js';
 import { selectHistoryEntry } from '../worker/src/history.js';
+import type { CanonicalSnapshot } from '../schemas/index.js';
 
 it('selects the closest prior snapshot, not the oldest or current snapshot', () => {
   const entries = [1, 2, 3, 4].map(day => ({ timestamp: `2026-09-0${day}T00:00:00Z`, path: `${day}` }));
@@ -19,9 +20,11 @@ it('serves current data and loads only the index + one history snapshot for chan
     try { return new Response(await fs.readFile(`dashboard/dist${path}`, 'utf8'), { headers: { 'content-type': 'application/json' } }); }
     catch { return new Response('missing', { status: 404 }); }
   } } };
-  const response = await worker.fetch(new Request('https://example.com/api/v1/games/NPWR12310_00/trophies'), env);
+  const current: CanonicalSnapshot = JSON.parse(await fs.readFile('data/current.json', 'utf8'));
+  const game = current.games.find(game => game.trophies.length > 0)!;
+  const response = await worker.fetch(new Request(`https://example.com/api/v1/games/${game.id}/trophies`), env);
   expect(response.status).toBe(200);
-  expect((await response.json() as any).total).toBe(30);
+  expect((await response.json() as any).total).toBe(game.trophies.length);
   expect(paths).toEqual(['/data/current.json']);
   paths.length = 0;
   const changes = await worker.fetch(new Request('https://example.com/api/v1/changes'), env);
