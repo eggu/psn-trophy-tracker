@@ -2,7 +2,7 @@
 
 ID: steam-300
 Platform: Steam
-Updated: 2026-12-10 05:12:58 KST
+Updated: 2026-12-10 22:26:58 KST
 
 Progress: 3/54 (6%)
 Platinum: N/A

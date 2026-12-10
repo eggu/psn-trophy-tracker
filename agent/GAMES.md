@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-10 05:12:58 KST
+Updated: 2026-12-10 22:26:58 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -209,7 +209,7 @@ Dates: KST. Detail: games/{id}.md
 | Warhammer 40,000: Dawn of War II - Chaos Rising | steam-20570 | Steam | 0/73 (0%) | N/A | Unknown |
 | Shatter | steam-20820 | Steam | 0/30 (0%) | N/A | Unknown |
 | The Witcher 2: Assassins of Kings Enhanced Edition | steam-20920 | Steam | 0/52 (0%) | N/A | Unknown |
-| Resident Evil 5 | steam-21690 | Steam | 53/70 (76%) | N/A | 2026-12-09 |
+| Resident Evil 5 | steam-21690 | Steam | 55/70 (79%) | N/A | 2026-12-10 |
 | BRINK | steam-22350 | Steam | 9/43 (21%) | N/A | 2013-10-13 |
 | Fallout: New Vegas | steam-22380 | Steam | 22/75 (29%) | N/A | 2012-11-03 |
 | King's Bounty: The Legend | steam-25900 | Steam | 0/64 (0%) | N/A | Unknown |
@@ -355,7 +355,7 @@ Dates: KST. Detail: games/{id}.md
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 19/50 (38%) | N/A | 2026-12-09 |
+| Resident Evil Revelations | steam-222480 | Steam | 20/50 (40%) | N/A | 2026-12-10 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |

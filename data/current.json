@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-09T20:12:58.571Z",
-    "lastSuccessfulSync": "2026-12-09T20:12:58.571Z",
+    "generatedAt": "2026-12-10T13:26:58.898Z",
+    "lastSuccessfulSync": "2026-12-10T13:26:58.898Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-09T20:05:04.989Z"
+    "lastSuccessfulSync": "2026-12-10T13:19:27.848Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3825,
+      "earned": 3828,
       "total": 38884
     },
     "games": {
       "total": 665,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-09T20:12:58.571Z"
+    "lastSuccessfulSync": "2026-12-10T13:26:58.897Z"
   },
   "games": [
     {
@@ -233820,13 +233820,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/21690/header.jpg",
       "progress": {
-        "earned": 53,
+        "earned": 55,
         "total": 70,
-        "percentage": 76
+        "percentage": 79
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-08T16:22:18.000Z",
-      "lastPlayedAt": "2026-12-09T18:41:50.000Z",
+      "lastTrophyAt": "2026-12-10T06:45:55.000Z",
+      "lastPlayedAt": "2026-12-10T11:25:40.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -234691,9 +234691,9 @@
           "description": "Build up a certain level of trust with your partner.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/8af44553fcc3ce664e2ac3acce19632afcdd51df.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-10T06:45:55.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/66bc1a73384a357b0d1dc08fa27ca18e3a9692ff.jpg",
           "groupId": "default"
         },
         {
@@ -234793,9 +234793,9 @@
           "description": "Chain a 40-defeated combo in Team Slayers.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/6e05cd72b7f63abd44bb0ccb83b39c66feb0d02b.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-10T05:20:16.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/ffc04b68b43d665721349e4a0e5f5d22010b8eb7.jpg",
           "groupId": "default"
         },
         {
@@ -291328,14 +291328,14 @@
         },
         {
           "id": "ACH_ORCS_METAMORPH_ALL_FORMS",
-          "name": "The Neverending Axe",
+          "name": "The Neverending Axel",
           "localized": {
             "en-US": {
-              "name": "The Neverending Axe",
-              "description": "See the Metamorphic Axe in all 7 of its forms"
+              "name": "The Neverending Axel",
+              "description": "See the Metamorphic Axel in all 7 of its forms"
             }
           },
-          "description": "See the Metamorphic Axe in all 7 of its forms",
+          "description": "See the Metamorphic Axel in all 7 of its forms",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -372865,13 +372865,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 19,
+        "earned": 20,
         "total": 50,
-        "percentage": 38
+        "percentage": 40
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-09T09:13:24.000Z",
-      "lastPlayedAt": "2026-12-09T09:31:17.000Z",
+      "lastTrophyAt": "2026-12-10T12:51:25.000Z",
+      "lastPlayedAt": "2026-12-10T13:12:26.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373175,9 +373175,9 @@
           "description": "【CAMPAIGN】Defeat 10 Oozes with headshots.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/e5f2465f8fcbbf38327c959cbff6a070b1bf8888.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-10T12:51:25.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/43aa92739897b8328843f8cd783a66102861d554.jpg",
           "groupId": "default"
         },
         {

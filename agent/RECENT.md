@@ -1,9 +1,12 @@
 # Recent Trophies
 
-Updated: 2026-12-10 05:12:58 KST
+Updated: 2026-12-10 22:26:58 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-10 21:51:25 KST | Resident Evil Revelations | Bamboozle the Oozes | Achievement |
+| 2026-12-10 15:45:55 KST | Resident Evil 5 | Who Do You Trust? | Achievement |
+| 2026-12-10 14:20:16 KST | Resident Evil 5 | It Takes Two to Tango | Achievement |
 | 2026-12-09 18:13:24 KST | Resident Evil Revelations | Living on the Edge | Achievement |
 | 2026-12-09 17:57:17 KST | Resident Evil Revelations | The Dark Forest | Achievement |
 | 2026-12-09 17:57:17 KST | Resident Evil Revelations | The Shores of Purgatory | Achievement |
@@ -51,6 +54,3 @@ Updated: 2026-12-10 05:12:58 KST
 | 2026-11-18 05:30:43 KST | Resident Evil 5 | Ride the Lightning | Achievement |
 | 2026-11-18 04:57:25 KST | Resident Evil 5 | Veteran | Achievement |
 | 2026-11-18 03:10:09 KST | Resident Evil 5 | Heart Stopper | Achievement |
-| 2026-11-18 01:31:43 KST | Resident Evil 5 | Lead Aspirin | Achievement |
-| 2026-11-17 23:58:57 KST | Resident Evil 5 | Stockpile | Achievement |
-| 2026-11-17 19:34:08 KST | Resident Evil 5 | Getaway | Achievement |
