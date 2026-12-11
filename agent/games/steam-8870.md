@@ -1,10 +1,10 @@
-# BioShock Infinite
+# BioShock Infinite: Legacy Edition
 
 ID: steam-8870
 Platform: Steam
-Updated: 2026-12-10 22:26:58 KST
+Updated: 2026-12-11 18:04:35 KST
 
-Progress: 37/80 (46%)
+Progress: 37/83 (45%)
 Platinum: N/A
 Last trophy: 2014-04-20 21:43:24 KST
 
@@ -12,7 +12,7 @@ Last trophy: 2014-04-20 21:43:24 KST
 
 | Grade | Earned | Total |
 | --- | --- | --- |
-| Achievement | 37 | 80 |
+| Achievement | 37 | 83 |
 
 ## Remaining Trophies
 
@@ -144,6 +144,15 @@ Last trophy: 2014-04-20 21:43:24 KST
 
 - [ ] 예상 밖의 일 — Achievement
   - 몸이 보이지 않는 동안 엿보기 톰을 사용해 근거리 공격으로 15명의 적을 쓰러뜨렸습니다.
+
+- [ ] 진정한 축제꾼 — Achievement
+  - No description supplied by the platform.
+
+- [ ] 총격전에 스카이후크를 가져오다 — Achievement
+  - No description supplied by the platform.
+
+- [ ] 컬럼비아 관광객 — Achievement
+  - No description supplied by the platform.
 
 ## Earned Trophies
 

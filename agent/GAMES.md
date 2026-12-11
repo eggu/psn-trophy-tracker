@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-10 22:26:58 KST
+Updated: 2026-12-11 18:04:35 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -192,7 +192,7 @@ Dates: KST. Detail: games/{id}.md
 | Plants vs. Zombies: Game of the Year | steam-3590 | Steam | 11/21 (52%) | N/A | 2011-05-27 |
 | Shank | steam-6120 | Steam | 3/12 (25%) | N/A | 2015-11-15 |
 | BioShock 2 | steam-8850 | Steam | 0/68 (0%) | N/A | Unknown |
-| BioShock Infinite | steam-8870 | Steam | 37/80 (46%) | N/A | 2014-04-20 |
+| BioShock Infinite: Legacy Edition | steam-8870 | Steam | 37/83 (45%) | N/A | 2014-04-20 |
 | Sid Meier's Civilization V | steam-8930 | Steam | 85/286 (30%) | N/A | 2017-01-29 |
 | Borderlands GOTY | steam-8980 | Steam | 55/80 (69%) | N/A | 2011-08-03 |
 | RAGE | steam-9200 | Steam | 16/60 (27%) | N/A | 2014-12-28 |
@@ -209,7 +209,7 @@ Dates: KST. Detail: games/{id}.md
 | Warhammer 40,000: Dawn of War II - Chaos Rising | steam-20570 | Steam | 0/73 (0%) | N/A | Unknown |
 | Shatter | steam-20820 | Steam | 0/30 (0%) | N/A | Unknown |
 | The Witcher 2: Assassins of Kings Enhanced Edition | steam-20920 | Steam | 0/52 (0%) | N/A | Unknown |
-| Resident Evil 5 | steam-21690 | Steam | 55/70 (79%) | N/A | 2026-12-10 |
+| Resident Evil 5 | steam-21690 | Steam | 56/70 (80%) | N/A | 2026-12-11 |
 | BRINK | steam-22350 | Steam | 9/43 (21%) | N/A | 2013-10-13 |
 | Fallout: New Vegas | steam-22380 | Steam | 22/75 (29%) | N/A | 2012-11-03 |
 | King's Bounty: The Legend | steam-25900 | Steam | 0/64 (0%) | N/A | Unknown |
@@ -355,7 +355,7 @@ Dates: KST. Detail: games/{id}.md
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 20/50 (40%) | N/A | 2026-12-10 |
+| Resident Evil Revelations | steam-222480 | Steam | 21/50 (42%) | N/A | 2026-12-11 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |
@@ -620,8 +620,8 @@ Dates: KST. Detail: games/{id}.md
 | Hard Reset Redux | steam-407810 | Steam | 0/115 (0%) | N/A | Unknown |
 | Message Quest | steam-408280 | Steam | 4/18 (22%) | N/A | 2016-04-12 |
 | X-Morph: Defense | steam-408410 | Steam | 0/40 (0%) | N/A | Unknown |
-| BioShock Remastered | steam-409710 | Steam | 2/65 (3%) | N/A | 2019-06-07 |
-| BioShock 2 Remastered | steam-409720 | Steam | 0/53 (0%) | N/A | Unknown |
+| BioShock: Legacy Edition | steam-409710 | Steam | 2/68 (3%) | N/A | 2019-06-07 |
+| BioShock 2: Legacy Edition | steam-409720 | Steam | 0/56 (0%) | N/A | Unknown |
 | EARTH DEFENSE FORCE 4.1  The Shadow of New Despair | steam-410320 | Steam | 0/51 (0%) | N/A | Unknown |
 | System Shock: Enhanced Edition | steam-410710 | Steam | 0/6 (0%) | N/A | Unknown |
 | Forts | steam-410900 | Steam | 0/68 (0%) | N/A | Unknown |

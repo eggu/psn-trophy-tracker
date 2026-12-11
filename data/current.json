@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-10T13:26:58.898Z",
-    "lastSuccessfulSync": "2026-12-10T13:26:58.898Z",
+    "generatedAt": "2026-12-11T09:04:35.060Z",
+    "lastSuccessfulSync": "2026-12-11T09:04:35.060Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-10T13:19:27.848Z"
+    "lastSuccessfulSync": "2026-12-11T08:57:26.434Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3828,
-      "total": 38884
+      "earned": 3830,
+      "total": 38893
     },
     "games": {
       "total": 665,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-10T13:26:58.897Z"
+    "lastSuccessfulSync": "2026-12-11T09:04:35.060Z"
   },
   "games": [
     {
@@ -212851,15 +212851,15 @@
     },
     {
       "id": "steam-8870",
-      "name": "BioShock Infinite",
+      "name": "BioShock Infinite: Legacy Edition",
       "platform": [
         "Steam"
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/8870/header.jpg",
       "progress": {
         "earned": 37,
-        "total": 80,
-        "percentage": 46
+        "total": 83,
+        "percentage": 45
       },
       "platinumEarned": false,
       "lastTrophyAt": "2014-04-20T12:43:24.000Z",
@@ -214561,6 +214561,69 @@
           "earned": false,
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/8870/e5fa4d6378de2a50ca39019eb6a6aa0802add3aa.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1161",
+          "name": "True Carnie",
+          "localized": {
+            "ko-KR": {
+              "name": "진정한 축제꾼",
+              "description": ""
+            },
+            "en-US": {
+              "name": "True Carnie",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/8870/59812665e636a7396199602e480d31696f7a1c61.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1162",
+          "name": "Brought a Sky-Hook to a Gun Fight",
+          "localized": {
+            "ko-KR": {
+              "name": "총격전에 스카이후크를 가져오다",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Brought a Sky-Hook to a Gun Fight",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/8870/6386bf0e622be6c6f814d4757cfac5b4cd5da82a.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1163",
+          "name": "Columbian Tourist",
+          "localized": {
+            "ko-KR": {
+              "name": "컬럼비아 관광객",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Columbian Tourist",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/8870/adb4f78a5432b631f03c2313c15fc171667f053e.jpg",
           "groupId": "default"
         }
       ]
@@ -233820,13 +233883,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/21690/header.jpg",
       "progress": {
-        "earned": 55,
+        "earned": 56,
         "total": 70,
-        "percentage": 79
+        "percentage": 80
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-10T06:45:55.000Z",
-      "lastPlayedAt": "2026-12-10T11:25:40.000Z",
+      "lastTrophyAt": "2026-12-10T17:18:52.000Z",
+      "lastPlayedAt": "2026-12-11T08:41:58.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -234776,9 +234839,9 @@
           "description": "Chain a 20-defeated combo in Slayers.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/f6716e56e6bb11e2c8b4d92f1b982274c0379448.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-10T17:18:52.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/9c49ecc827d974c7007c5ceb7e5ea4024a65afbf.jpg",
           "groupId": "default"
         },
         {
@@ -369990,7 +370053,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-08T07:16:57.000Z",
-      "lastPlayedAt": "2026-12-08T11:04:22.000Z",
+      "lastPlayedAt": "2026-12-10T15:06:22.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -372865,13 +372928,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 20,
+        "earned": 21,
         "total": 50,
-        "percentage": 40
+        "percentage": 42
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-10T12:51:25.000Z",
-      "lastPlayedAt": "2026-12-10T13:12:26.000Z",
+      "lastTrophyAt": "2026-12-10T15:48:42.000Z",
+      "lastPlayedAt": "2026-12-11T08:42:40.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373651,9 +373714,9 @@
           "description": "【RAID MODE】Clear a stage at 5 levels lower than the recommended level.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/d37b354d805c7fc7215758a864d192bc618884e4.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-10T15:48:42.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/a76dd68d99b81037aac887fcb819a28b8b63b420.jpg",
           "groupId": "default"
         },
         {
@@ -568777,7 +568840,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-07T19:32:07.000Z",
-      "lastPlayedAt": "2026-12-08T03:13:22.000Z",
+      "lastPlayedAt": "2026-12-10T14:58:40.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -703331,14 +703394,14 @@
     },
     {
       "id": "steam-409710",
-      "name": "BioShock Remastered",
+      "name": "BioShock: Legacy Edition",
       "platform": [
         "Steam"
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/409710/header.jpg",
       "progress": {
         "earned": 2,
-        "total": 65,
+        "total": 68,
         "percentage": 3
       },
       "platinumEarned": false,
@@ -704727,19 +704790,82 @@
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409710/a94b5a74a5514cb5b3e0b5f37814d479f67d5d06.jpg",
           "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1156",
+          "name": "Black Box Recovery",
+          "localized": {
+            "ko-KR": {
+              "name": "블랙박스 회수",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Black Box Recovery",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409710/784380a0ebc25f18bf4396d841aebfabf363636a.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1116",
+          "name": "Valedictorian",
+          "localized": {
+            "ko-KR": {
+              "name": "수석 졸업생",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Valedictorian",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409710/d4315d0365894b106096fb679ca9115c48618bc0.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1155",
+          "name": "Brought a Wrench to a Gun Fight",
+          "localized": {
+            "ko-KR": {
+              "name": "총격전에 렌치를 가져오다",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Brought a Wrench to a Gun Fight",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409710/3a31a9ec741c6eb70028a02351e64149b52deab0.jpg",
+          "groupId": "default"
         }
       ]
     },
     {
       "id": "steam-409720",
-      "name": "BioShock 2 Remastered",
+      "name": "BioShock 2: Legacy Edition",
       "platform": [
         "Steam"
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/409720/header.jpg",
       "progress": {
         "earned": 0,
-        "total": 53,
+        "total": 56,
         "percentage": 0
       },
       "platinumEarned": false,
@@ -705875,6 +706001,69 @@
           "earned": false,
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409720/b5e89072eb81a2e01d2c28fcb8a2a50ee29b36c6.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1444",
+          "name": "Brought a Drill to a Gun Fight",
+          "localized": {
+            "ko-KR": {
+              "name": "총격전에 드릴을 가져오다",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Brought a Drill to a Gun Fight",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409720/2ea4991c90fb2002b01928162dbe2db793e36116.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1666",
+          "name": "Archaeologist",
+          "localized": {
+            "ko-KR": {
+              "name": "고고학자",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Archaeologist",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409720/8f2ed382b1a0caaf6c1b1959487fc452359167c4.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ACHIEVEMENT_1111",
+          "name": "Safe and Sound",
+          "localized": {
+            "ko-KR": {
+              "name": "안전제일",
+              "description": ""
+            },
+            "en-US": {
+              "name": "Safe and Sound",
+              "description": ""
+            }
+          },
+          "description": "",
+          "grade": "achievement",
+          "hidden": true,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/409720/ac07ea206253a77168201695a5521cf9fcdde39a.jpg",
           "groupId": "default"
         }
       ]
