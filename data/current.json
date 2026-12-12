@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-11T09:04:35.060Z",
-    "lastSuccessfulSync": "2026-12-11T09:04:35.060Z",
+    "generatedAt": "2026-12-12T05:34:54.582Z",
+    "lastSuccessfulSync": "2026-12-12T05:34:54.582Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-11T08:57:26.434Z"
+    "lastSuccessfulSync": "2026-12-12T05:26:24.158Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3830,
+      "earned": 3834,
       "total": 38893
     },
     "games": {
       "total": 665,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-11T09:04:35.060Z"
+    "lastSuccessfulSync": "2026-12-12T05:34:54.581Z"
   },
   "games": [
     {
@@ -1868,12 +1868,12 @@
       "localization": {
         "ko-KR": {
           "trophySetVersion": "01.00",
-          "checkedAt": "2026-11-02T14:55:50.065Z",
+          "checkedAt": "2026-12-12T05:26:03.264Z",
           "status": "available"
         },
         "en-US": {
           "trophySetVersion": "01.00",
-          "checkedAt": "2026-11-02T14:55:50.589Z",
+          "checkedAt": "2026-12-12T05:26:04.147Z",
           "status": "available"
         }
       },
@@ -1884,8 +1884,8 @@
       "trophySetVersion": "01.00",
       "progress": {
         "earned": 8,
-        "total": 47,
-        "percentage": 17
+        "total": 52,
+        "percentage": 16
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-11-02T12:18:18Z",
@@ -1901,7 +1901,7 @@
         },
         "silver": {
           "earned": 7,
-          "total": 41
+          "total": 46
         },
         "bronze": {
           "earned": 0,
@@ -2895,6 +2895,111 @@
           "earnedAt": null,
           "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR51230_00/edf2de33-01af-49c4-91b7-5e590d2344da.png",
           "groupId": "006"
+        },
+        {
+          "id": 47,
+          "name": "5-Star Performance: Geralt of Rivia",
+          "localized": {
+            "ko-KR": {
+              "name": "5성급 공연: Geralt of Rivia",
+              "description": "Geralt of Rivia'에서 5성급 완벽한 평가를 달성하세요."
+            },
+            "en-US": {
+              "name": "5-Star Performance: Geralt of Rivia",
+              "description": "Achieve a perfect 5-star rating on 'Geralt of Rivia'."
+            }
+          },
+          "description": "Achieve a perfect 5-star rating on 'Geralt of Rivia'.",
+          "grade": "silver",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR51230_00/c03888e1-0422-4326-b929-382ff13fe83d.png",
+          "groupId": "007"
+        },
+        {
+          "id": 48,
+          "name": "5-Star Performance: Sword of Destiny",
+          "localized": {
+            "ko-KR": {
+              "name": "5성급 공연: Sword of Destiny",
+              "description": "Sword of Destiny'에서 5성급 완벽한 평가를 달성하세요."
+            },
+            "en-US": {
+              "name": "5-Star Performance: Sword of Destiny",
+              "description": "Achieve a perfect 5-star rating on 'Sword of Destiny'."
+            }
+          },
+          "description": "Achieve a perfect 5-star rating on 'Sword of Destiny'.",
+          "grade": "silver",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR51230_00/c03888e1-0422-4326-b929-382ff13fe83d.png",
+          "groupId": "007"
+        },
+        {
+          "id": 49,
+          "name": "5-Star Performance: Der Freischütz",
+          "localized": {
+            "ko-KR": {
+              "name": "5성급 공연: 마탄의 사수",
+              "description": "마탄의 사수'에서 5성급 완벽한 평가를 달성하세요."
+            },
+            "en-US": {
+              "name": "5-Star Performance: Der Freischütz",
+              "description": "Achieve a perfect 5-star rating on 'Der Freischütz'."
+            }
+          },
+          "description": "Achieve a perfect 5-star rating on 'Der Freischütz'.",
+          "grade": "silver",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR51230_00/c03888e1-0422-4326-b929-382ff13fe83d.png",
+          "groupId": "007"
+        },
+        {
+          "id": 50,
+          "name": "5-Star Performance: The Firebird",
+          "localized": {
+            "ko-KR": {
+              "name": "5성급 공연: 불새",
+              "description": "불새'에서 5성급 완벽한 평가를 달성하세요."
+            },
+            "en-US": {
+              "name": "5-Star Performance: The Firebird",
+              "description": "Achieve a perfect 5-star rating on 'The Firebird'."
+            }
+          },
+          "description": "Achieve a perfect 5-star rating on 'The Firebird'.",
+          "grade": "silver",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR51230_00/c03888e1-0422-4326-b929-382ff13fe83d.png",
+          "groupId": "007"
+        },
+        {
+          "id": 51,
+          "name": "5-Star Performance: Gnomus",
+          "localized": {
+            "ko-KR": {
+              "name": "5성급 공연: 난쟁이",
+              "description": "난쟁이'에서 5성급 완벽한 평가를 달성하세요."
+            },
+            "en-US": {
+              "name": "5-Star Performance: Gnomus",
+              "description": "Achieve a perfect 5-star rating on 'Gnomus'."
+            }
+          },
+          "description": "Achieve a perfect 5-star rating on 'Gnomus'.",
+          "grade": "silver",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR51230_00/c03888e1-0422-4326-b929-382ff13fe83d.png",
+          "groupId": "007"
         }
       ]
     },
@@ -233889,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-10T17:18:52.000Z",
-      "lastPlayedAt": "2026-12-11T08:41:58.000Z",
+      "lastPlayedAt": "2026-12-12T05:25:44.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370053,7 +370158,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-08T07:16:57.000Z",
-      "lastPlayedAt": "2026-12-10T15:06:22.000Z",
+      "lastPlayedAt": "2026-12-11T13:44:54.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -372928,13 +373033,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 21,
+        "earned": 25,
         "total": 50,
-        "percentage": 42
+        "percentage": 50
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-10T15:48:42.000Z",
-      "lastPlayedAt": "2026-12-11T08:42:40.000Z",
+      "lastTrophyAt": "2026-12-11T15:59:45.000Z",
+      "lastPlayedAt": "2026-12-11T16:27:15.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373323,9 +373428,9 @@
           "description": "【CAMPAIGN】Swim in the Solarium.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/26ab99a502448cc9c315be6f0b1c767c2853d72d.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-11T08:59:58.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/4c93440a6722ff2478ea0ee7bbe5b79d882ddf2c.jpg",
           "groupId": "default"
         },
         {
@@ -373374,9 +373479,9 @@
           "description": "【RAID MODE】Clear all stages in Raid mode on Chasm.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/1f500c91de0e822ca30a3d81c530277095a4a13d.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-11T15:46:19.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/c0d7fa76a0c683e075213b7c871af8dea1bd7262.jpg",
           "groupId": "default"
         },
         {
@@ -373510,9 +373615,9 @@
           "description": "【RAID MODE】Reach player level 10.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/2c34d93c8a9fd1d2193835e306bf81fe8e139a10.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-11T13:26:07.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/f508d3dc10ad737e7125465d8aae95b182e5bbed.jpg",
           "groupId": "default"
         },
         {
@@ -373765,9 +373870,9 @@
           "description": "【RAID MODE】Acquire 50 bonuses.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/2ceaa599e11daabc6e032e31ca1455b6891359ee.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-11T15:59:45.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/6ca9f6349923d805bba2df13b598d9594fb90d61.jpg",
           "groupId": "default"
         },
         {
@@ -559631,14 +559736,14 @@
           "localized": {
             "ko-KR": {
               "name": "동물 농장",
-              "description": "비바리움 수용력 50에 도달하십시오"
+              "description": "비바리움 수용력 250에 도달하십시오"
             },
             "en-US": {
               "name": "Animal Farm",
-              "description": "Reach 50 Vivarium capacity."
+              "description": "Reach 250 Vivarium capacity."
             }
           },
-          "description": "Reach 50 Vivarium capacity.",
+          "description": "Reach 250 Vivarium capacity.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -568840,7 +568945,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-07T19:32:07.000Z",
-      "lastPlayedAt": "2026-12-10T14:58:40.000Z",
+      "lastPlayedAt": "2026-12-11T13:43:11.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,

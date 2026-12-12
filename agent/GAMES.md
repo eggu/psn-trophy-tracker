@@ -1,13 +1,13 @@
 # Games
 
-Updated: 2026-12-11 18:04:35 KST
+Updated: 2026-12-12 14:34:54 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
 | --- | --- | --- | --- | --- | --- |
 | 기원: 변이 | NPWR27452_00 | PS5 | 2/36 (4%) | No | 2026-11-12 |
 | RESIDENT EVIL 2 | NPWR26027_00 | PS5 | 4/45 (5%) | No | 2026-11-06 |
-| Maestro\_Trophies\_Main | NPWR51230_00 | PS5 | 8/47 (17%) | No | 2026-11-02 |
+| Maestro\_Trophies\_Main | NPWR51230_00 | PS5 | 8/52 (16%) | No | 2026-11-02 |
 | Crow Country Trophies | NPWR43973_00 | PS5 | 9/16 (52%) | No | 2026-10-30 |
 | 콜 오브 듀티®: 모던 워페어 II 2022 | NPWR24223_00 | PS5 | 3/176 (5%) | No | 2026-10-24 |
 | SILENT HILL f | NPWR42395_00 | PS5 | 54/57 (95%) | No | 2026-10-07 |
@@ -355,7 +355,7 @@ Dates: KST. Detail: games/{id}.md
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 21/50 (42%) | N/A | 2026-12-11 |
+| Resident Evil Revelations | steam-222480 | Steam | 25/50 (50%) | N/A | 2026-12-12 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |

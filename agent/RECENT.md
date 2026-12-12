@@ -1,9 +1,13 @@
 # Recent Trophies
 
-Updated: 2026-12-11 18:04:35 KST
+Updated: 2026-12-12 14:34:54 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-12 00:59:45 KST | Resident Evil Revelations | Bonus Ace | Achievement |
+| 2026-12-12 00:46:19 KST | Resident Evil Revelations | First Circle Traveler | Achievement |
+| 2026-12-11 22:26:07 KST | Resident Evil Revelations | Moving on Up | Achievement |
+| 2026-12-11 17:59:58 KST | Resident Evil Revelations | The Pool Is Open | Achievement |
 | 2026-12-11 02:18:52 KST | Resident Evil 5 | Keep the Good Times Rolling | Achievement |
 | 2026-12-11 00:48:42 KST | Resident Evil Revelations | Gutsy | Achievement |
 | 2026-12-10 21:51:25 KST | Resident Evil Revelations | Bamboozle the Oozes | Achievement |
@@ -50,7 +54,3 @@ Updated: 2026-12-11 18:04:35 KST
 | 2026-11-22 16:27:57 KST | Resident Evil 5 | Crowd Control | Achievement |
 | 2026-11-22 15:43:16 KST | Resident Evil 5 | War Hero | Achievement |
 | 2026-11-22 02:12:03 KST | Resident Evil 5 | Bad Blood | Achievement |
-| 2026-11-18 21:51:16 KST | Resident Evil 5 | Cattle Prod | Achievement |
-| 2026-11-18 20:11:05 KST | Resident Evil 5 | Go into the Light | Achievement |
-| 2026-11-18 18:50:34 KST | Resident Evil 5 | Egg on Your Face | Achievement |
-| 2026-11-18 05:30:43 KST | Resident Evil 5 | Ride the Lightning | Achievement |
