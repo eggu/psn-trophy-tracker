@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-12T05:34:54.582Z",
-    "lastSuccessfulSync": "2026-12-12T05:34:54.582Z",
+    "generatedAt": "2026-12-12T21:46:58.480Z",
+    "lastSuccessfulSync": "2026-12-12T21:46:58.480Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-12T05:26:24.158Z"
+    "lastSuccessfulSync": "2026-12-12T21:41:59.904Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3834,
+      "earned": 3836,
       "total": 38893
     },
     "games": {
       "total": 665,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-12T05:34:54.581Z"
+    "lastSuccessfulSync": "2026-12-12T21:46:58.479Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-10T17:18:52.000Z",
-      "lastPlayedAt": "2026-12-12T05:25:44.000Z",
+      "lastPlayedAt": "2026-12-12T21:41:03.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373033,13 +373033,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 25,
+        "earned": 27,
         "total": 50,
-        "percentage": 50
+        "percentage": 54
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-11T15:59:45.000Z",
-      "lastPlayedAt": "2026-12-11T16:27:15.000Z",
+      "lastTrophyAt": "2026-12-12T16:58:54.000Z",
+      "lastPlayedAt": "2026-12-12T17:02:17.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373326,9 +373326,9 @@
           "description": "【CAMPAIGN】Defeat Rachael before she gets to the cafeteria.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/d879fde0bcada29c2a542c1c3fdafa5ba9fcb89b.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-12T16:58:54.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/ef9a01f94453418ebe458799f6d062ed958ab0f3.jpg",
           "groupId": "default"
         },
         {
@@ -373462,9 +373462,9 @@
           "description": "【CAMPAIGN】Land 10 fully charged physical attacks.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/435a4bd298604f6ce4401d3b5d9f6e8f0ace52f7.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-12T16:57:40.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/14545dc5db504a25737b4609755ef484233777fb.jpg",
           "groupId": "default"
         },
         {

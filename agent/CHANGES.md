@@ -1,29 +1,26 @@
 # Trophy Changes
 
-Current sync: 2026-12-12 14:34:54 KST
-Previous sync: 2026-12-11 18:04:35 KST
+Current sync: 2026-12-13 06:46:58 KST
+Previous sync: 2026-12-12 14:34:54 KST
 
 ## Summary
 
-Total +4
+Total +2
 Platinum +0
 Gold +0
 Silver +0
 Bronze +0
-Achievements +4
+Achievements +2
 
 ## New Trophies
 
 | Time | Game | Trophy | Grade |
 | --- | --- | --- | --- |
-| 2026-12-12 00:59:45 KST | [Resident Evil Revelations](games/steam-222480.md) | Bonus Ace | Achievement |
-| 2026-12-12 00:46:19 KST | [Resident Evil Revelations](games/steam-222480.md) | First Circle Traveler | Achievement |
-| 2026-12-11 22:26:07 KST | [Resident Evil Revelations](games/steam-222480.md) | Moving on Up | Achievement |
-| 2026-12-11 17:59:58 KST | [Resident Evil Revelations](games/steam-222480.md) | The Pool Is Open | Achievement |
+| 2026-12-13 01:58:54 KST | [Resident Evil Revelations](games/steam-222480.md) | By the Crosshairs | Achievement |
+| 2026-12-13 01:57:40 KST | [Resident Evil Revelations](games/steam-222480.md) | Angry Fist | Achievement |
 
 ## Changed Games
 
 | Game | ID | Previous | Current |
 | --- | --- | --- | --- |
-| Maestro\_Trophies\_Main | [NPWR51230_00](games/NPWR51230_00.md) | 8/47 | 8/52 |
-| Resident Evil Revelations | [steam-222480](games/steam-222480.md) | 21/50 | 25/50 |
+| Resident Evil Revelations | [steam-222480](games/steam-222480.md) | 25/50 | 27/50 |

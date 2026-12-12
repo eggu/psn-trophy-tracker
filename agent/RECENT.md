@@ -1,9 +1,11 @@
 # Recent Trophies
 
-Updated: 2026-12-12 14:34:54 KST
+Updated: 2026-12-13 06:46:58 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-13 01:58:54 KST | Resident Evil Revelations | By the Crosshairs | Achievement |
+| 2026-12-13 01:57:40 KST | Resident Evil Revelations | Angry Fist | Achievement |
 | 2026-12-12 00:59:45 KST | Resident Evil Revelations | Bonus Ace | Achievement |
 | 2026-12-12 00:46:19 KST | Resident Evil Revelations | First Circle Traveler | Achievement |
 | 2026-12-11 22:26:07 KST | Resident Evil Revelations | Moving on Up | Achievement |
@@ -52,5 +54,3 @@ Updated: 2026-12-12 14:34:54 KST
 | 2026-11-23 06:08:29 KST | Resident Evil 6 | Rising Up | Achievement |
 | 2026-11-23 04:04:30 KST | Resident Evil 6 | Get on the Plane | Achievement |
 | 2026-11-22 16:27:57 KST | Resident Evil 5 | Crowd Control | Achievement |
-| 2026-11-22 15:43:16 KST | Resident Evil 5 | War Hero | Achievement |
-| 2026-11-22 02:12:03 KST | Resident Evil 5 | Bad Blood | Achievement |
