@@ -1,7 +1,7 @@
 # Trophy Changes
 
-Current sync: 2026-12-13 21:05:42 KST
-Previous sync: 2026-12-13 06:46:58 KST
+Current sync: 2026-12-14 12:41:22 KST
+Previous sync: 2026-12-13 21:05:42 KST
 
 ## Summary
 
