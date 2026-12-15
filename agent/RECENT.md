@@ -1,9 +1,11 @@
 # Recent Trophies
 
-Updated: 2026-12-14 12:41:22 KST
+Updated: 2026-12-15 09:54:58 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-15 03:38:27 KST | Resident Evil Revelations | Reaching Higher | Achievement |
+| 2026-12-15 02:46:08 KST | Resident Evil Revelations | Legends Are Made, Not Born | Achievement |
 | 2026-12-13 01:58:54 KST | Resident Evil Revelations | By the Crosshairs | Achievement |
 | 2026-12-13 01:57:40 KST | Resident Evil Revelations | Angry Fist | Achievement |
 | 2026-12-12 00:59:45 KST | Resident Evil Revelations | Bonus Ace | Achievement |
@@ -52,5 +54,3 @@ Updated: 2026-12-14 12:41:22 KST
 | 2026-11-24 16:36:14 KST | Resident Evil 5 | Bull's-eye | Achievement |
 | 2026-11-24 15:22:46 KST | Resident Evil 5 | They Belong in a Museum | Achievement |
 | 2026-11-23 06:08:29 KST | Resident Evil 6 | Rising Up | Achievement |
-| 2026-11-23 04:04:30 KST | Resident Evil 6 | Get on the Plane | Achievement |
-| 2026-11-22 16:27:57 KST | Resident Evil 5 | Crowd Control | Achievement |

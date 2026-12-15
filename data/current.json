@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-14T03:41:22.274Z",
-    "lastSuccessfulSync": "2026-12-14T03:41:22.274Z",
+    "generatedAt": "2026-12-15T00:54:58.474Z",
+    "lastSuccessfulSync": "2026-12-15T00:54:58.474Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-14T03:32:55.965Z"
+    "lastSuccessfulSync": "2026-12-15T00:46:00.990Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3836,
+      "earned": 3838,
       "total": 38893
     },
     "games": {
       "total": 665,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-14T03:41:22.274Z"
+    "lastSuccessfulSync": "2026-12-15T00:54:58.473Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-10T17:18:52.000Z",
-      "lastPlayedAt": "2026-12-14T03:16:44.000Z",
+      "lastPlayedAt": "2026-12-14T20:11:14.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373033,13 +373033,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 27,
+        "earned": 29,
         "total": 50,
-        "percentage": 54
+        "percentage": 58
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-12T16:58:54.000Z",
-      "lastPlayedAt": "2026-12-12T17:02:17.000Z",
+      "lastTrophyAt": "2026-12-14T18:38:27.000Z",
+      "lastPlayedAt": "2026-12-14T18:40:06.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373632,9 +373632,9 @@
           "description": "【RAID MODE】Reach player level 20.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/81bb1606336f7d70378504ed20035f5112c86910.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-14T18:38:27.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/57b47afef233c02e71c075f60bec4965d03650b5.jpg",
           "groupId": "default"
         },
         {
@@ -373768,9 +373768,9 @@
           "description": "【RAID MODE】Obtain all super rare weapons.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/0be45752925e5464be1646117d155885ee84a8d7.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-14T17:46:08.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/dcd9cbb5d506bd4a2c5bcbb7731f95c36f910005.jpg",
           "groupId": "default"
         },
         {
@@ -863037,7 +863037,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2019-02-16T09:51:30.000Z",
-      "lastPlayedAt": "2026-12-08T13:52:40.000Z",
+      "lastPlayedAt": "2026-12-14T11:52:30.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
