@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-17 01:57:19 KST
+Updated: 2026-12-17 08:56:11 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -600,6 +600,7 @@ Dates: KST. Detail: games/{id}.md
 | Acceleration of SUGURI 2 | steam-390710 | Steam | 0/24 (0%) | N/A | Unknown |
 | Rise of the Tomb Raider | steam-391220 | Steam | 65/143 (45%) | N/A | 2018-05-26 |
 | Layers of Fear \(2016\) | steam-391720 | Steam | 6/27 (22%) | N/A | 2018-02-10 |
+| Squad | steam-393380 | Steam | 0/24 (0%) | N/A | Unknown |
 | Hearts of Iron IV | steam-394360 | Steam | 0/298 (0%) | N/A | Unknown |
 | Tower Unite | steam-394690 | Steam | 0/651 (0%) | N/A | Unknown |
 | Missing Translation | steam-395520 | Steam | 0/6 (0%) | N/A | Unknown |

@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-16T16:57:19.511Z",
-    "lastSuccessfulSync": "2026-12-16T16:57:19.511Z",
+    "generatedAt": "2026-12-16T23:56:11.352Z",
+    "lastSuccessfulSync": "2026-12-16T23:56:11.352Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,7 +22,7 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-16T16:47:05.844Z"
+    "lastSuccessfulSync": "2026-12-16T23:49:09.074Z"
   },
   "steam": {
     "steamId": "76561197989470864",
@@ -30,13 +30,13 @@
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
       "earned": 3846,
-      "total": 39151
+      "total": 39175
     },
     "games": {
-      "total": 665,
+      "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-16T16:57:19.511Z"
+    "lastSuccessfulSync": "2026-12-16T23:56:11.351Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-10T17:18:52.000Z",
-      "lastPlayedAt": "2026-12-16T16:42:09.000Z",
+      "lastPlayedAt": "2026-12-16T19:41:59.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -251487,10 +251487,10 @@
         },
         {
           "id": "Lose30K_Ingame_Bronze",
-          "name": "In The Midst Of A Cold, Dark Winter",
+          "name": "1. Losses: We Can Absorb This",
           "localized": {
             "en-US": {
-              "name": "In The Midst Of A Cold, Dark Winter",
+              "name": "1. Losses: We Can Absorb This",
               "description": "Lose at least 30,000 ships in a single game."
             }
           },
@@ -251538,14 +251538,14 @@
         },
         {
           "id": "Energy50kExcess_Ingame_Bronze",
-          "name": "1. Rainy Day Savings: 50,000 Energy",
+          "name": "1. Rainy Day Savings: 300,000 Energy",
           "localized": {
             "en-US": {
-              "name": "1. Rainy Day Savings: 50,000 Energy",
-              "description": "Accumulate a net energy balance of 50,000."
+              "name": "1. Rainy Day Savings: 300,000 Energy",
+              "description": "Accumulate a net energy balance of 300,000."
             }
           },
-          "description": "Accumulate a net energy balance of 50,000.",
+          "description": "Accumulate a net energy balance of 300,000.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -251555,14 +251555,14 @@
         },
         {
           "id": "Energy150kExcess_Ingame_Silver",
-          "name": "1. Future Proofing: 150,000 Energy",
+          "name": "1. Future Proofing: 600,000 Energy",
           "localized": {
             "en-US": {
-              "name": "1. Future Proofing: 150,000 Energy",
-              "description": "Accumulate a net energy balance of 150,000."
+              "name": "1. Future Proofing: 600,000 Energy",
+              "description": "Accumulate a net energy balance of 600,000."
             }
           },
-          "description": "Accumulate a net energy balance of 150,000.",
+          "description": "Accumulate a net energy balance of 600,000.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -251572,14 +251572,14 @@
         },
         {
           "id": "Energy300kExcess_Ingame_Silver",
-          "name": "Heat Wave Brown Out",
+          "name": "1. Turn Off The Lights! 900,000 Energy",
           "localized": {
             "en-US": {
-              "name": "Heat Wave Brown Out",
-              "description": "Accumulate a net energy balance of 300,000."
+              "name": "1. Turn Off The Lights! 900,000 Energy",
+              "description": "Accumulate a net energy balance of 900,000."
             }
           },
-          "description": "Accumulate a net energy balance of 300,000.",
+          "description": "Accumulate a net energy balance of 900,000.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -251589,14 +251589,14 @@
         },
         {
           "id": "Energy2mExcess_Ingame_Gold",
-          "name": "1. Who Read These Plans? 2,000,000 Energy",
+          "name": "1. Who Read These Plans? 10,000,000 Energy",
           "localized": {
             "en-US": {
-              "name": "1. Who Read These Plans? 2,000,000 Energy",
-              "description": "Accumulate a net energy balance of 2,000,000."
+              "name": "1. Who Read These Plans? 10,000,000 Energy",
+              "description": "Accumulate a net energy balance of 10,000,000."
             }
           },
-          "description": "Accumulate a net energy balance of 2,000,000.",
+          "description": "Accumulate a net energy balance of 10,000,000.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -252868,10 +252868,10 @@
           "localized": {
             "en-US": {
               "name": "4. Man Down!",
-              "description": "Win against Special Forces Captain on any difficulty"
+              "description": "Win against Special Forces Captain on any difficulty."
             }
           },
-          "description": "Win against Special Forces Captain on any difficulty",
+          "description": "Win against Special Forces Captain on any difficulty.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -253242,10 +253242,10 @@
           "localized": {
             "en-US": {
               "name": "5. Maxed Out Resources",
-              "description": "Accumulate 999,999 each stored metal and crystal in a single game."
+              "description": "Accumulate 999,999 stored metal in a single game."
             }
           },
-          "description": "Accumulate 999,999 each stored metal and crystal in a single game.",
+          "description": "Accumulate 999,999 stored metal in a single game.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -253378,10 +253378,10 @@
           "localized": {
             "en-US": {
               "name": "3. Aren't We On The Same Side?",
-              "description": "Win with the Human Marauders minor faction enabled on any difficulty."
+              "description": "Win with the Human Marauders minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Human Marauders minor faction enabled on any difficulty.",
+          "description": "Win with the Human Marauders minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -253395,10 +253395,10 @@
           "localized": {
             "en-US": {
               "name": "3. Look At My Friends!",
-              "description": "Win with the Human Resistance Fighters minor faction enabled on any difficulty."
+              "description": "Win with the Human Resistance Fighters minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Human Resistance Fighters minor faction enabled on any difficulty.",
+          "description": "Win with the Human Resistance Fighters minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -253412,10 +253412,10 @@
           "localized": {
             "en-US": {
               "name": "3. Temper Tantrums",
-              "description": "Win with the Human Colony Rebellions minor faction enabled on any difficulty."
+              "description": "Win with the Human Colony Rebellions minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Human Colony Rebellions minor faction enabled on any difficulty.",
+          "description": "Win with the Human Colony Rebellions minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -253956,10 +253956,10 @@
           "localized": {
             "en-US": {
               "name": "3. Forget The Indigenous",
-              "description": "Win with the Zenith Miners minor faction enabled on any difficulty."
+              "description": "Win with the Zenith Miners minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Zenith Miners minor faction enabled on any difficulty.",
+          "description": "Win with the Zenith Miners minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -253973,10 +253973,10 @@
           "localized": {
             "en-US": {
               "name": "3. Power Of The Sun In My Hand",
-              "description": "Win with the Zenith Dyson Sphere minor faction enabled on any difficulty."
+              "description": "Win with the Zenith Dyson Sphere minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Zenith Dyson Sphere minor faction enabled on any difficulty.",
+          "description": "Win with the Zenith Dyson Sphere minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -254432,10 +254432,10 @@
           "localized": {
             "en-US": {
               "name": "3. Manifest Destiny",
-              "description": "Win with the Neinzul Preservation Warden minor faction enabled on any difficulty."
+              "description": "Win with the Neinzul Preservation Warden minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Neinzul Preservation Warden minor faction enabled on any difficulty.",
+          "description": "Win with the Neinzul Preservation Warden minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -254449,10 +254449,10 @@
           "localized": {
             "en-US": {
               "name": "3. End Of The Road",
-              "description": "Win with the Neinzul Roaming Enclaves minor faction enabled on any difficulty."
+              "description": "Win with the Neinzul Roaming Enclaves minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Neinzul Roaming Enclaves minor faction enabled on any difficulty.",
+          "description": "Win with the Neinzul Roaming Enclaves minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -254466,10 +254466,10 @@
           "localized": {
             "en-US": {
               "name": "3. Would You Like To Play A Game?",
-              "description": "Win with the Neinzul Rocketry Corps minor faction enabled on any difficulty."
+              "description": "Win with the Neinzul Rocketry Corps minor faction enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Neinzul Rocketry Corps minor faction enabled on any difficulty.",
+          "description": "Win with the Neinzul Rocketry Corps minor faction enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -254755,10 +254755,10 @@
           "localized": {
             "en-US": {
               "name": "3. I Get By With A Little Help From My Friends",
-              "description": "Win a game with the Fallen Spire minor faction enabled after allying with the refugees but before building the Galactic Capitol."
+              "description": "Win a game with the Fallen Spire minor faction enabled after allying with the refugees but before building the Galactic Capitol. (intensity >= 4)"
             }
           },
-          "description": "Win a game with the Fallen Spire minor faction enabled after allying with the refugees but before building the Galactic Capitol.",
+          "description": "Win a game with the Fallen Spire minor faction enabled after allying with the refugees but before building the Galactic Capitol. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -254772,10 +254772,10 @@
           "localized": {
             "en-US": {
               "name": "3. Coming In Through The Front Door",
-              "description": "Win a game with the Fallen Spire minor faction enabled after building the Galactic Capitol but without triggering the alternate victory condition."
+              "description": "Win a game with the Fallen Spire minor faction enabled after building the Galactic Capitol but without triggering the alternate victory condition. (intensity >= 4)"
             }
           },
-          "description": "Win a game with the Fallen Spire minor faction enabled after building the Galactic Capitol but without triggering the alternate victory condition.",
+          "description": "Win a game with the Fallen Spire minor faction enabled after building the Galactic Capitol but without triggering the alternate victory condition. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -254789,10 +254789,10 @@
           "localized": {
             "en-US": {
               "name": "3. The Empire Struck Back",
-              "description": "Win a game with the Fallen Spire minor faction enabled, and win by the alternate victory condition."
+              "description": "Win a game with the Fallen Spire minor faction enabled, and win by the alternate victory condition. (intensity >= 4)"
             }
           },
-          "description": "Win a game with the Fallen Spire minor faction enabled, and win by the alternate victory condition.",
+          "description": "Win a game with the Fallen Spire minor faction enabled, and win by the alternate victory condition. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -255146,10 +255146,10 @@
           "localized": {
             "en-US": {
               "name": "3. Derailed",
-              "description": "Win with the Astro Trains AI Plot enabled on any difficulty."
+              "description": "Win with the Astro Trains AI Plot enabled on any difficulty. (intensity >= 4)"
             }
           },
-          "description": "Win with the Astro Trains AI Plot enabled on any difficulty.",
+          "description": "Win with the Astro Trains AI Plot enabled on any difficulty. (intensity >= 4)",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
@@ -255244,10 +255244,10 @@
         },
         {
           "id": "EXP4_HaveLvl20Champion_Ingame_Silver",
-          "name": "3. Veteren",
+          "name": "3. Veteran",
           "localized": {
             "en-US": {
-              "name": "3. Veteren",
+              "name": "3. Veteran",
               "description": "Be in a game with a champion that is at least level 20."
             }
           },
@@ -676212,6 +676212,450 @@
           "earned": false,
           "earnedAt": null,
           "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/391720/531728a75b8871db3f399ada422d432000dcfedf.jpg",
+          "groupId": "default"
+        }
+      ]
+    },
+    {
+      "id": "steam-393380",
+      "name": "Squad",
+      "platform": [
+        "Steam"
+      ],
+      "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/393380/header.jpg",
+      "progress": {
+        "earned": 0,
+        "total": 24,
+        "percentage": 0
+      },
+      "platinumEarned": false,
+      "lastTrophyAt": null,
+      "lastPlayedAt": null,
+      "trophySummary": {
+        "platinum": {
+          "earned": 0,
+          "total": 0
+        },
+        "gold": {
+          "earned": 0,
+          "total": 0
+        },
+        "silver": {
+          "earned": 0,
+          "total": 0
+        },
+        "bronze": {
+          "earned": 0,
+          "total": 0
+        }
+      },
+      "trophies": [
+        {
+          "id": "CompleteTraining",
+          "name": "This is my Rifle, this is my Gun",
+          "localized": {
+            "en-US": {
+              "name": "This is my Rifle, this is my Gun",
+              "description": "Complete basic training"
+            }
+          },
+          "description": "Complete basic training",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/9f10edbf96e55c061d92c62b7f7360a698dc51b2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "MicCheck",
+          "name": "Is this thing on?",
+          "localized": {
+            "en-US": {
+              "name": "Is this thing on?",
+              "description": "Change to the squad mic channel and say something nice"
+            }
+          },
+          "description": "Change to the squad mic channel and say something nice",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/b1dec65390e79f85ed1cc4fef6d76d60e2a245e6.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "JoinCompany",
+          "name": "One of us...",
+          "localized": {
+            "en-US": {
+              "name": "One of us...",
+              "description": "Join or create a Company"
+            }
+          },
+          "description": "Join or create a Company",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/46755cc5fdcb4ec51f2541e1686d677aa0280faf.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "FirstRevive",
+          "name": "Just a flesh wound",
+          "localized": {
+            "en-US": {
+              "name": "Just a flesh wound",
+              "description": "Revive a friendly player"
+            }
+          },
+          "description": "Revive a friendly player",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/c9be064fb593e491b0ee4dbffc79ad6286ebdefe.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "MedicRevives",
+          "name": "Medic!",
+          "localized": {
+            "en-US": {
+              "name": "Medic!",
+              "description": "Revive 100 friendly players as a medic"
+            }
+          },
+          "description": "Revive 100 friendly players as a medic",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/737fdd04be7484dba4b2eebaec96a3a28f65c707.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ProvideAmmo",
+          "name": "A friend in need...",
+          "localized": {
+            "en-US": {
+              "name": "A friend in need...",
+              "description": "As a rifleman, provide 1000 ammo to your squadmates"
+            }
+          },
+          "description": "As a rifleman, provide 1000 ammo to your squadmates",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/4b245cca59ed7b9381851075ab074a526add8b8f.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "ResupplyFOB",
+          "name": "Supplies Mothatrucka!",
+          "localized": {
+            "en-US": {
+              "name": "Supplies Mothatrucka!",
+              "description": "Unload 200,000 supplies from vehicles to friendly FOBs"
+            }
+          },
+          "description": "Unload 200,000 supplies from vehicles to friendly FOBs",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/fcc74145ee14fef5db1c9b9247bede631cfe6215.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "SuperFOB",
+          "name": "Super FOB",
+          "localized": {
+            "en-US": {
+              "name": "Super FOB",
+              "description": "As a squad, have 20 or more deployables fully built at one time"
+            }
+          },
+          "description": "As a squad, have 20 or more deployables fully built at one time",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/25b097d956fb13ac321bcb2811a16f821527383e.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "BuildFOB",
+          "name": "Building for success",
+          "localized": {
+            "en-US": {
+              "name": "Building for success",
+              "description": "As a squad leader, place a Radio, HAB, and Ammo Crate for your squad to build"
+            }
+          },
+          "description": "As a squad leader, place a Radio, HAB, and Ammo Crate for your squad to build",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/a034ec42ecfcdc390d0fe71ad98b40befdae20df.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "TravelOnFoot",
+          "name": "Walking Simulator",
+          "localized": {
+            "en-US": {
+              "name": "Walking Simulator",
+              "description": "Travel 1,000,000 meters on foot"
+            }
+          },
+          "description": "Travel 1,000,000 meters on foot",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/e28b2d8ef324cf84b34e16dc4e483338d038ea0c.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "TravelDriving",
+          "name": "Highway to Hell",
+          "localized": {
+            "en-US": {
+              "name": "Highway to Hell",
+              "description": "Drive for a total of 666 kilometers in any ground vehicle"
+            }
+          },
+          "description": "Drive for a total of 666 kilometers in any ground vehicle",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/a771464a34f30732502bb49e2e3235e247a8f1d2.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "TimeInAir",
+          "name": "Fortunate Son",
+          "localized": {
+            "en-US": {
+              "name": "Fortunate Son",
+              "description": "Fly for a total of 333 minutes in any helicopter as a pilot or passenger"
+            }
+          },
+          "description": "Fly for a total of 333 minutes in any helicopter as a pilot or passenger",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/4c598b217131d990ddf09e909ca41e4e54a02c6e.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "PointCaptures",
+          "name": "Pointman",
+          "localized": {
+            "en-US": {
+              "name": "Pointman",
+              "description": "Participate in capturing 5 control points"
+            }
+          },
+          "description": "Participate in capturing 5 control points",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/653b97e9a17f57f3ab6d9c606323f98afee8ac38.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "FullSquadCaptures",
+          "name": "A-TEAM",
+          "localized": {
+            "en-US": {
+              "name": "A-TEAM",
+              "description": "In a full squad of nine, participate in capturing 50 control points"
+            }
+          },
+          "description": "In a full squad of nine, participate in capturing 50 control points",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/080c435308a75d54c7f148a40080f0b3ec882237.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "PlayFireteam",
+          "name": "On Tour",
+          "localized": {
+            "en-US": {
+              "name": "On Tour",
+              "description": "Play and complete 10 Fireteam missions"
+            }
+          },
+          "description": "Play and complete 10 Fireteam missions",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/c6b5fbf4a18090c24743302d459284c7a882d56f.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WinFireteamFast",
+          "name": "Fireteam Bravo",
+          "localized": {
+            "en-US": {
+              "name": "Fireteam Bravo",
+              "description": "Complete any Fireteam mission within 20 minutes"
+            }
+          },
+          "description": "Complete any Fireteam mission within 20 minutes",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/49c1ca81c83cbb9ded307192082efc6ca05a0854.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WinFireteamHard",
+          "name": "Warfare",
+          "localized": {
+            "en-US": {
+              "name": "Warfare",
+              "description": "Complete any Fireteam mission on One Life difficulty"
+            }
+          },
+          "description": "Complete any Fireteam mission on One Life difficulty",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/985282b5ac3cbf5a1c3fa4b770d64cd7d507af84.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WinMatch",
+          "name": "Acta Non Verba",
+          "localized": {
+            "en-US": {
+              "name": "Acta Non Verba",
+              "description": "Win any multiplayer match"
+            }
+          },
+          "description": "Win any multiplayer match",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/067abc828f0e10044c42a7814707aac35b28d7ce.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "QuickplayMatch",
+          "name": "Rolling the dice",
+          "localized": {
+            "en-US": {
+              "name": "Rolling the dice",
+              "description": "Join and finish 3 matches on any server through quickplay"
+            }
+          },
+          "description": "Join and finish 3 matches on any server through quickplay",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/f3bdcd5d3f523f51c361bf7834b60bd3897f14de.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WinMatchesUSA",
+          "name": "Be All That You Can Be",
+          "localized": {
+            "en-US": {
+              "name": "Be All That You Can Be",
+              "description": "Win 10 matches as the US Army"
+            }
+          },
+          "description": "Win 10 matches as the US Army",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/f4aad245b1d177816b5e5f66fd19fdda16273a3e.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WinMatchesMEI",
+          "name": "Rebels with a cause",
+          "localized": {
+            "en-US": {
+              "name": "Rebels with a cause",
+              "description": "Win 10 matches as the Insurgents"
+            }
+          },
+          "description": "Win 10 matches as the Insurgents",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/52d13f8db3c5a56decacf92cf368994156fcd913.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "WinMatches",
+          "name": "24k",
+          "localized": {
+            "en-US": {
+              "name": "24k",
+              "description": "Win 24 multiplayer matches"
+            }
+          },
+          "description": "Win 24 multiplayer matches",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/b63cac379bbc721f9ac6b6c7a2e62ee48dd83e93.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "PlayMatches",
+          "name": "Squad Veteran",
+          "localized": {
+            "en-US": {
+              "name": "Squad Veteran",
+              "description": "Play and complete 100 multiplayer matches"
+            }
+          },
+          "description": "Play and complete 100 multiplayer matches",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/8bfa9c053c9124372de83fc0fc73bd58c67c4bac.jpg",
+          "groupId": "default"
+        },
+        {
+          "id": "PlayAllRoles",
+          "name": "Roleplay",
+          "localized": {
+            "en-US": {
+              "name": "Roleplay",
+              "description": "Finish a match as each of the following roles: Squad Leader, Rifleman, Autorifleman, Machine Gunner, Medic, Grenadier, Engineer, Light AT, Heavy AT, Crewman"
+            }
+          },
+          "description": "Finish a match as each of the following roles: Squad Leader, Rifleman, Autorifleman, Machine Gunner, Medic, Grenadier, Engineer, Light AT, Heavy AT, Crewman",
+          "grade": "achievement",
+          "hidden": false,
+          "earned": false,
+          "earnedAt": null,
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393380/c8052165b2719839ef0280134f4db7f3dcb763c3.jpg",
           "groupId": "default"
         }
       ]
