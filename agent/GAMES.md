@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-16 11:07:21 KST
+Updated: 2026-12-17 01:57:19 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -355,7 +355,7 @@ Dates: KST. Detail: games/{id}.md
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 34/50 (68%) | N/A | 2026-12-15 |
+| Resident Evil Revelations | steam-222480 | Steam | 37/50 (74%) | N/A | 2026-12-16 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |

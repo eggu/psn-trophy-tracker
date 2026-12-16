@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-16T02:07:21.929Z",
-    "lastSuccessfulSync": "2026-12-16T02:07:21.929Z",
+    "generatedAt": "2026-12-16T16:57:19.511Z",
+    "lastSuccessfulSync": "2026-12-16T16:57:19.511Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-16T01:58:43.794Z"
+    "lastSuccessfulSync": "2026-12-16T16:47:05.844Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3843,
+      "earned": 3846,
       "total": 39151
     },
     "games": {
       "total": 665,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-16T02:07:21.929Z"
+    "lastSuccessfulSync": "2026-12-16T16:57:19.511Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-10T17:18:52.000Z",
-      "lastPlayedAt": "2026-12-15T17:58:37.000Z",
+      "lastPlayedAt": "2026-12-16T16:42:09.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370158,7 +370158,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-08T07:16:57.000Z",
-      "lastPlayedAt": "2026-12-15T19:14:03.000Z",
+      "lastPlayedAt": "2026-12-16T05:46:11.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373033,13 +373033,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/222480/header.jpg",
       "progress": {
-        "earned": 34,
+        "earned": 37,
         "total": 50,
-        "percentage": 68
+        "percentage": 74
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-15T14:14:42.000Z",
-      "lastPlayedAt": "2026-12-15T14:22:55.000Z",
+      "lastTrophyAt": "2026-12-16T12:04:00.000Z",
+      "lastPlayedAt": "2026-12-16T15:41:09.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -373530,9 +373530,9 @@
           "description": "【RAID MODE】Clear all stages in Raid mode on Chasm with an S rank.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/dfb46113217e67d1ab0eb536564aba2d7ac9b113.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-16T08:07:36.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/9fc99cd9af7be83050984b674f321d3daf8f289f.jpg",
           "groupId": "default"
         },
         {
@@ -373717,9 +373717,9 @@
           "description": "【RAID MODE】Inflict 100,000 points of damage to an enemy in one hit.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/aeae2cafd4d13b7e8e30ccf62519d4e4acf6bbbf.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-16T12:04:00.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/e9a8c50c1b50f11cbec3a2de52866352935ecbfd.jpg",
           "groupId": "default"
         },
         {
@@ -373734,9 +373734,9 @@
           "description": "【RAID MODE】Land a fully charged physical attack on an enemy at the same time as your partner.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/e935032f4377d4ca8739ce623f4e18e7fcf15223.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-16T10:03:08.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/222480/89f7a2111eca6a80a6e19f4dfbe59556003f830f.jpg",
           "groupId": "default"
         },
         {

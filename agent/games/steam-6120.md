@@ -2,7 +2,7 @@
 
 ID: steam-6120
 Platform: Steam
-Updated: 2026-12-16 11:07:21 KST
+Updated: 2026-12-17 01:57:19 KST
 
 Progress: 3/12 (25%)
 Platinum: N/A

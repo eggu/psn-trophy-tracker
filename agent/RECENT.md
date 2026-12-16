@@ -1,9 +1,12 @@
 # Recent Trophies
 
-Updated: 2026-12-16 11:07:21 KST
+Updated: 2026-12-17 01:57:19 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-16 21:04:00 KST | Resident Evil Revelations | That'll Leave a Mark | Achievement |
+| 2026-12-16 19:03:08 KST | Resident Evil Revelations | Dynamic Duo | Achievement |
+| 2026-12-16 17:07:36 KST | Resident Evil Revelations | First Circle Overseer | Achievement |
 | 2026-12-15 23:14:42 KST | Resident Evil Revelations | Bonus Legend | Achievement |
 | 2026-12-15 23:14:41 KST | Resident Evil Revelations | Midland Traveler | Achievement |
 | 2026-12-15 23:14:41 KST | Resident Evil Revelations | Midland Overseer | Achievement |
@@ -51,6 +54,3 @@ Updated: 2026-12-16 11:07:21 KST
 | 2026-12-02 02:21:48 KST | Resident Evil 6 | Lifesaver | Achievement |
 | 2026-11-29 01:34:31 KST | Resident Evil 6 | Rescue the Hostages | Achievement |
 | 2026-11-26 23:03:36 KST | Resident Evil 6 | Finish What You Start | Achievement |
-| 2026-11-26 22:50:38 KST | Resident Evil 6 | They're ACTION Figures\! | Achievement |
-| 2026-11-25 23:49:29 KST | Resident Evil 6 | The Trouble with Women | Achievement |
-| 2026-11-25 18:27:08 KST | Resident Evil 6 | Big Trouble in China | Achievement |
