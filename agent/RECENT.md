@@ -1,9 +1,14 @@
 # Recent Trophies
 
-Updated: 2026-12-15 09:54:58 KST
+Updated: 2026-12-16 11:07:21 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-15 23:14:42 KST | Resident Evil Revelations | Bonus Legend | Achievement |
+| 2026-12-15 23:14:41 KST | Resident Evil Revelations | Midland Traveler | Achievement |
+| 2026-12-15 23:14:41 KST | Resident Evil Revelations | Midland Overseer | Achievement |
+| 2026-12-15 22:35:59 KST | Resident Evil Revelations | Shop 'til Ya Drop | Achievement |
+| 2026-12-15 12:03:07 KST | Resident Evil Revelations | Triple Play | Achievement |
 | 2026-12-15 03:38:27 KST | Resident Evil Revelations | Reaching Higher | Achievement |
 | 2026-12-15 02:46:08 KST | Resident Evil Revelations | Legends Are Made, Not Born | Achievement |
 | 2026-12-13 01:58:54 KST | Resident Evil Revelations | By the Crosshairs | Achievement |
@@ -49,8 +54,3 @@ Updated: 2026-12-15 09:54:58 KST
 | 2026-11-26 22:50:38 KST | Resident Evil 6 | They're ACTION Figures\! | Achievement |
 | 2026-11-25 23:49:29 KST | Resident Evil 6 | The Trouble with Women | Achievement |
 | 2026-11-25 18:27:08 KST | Resident Evil 6 | Big Trouble in China | Achievement |
-| 2026-11-24 19:44:31 KST | Resident Evil 5 | They're ACTION Figures\! | Achievement |
-| 2026-11-24 19:18:34 KST | Resident Evil 5 | Egg Hunt | Achievement |
-| 2026-11-24 16:36:14 KST | Resident Evil 5 | Bull's-eye | Achievement |
-| 2026-11-24 15:22:46 KST | Resident Evil 5 | They Belong in a Museum | Achievement |
-| 2026-11-23 06:08:29 KST | Resident Evil 6 | Rising Up | Achievement |

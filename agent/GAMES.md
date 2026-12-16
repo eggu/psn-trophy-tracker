@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-15 09:54:58 KST
+Updated: 2026-12-16 11:07:21 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -355,7 +355,7 @@ Dates: KST. Detail: games/{id}.md
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 29/50 (58%) | N/A | 2026-12-15 |
+| Resident Evil Revelations | steam-222480 | Steam | 34/50 (68%) | N/A | 2026-12-15 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |
@@ -830,7 +830,7 @@ Dates: KST. Detail: games/{id}.md
 | Gaia Project | steam-1516400 | Steam | 0/47 (0%) | N/A | Unknown |
 | Goose Goose Duck | steam-1568590 | Steam | 7/38 (18%) | N/A | 2026-05-17 |
 | Dune: Imperium | steam-1689500 | Steam | 7/58 (12%) | N/A | 2024-01-14 |
-| Vampire Survivors | steam-1794680 | Steam | 43/243 (18%) | N/A | 2022-02-07 |
+| Vampire Survivors | steam-1794680 | Steam | 43/501 (9%) | N/A | 2022-02-07 |
 | Game Dev Story | steam-1847240 | Steam | 0/6 (0%) | N/A | Unknown |
 | Mega Mall Story | steam-1923680 | Steam | 0/6 (0%) | N/A | Unknown |
 | Basketball Club Story | steam-2102490 | Steam | 0/6 (0%) | N/A | Unknown |
