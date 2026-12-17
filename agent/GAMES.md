@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-17 21:38:18 KST
+Updated: 2026-12-18 06:59:14 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -209,7 +209,7 @@ Dates: KST. Detail: games/{id}.md
 | Warhammer 40,000: Dawn of War II - Chaos Rising | steam-20570 | Steam | 0/73 (0%) | N/A | Unknown |
 | Shatter | steam-20820 | Steam | 0/30 (0%) | N/A | Unknown |
 | The Witcher 2: Assassins of Kings Enhanced Edition | steam-20920 | Steam | 0/52 (0%) | N/A | Unknown |
-| Resident Evil 5 | steam-21690 | Steam | 56/70 (80%) | N/A | 2026-12-11 |
+| Resident Evil 5 | steam-21690 | Steam | 57/70 (81%) | N/A | 2026-12-18 |
 | BRINK | steam-22350 | Steam | 9/43 (21%) | N/A | 2013-10-13 |
 | Fallout: New Vegas | steam-22380 | Steam | 22/75 (29%) | N/A | 2012-11-03 |
 | King's Bounty: The Legend | steam-25900 | Steam | 0/64 (0%) | N/A | Unknown |
@@ -351,7 +351,7 @@ Dates: KST. Detail: games/{id}.md
 | Hotline Miami | steam-219150 | Steam | 2/35 (6%) | N/A | 2013-07-12 |
 | Far Cry® 3 | steam-220240 | Steam | 0/44 (0%) | N/A | Unknown |
 | DmC Devil May Cry | steam-220440 | Steam | 24/58 (41%) | N/A | 2015-03-22 |
-| Resident Evil 6 | steam-221040 | Steam | 25/70 (36%) | N/A | 2026-12-08 |
+| Resident Evil 6 | steam-221040 | Steam | 27/70 (39%) | N/A | 2026-12-18 |
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |

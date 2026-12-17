@@ -1,9 +1,12 @@
 # Recent Trophies
 
-Updated: 2026-12-17 21:38:18 KST
+Updated: 2026-12-18 06:59:14 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-18 06:19:11 KST | Resident Evil 5 | Army of One | Achievement |
+| 2026-12-18 00:55:14 KST | Resident Evil 6 | Duty Calls | Achievement |
+| 2026-12-17 23:11:09 KST | Resident Evil 6 | There's Always Hope | Achievement |
 | 2026-12-16 21:04:00 KST | Resident Evil Revelations | That'll Leave a Mark | Achievement |
 | 2026-12-16 19:03:08 KST | Resident Evil Revelations | Dynamic Duo | Achievement |
 | 2026-12-16 17:07:36 KST | Resident Evil Revelations | First Circle Overseer | Achievement |
@@ -51,6 +54,3 @@ Updated: 2026-12-17 21:38:18 KST
 | 2026-12-02 12:54:06 KST | Resident Evil 6 | Mad Skillz | Achievement |
 | 2026-12-02 12:16:51 KST | Resident Evil 6 | Tragedy in Europe | Achievement |
 | 2026-12-02 02:28:18 KST | Resident Evil 6 | Give a Little Push | Achievement |
-| 2026-12-02 02:21:48 KST | Resident Evil 6 | Lifesaver | Achievement |
-| 2026-11-29 01:34:31 KST | Resident Evil 6 | Rescue the Hostages | Achievement |
-| 2026-11-26 23:03:36 KST | Resident Evil 6 | Finish What You Start | Achievement |

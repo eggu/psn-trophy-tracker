@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-17T12:38:18.286Z",
-    "lastSuccessfulSync": "2026-12-17T12:38:18.286Z",
+    "generatedAt": "2026-12-17T21:59:14.773Z",
+    "lastSuccessfulSync": "2026-12-17T21:59:14.773Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-17T12:31:01.830Z"
+    "lastSuccessfulSync": "2026-12-17T21:51:13.966Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3846,
+      "earned": 3849,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-17T12:38:18.285Z"
+    "lastSuccessfulSync": "2026-12-17T21:59:14.773Z"
   },
   "games": [
     {
@@ -233988,13 +233988,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/21690/header.jpg",
       "progress": {
-        "earned": 56,
+        "earned": 57,
         "total": 70,
-        "percentage": 80
+        "percentage": 81
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-10T17:18:52.000Z",
-      "lastPlayedAt": "2026-12-17T12:01:06.000Z",
+      "lastTrophyAt": "2026-12-17T21:19:11.000Z",
+      "lastPlayedAt": "2026-12-17T21:43:37.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -234876,9 +234876,9 @@
           "description": "Win 30 matches in Slayers.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/ffad920e4864e3bc222df444ab143d4a4de1cd42.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-17T21:19:11.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/d149dd5c123e83a32adb9bdc56dfe666c9fcdcb5.jpg",
           "groupId": "default"
         },
         {
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 25,
+        "earned": 27,
         "total": 70,
-        "percentage": 36
+        "percentage": 39
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-08T07:16:57.000Z",
-      "lastPlayedAt": "2026-12-17T12:22:16.000Z",
+      "lastTrophyAt": "2026-12-17T15:55:14.000Z",
+      "lastPlayedAt": "2026-12-17T15:56:59.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370343,9 +370343,9 @@
           "description": "Complete Chapter 4 in Chris' campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/a4281fa6c20b31ba149ed2cc5fbcd3fe3009a169.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-17T14:11:09.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/1eb2801555c0dce53ae04682554962322a26f86a.jpg",
           "groupId": "default"
         },
         {
@@ -370360,9 +370360,9 @@
           "description": "Complete Chapter 5 in Chris' campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/d6ed6e657f860605c1a2b68004e2d9f0cbc95ee2.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-17T15:55:14.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/57d9dc3674e67802d5b4c0b41d15a07363f73093.jpg",
           "groupId": "default"
         },
         {
