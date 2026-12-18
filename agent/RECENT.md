@@ -1,9 +1,11 @@
 # Recent Trophies
 
-Updated: 2026-12-18 13:21:12 KST
+Updated: 2026-12-18 21:14:43 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-18 19:38:25 KST | Resident Evil 6 | A Revolting Development | Achievement |
+| 2026-12-18 15:33:04 KST | Resident Evil 5 | Bringing the Pain | Achievement |
 | 2026-12-18 06:19:11 KST | Resident Evil 5 | Army of One | Achievement |
 | 2026-12-18 00:55:14 KST | Resident Evil 6 | Duty Calls | Achievement |
 | 2026-12-17 23:11:09 KST | Resident Evil 6 | There's Always Hope | Achievement |
@@ -52,5 +54,3 @@ Updated: 2026-12-18 13:21:12 KST
 | 2026-12-03 17:55:00 KST | Resident Evil Revelations | Dodge Master | Achievement |
 | 2026-12-03 12:34:55 KST | Resident Evil Revelations | B.O.W. Hunter | Achievement |
 | 2026-12-02 12:54:06 KST | Resident Evil 6 | Mad Skillz | Achievement |
-| 2026-12-02 12:16:51 KST | Resident Evil 6 | Tragedy in Europe | Achievement |
-| 2026-12-02 02:28:18 KST | Resident Evil 6 | Give a Little Push | Achievement |

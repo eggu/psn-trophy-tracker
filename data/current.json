@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-18T04:21:12.562Z",
-    "lastSuccessfulSync": "2026-12-18T04:21:12.562Z",
+    "generatedAt": "2026-12-18T12:14:43.501Z",
+    "lastSuccessfulSync": "2026-12-18T12:14:43.501Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-18T04:13:27.878Z"
+    "lastSuccessfulSync": "2026-12-18T12:06:01.481Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3849,
+      "earned": 3851,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-18T04:21:12.561Z"
+    "lastSuccessfulSync": "2026-12-18T12:14:43.500Z"
   },
   "games": [
     {
@@ -233988,13 +233988,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/21690/header.jpg",
       "progress": {
-        "earned": 57,
+        "earned": 58,
         "total": 70,
-        "percentage": 81
+        "percentage": 83
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-17T21:19:11.000Z",
-      "lastPlayedAt": "2026-12-18T01:54:03.000Z",
+      "lastTrophyAt": "2026-12-18T06:33:04.000Z",
+      "lastPlayedAt": "2026-12-18T11:16:52.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -235029,9 +235029,9 @@
           "description": "Defeat 100 players using physical attacks in Versus.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/86e424bed2286704169bca62d4c6aff9f952b590.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-18T06:33:04.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/21690/359d471e354421b60b1da8a0006a0159df7a4c0d.jpg",
           "groupId": "default"
         },
         {
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 27,
+        "earned": 28,
         "total": 70,
-        "percentage": 39
+        "percentage": 40
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-17T15:55:14.000Z",
-      "lastPlayedAt": "2026-12-18T02:36:35.000Z",
+      "lastTrophyAt": "2026-12-18T10:38:25.000Z",
+      "lastPlayedAt": "2026-12-18T10:57:11.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370394,9 +370394,9 @@
           "description": "Complete Chapter 2 in Jake's campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/d6c7aec1f335fc04e9d1fa3f549eeede1f25c5f5.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-18T10:38:25.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/55c61980ab1e5928663a4f003e9becb3ecd6c9f8.jpg",
           "groupId": "default"
         },
         {
