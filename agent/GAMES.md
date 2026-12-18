@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-18 21:14:43 KST
+Updated: 2026-12-19 06:48:37 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -192,7 +192,7 @@ Dates: KST. Detail: games/{id}.md
 | Plants vs. Zombies: Game of the Year | steam-3590 | Steam | 11/21 (52%) | N/A | 2011-05-27 |
 | Shank | steam-6120 | Steam | 3/12 (25%) | N/A | 2015-11-15 |
 | BioShock 2 | steam-8850 | Steam | 0/68 (0%) | N/A | Unknown |
-| BioShock Infinite: Legacy Edition | steam-8870 | Steam | 37/83 (45%) | N/A | 2014-04-20 |
+| BioShock Infinite | steam-8870 | Steam | 37/83 (45%) | N/A | 2014-04-20 |
 | Sid Meier's Civilization V | steam-8930 | Steam | 85/286 (30%) | N/A | 2017-01-29 |
 | Borderlands GOTY | steam-8980 | Steam | 55/80 (69%) | N/A | 2011-08-03 |
 | RAGE | steam-9200 | Steam | 16/60 (27%) | N/A | 2014-12-28 |
@@ -621,8 +621,8 @@ Dates: KST. Detail: games/{id}.md
 | Hard Reset Redux | steam-407810 | Steam | 0/115 (0%) | N/A | Unknown |
 | Message Quest | steam-408280 | Steam | 4/18 (22%) | N/A | 2016-04-12 |
 | X-Morph: Defense | steam-408410 | Steam | 0/40 (0%) | N/A | Unknown |
-| BioShock: Legacy Edition | steam-409710 | Steam | 2/68 (3%) | N/A | 2019-06-07 |
-| BioShock 2: Legacy Edition | steam-409720 | Steam | 0/56 (0%) | N/A | Unknown |
+| BioShock Remastered | steam-409710 | Steam | 2/68 (3%) | N/A | 2019-06-07 |
+| BioShock 2 Remastered | steam-409720 | Steam | 0/56 (0%) | N/A | Unknown |
 | EARTH DEFENSE FORCE 4.1  The Shadow of New Despair | steam-410320 | Steam | 0/51 (0%) | N/A | Unknown |
 | System Shock: Enhanced Edition | steam-410710 | Steam | 0/6 (0%) | N/A | Unknown |
 | Forts | steam-410900 | Steam | 0/68 (0%) | N/A | Unknown |

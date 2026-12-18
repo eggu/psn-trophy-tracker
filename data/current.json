@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-18T12:14:43.501Z",
-    "lastSuccessfulSync": "2026-12-18T12:14:43.501Z",
+    "generatedAt": "2026-12-18T21:48:37.300Z",
+    "lastSuccessfulSync": "2026-12-18T21:48:37.300Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,7 +22,7 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-18T12:06:01.481Z"
+    "lastSuccessfulSync": "2026-12-18T21:40:17.117Z"
   },
   "steam": {
     "steamId": "76561197989470864",
@@ -36,7 +36,7 @@
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-18T12:14:43.500Z"
+    "lastSuccessfulSync": "2026-12-18T21:48:37.300Z"
   },
   "games": [
     {
@@ -212956,7 +212956,7 @@
     },
     {
       "id": "steam-8870",
-      "name": "BioShock Infinite: Legacy Edition",
+      "name": "BioShock Infinite",
       "platform": [
         "Steam"
       ],
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-18T06:33:04.000Z",
-      "lastPlayedAt": "2026-12-18T11:16:52.000Z",
+      "lastPlayedAt": "2026-12-18T21:29:44.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -703943,7 +703943,7 @@
     },
     {
       "id": "steam-409710",
-      "name": "BioShock: Legacy Edition",
+      "name": "BioShock Remastered",
       "platform": [
         "Steam"
       ],
@@ -705407,7 +705407,7 @@
     },
     {
       "id": "steam-409720",
-      "name": "BioShock 2: Legacy Edition",
+      "name": "BioShock 2 Remastered",
       "platform": [
         "Steam"
       ],
