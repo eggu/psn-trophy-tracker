@@ -2,7 +2,7 @@
 
 ID: steam-2280
 Platform: Steam
-Updated: 2026-12-20 01:45:45 KST
+Updated: 2026-12-20 06:04:15 KST
 
 Progress: 0/33 (0%)
 Platinum: N/A
