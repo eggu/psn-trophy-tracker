@@ -2,7 +2,7 @@
 
 ID: steam-9930
 Platform: Steam
-Updated: 2026-12-20 13:02:37 KST
+Updated: 2026-12-20 20:52:12 KST
 
 Progress: 14/57 (25%)
 Platinum: N/A
