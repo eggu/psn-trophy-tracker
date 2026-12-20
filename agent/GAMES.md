@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-20 20:52:12 KST
+Updated: 2026-12-21 02:04:58 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
