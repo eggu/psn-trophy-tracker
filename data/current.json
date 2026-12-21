@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-20T21:19:39.932Z",
-    "lastSuccessfulSync": "2026-12-20T21:19:39.932Z",
+    "generatedAt": "2026-12-21T04:26:29.923Z",
+    "lastSuccessfulSync": "2026-12-21T04:26:29.923Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,7 +22,7 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-20T21:10:41.135Z"
+    "lastSuccessfulSync": "2026-12-21T04:18:09.238Z"
   },
   "steam": {
     "steamId": "76561197989470864",
@@ -36,7 +36,7 @@
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-20T21:19:39.931Z"
+    "lastSuccessfulSync": "2026-12-21T04:26:29.923Z"
   },
   "games": [
     {
