@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-21T04:26:29.923Z",
-    "lastSuccessfulSync": "2026-12-21T04:26:29.923Z",
+    "generatedAt": "2026-12-21T14:32:13.680Z",
+    "lastSuccessfulSync": "2026-12-21T14:32:13.680Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-21T04:18:09.238Z"
+    "lastSuccessfulSync": "2026-12-21T14:27:12.882Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3852,
+      "earned": 3853,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-21T04:26:29.923Z"
+    "lastSuccessfulSync": "2026-12-21T14:32:13.680Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-18T06:33:04.000Z",
-      "lastPlayedAt": "2026-12-20T14:34:46.000Z",
+      "lastPlayedAt": "2026-12-21T08:06:21.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 29,
+        "earned": 30,
         "total": 70,
-        "percentage": 41
+        "percentage": 43
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-19T16:40:12.000Z",
-      "lastPlayedAt": "2026-12-20T11:39:44.000Z",
+      "lastTrophyAt": "2026-12-21T09:35:41.000Z",
+      "lastPlayedAt": "2026-12-21T14:05:53.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370428,9 +370428,9 @@
           "description": "Complete Chapter 4 in Jake's campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/764f1ea9c43f9c1cbecfc7810fcc18d2e6ffa598.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-21T09:35:41.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/4d3ef8c397a589753b1d668df57c4df36665071f.jpg",
           "groupId": "default"
         },
         {

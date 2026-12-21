@@ -1,9 +1,10 @@
 # Recent Trophies
 
-Updated: 2026-12-21 13:26:29 KST
+Updated: 2026-12-21 23:32:13 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-21 18:35:41 KST | Resident Evil 6 | Still on the Run | Achievement |
 | 2026-12-20 01:40:12 KST | Resident Evil 6 | Let's Blow This Joint | Achievement |
 | 2026-12-18 19:38:25 KST | Resident Evil 6 | A Revolting Development | Achievement |
 | 2026-12-18 15:33:04 KST | Resident Evil 5 | Bringing the Pain | Achievement |
@@ -53,4 +54,3 @@ Updated: 2026-12-21 13:26:29 KST
 | 2026-12-03 22:00:28 KST | Resident Evil Revelations | Die Another Day | Achievement |
 | 2026-12-03 18:10:59 KST | Resident Evil Revelations | We'll Find You, Jill | Achievement |
 | 2026-12-03 17:55:00 KST | Resident Evil Revelations | Dodge Master | Achievement |
-| 2026-12-03 12:34:55 KST | Resident Evil Revelations | B.O.W. Hunter | Achievement |
