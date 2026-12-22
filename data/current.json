@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-22T13:41:01.887Z",
-    "lastSuccessfulSync": "2026-12-22T13:41:01.887Z",
+    "generatedAt": "2026-12-22T22:57:27.682Z",
+    "lastSuccessfulSync": "2026-12-22T22:57:27.682Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-22T13:36:38.843Z"
+    "lastSuccessfulSync": "2026-12-22T22:48:13.566Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3855,
+      "earned": 3857,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-22T13:41:01.886Z"
+    "lastSuccessfulSync": "2026-12-22T22:57:27.682Z"
   },
   "games": [
     {
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 31,
+        "earned": 32,
         "total": 70,
-        "percentage": 44
+        "percentage": 46
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-22T07:30:07.000Z",
-      "lastPlayedAt": "2026-12-22T13:10:16.000Z",
+      "lastTrophyAt": "2026-12-22T14:22:06.000Z",
+      "lastPlayedAt": "2026-12-22T22:36:27.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370462,9 +370462,9 @@
           "description": "Complete Chapter 1 in Ada's campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/3bfb49fd417f4ff6ae3f7bb142ab0fc28a897d45.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-22T14:22:06.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/89566bc80b9c9d08624b25b7f0d9d7af706e6ba2.jpg",
           "groupId": "default"
         },
         {
@@ -568939,13 +568939,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/287290/header.jpg",
       "progress": {
-        "earned": 2,
+        "earned": 3,
         "total": 43,
-        "percentage": 5
+        "percentage": 7
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-07T19:32:07.000Z",
-      "lastPlayedAt": "2026-12-11T13:43:11.000Z",
+      "lastTrophyAt": "2026-12-22T15:42:19.000Z",
+      "lastPlayedAt": "2026-12-22T19:39:41.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -569380,9 +569380,9 @@
           "description": "Have Moira stun an enemy and Claire follow up with a physical attack in the main campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/a81ef78efab8a3f08d8d125b9a143dbd766a855b.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-22T15:42:19.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/5b9aebbdae5ac0072e8f301dc43191f91afafc58.jpg",
           "groupId": "default"
         },
         {

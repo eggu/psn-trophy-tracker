@@ -1,9 +1,11 @@
 # Recent Trophies
 
-Updated: 2026-12-22 22:41:01 KST
+Updated: 2026-12-23 07:57:27 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-23 00:42:19 KST | Resident Evil Revelations 2 | 이런 게 바로 팀워크\! | Achievement |
+| 2026-12-22 23:22:06 KST | Resident Evil 6 | I Spy | Achievement |
 | 2026-12-22 19:01:39 KST | Resident Evil Revelations | Raising the Bar | Achievement |
 | 2026-12-22 16:30:07 KST | Resident Evil 6 | See You Around | Achievement |
 | 2026-12-21 18:35:41 KST | Resident Evil 6 | Still on the Run | Achievement |
@@ -52,5 +54,3 @@ Updated: 2026-12-22 22:41:01 KST
 | 2026-12-04 02:25:38 KST | Resident Evil Revelations | Three is the Magic Number | Achievement |
 | 2026-12-04 02:25:34 KST | Resident Evil Revelations | The Unbroken Thread | Achievement |
 | 2026-12-04 00:59:50 KST | Resident Evil Revelations | Get Us Out of Here\! | Achievement |
-| 2026-12-03 23:00:47 KST | Resident Evil Revelations | Traces of Tragedy | Achievement |
-| 2026-12-03 22:00:28 KST | Resident Evil Revelations | Die Another Day | Achievement |

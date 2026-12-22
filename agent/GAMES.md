@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-22 22:41:01 KST
+Updated: 2026-12-23 07:57:27 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -351,7 +351,7 @@ Dates: KST. Detail: games/{id}.md
 | Hotline Miami | steam-219150 | Steam | 2/35 (6%) | N/A | 2013-07-12 |
 | Far Cry® 3 | steam-220240 | Steam | 0/44 (0%) | N/A | Unknown |
 | DmC Devil May Cry | steam-220440 | Steam | 24/58 (41%) | N/A | 2015-03-22 |
-| Resident Evil 6 | steam-221040 | Steam | 31/70 (44%) | N/A | 2026-12-22 |
+| Resident Evil 6 | steam-221040 | Steam | 32/70 (46%) | N/A | 2026-12-22 |
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
@@ -485,7 +485,7 @@ Dates: KST. Detail: games/{id}.md
 | Crimzon Clover  WORLD IGNITION | steam-285440 | Steam | 0/35 (0%) | N/A | Unknown |
 | Tabletop Simulator | steam-286160 | Steam | 1/26 (4%) | N/A | 2019-07-01 |
 | Metro 2033 Redux | steam-286690 | Steam | 0/49 (0%) | N/A | Unknown |
-| Resident Evil Revelations 2 | steam-287290 | Steam | 2/43 (5%) | N/A | 2026-12-08 |
+| Resident Evil Revelations 2 | steam-287290 | Steam | 3/43 (7%) | N/A | 2026-12-23 |
 | Metro: Last Light Redux | steam-287390 | Steam | 0/49 (0%) | N/A | Unknown |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | steam-287700 | Steam | 0/42 (0%) | N/A | Unknown |
 | Mini Metro | steam-287980 | Steam | 4/73 (5%) | N/A | 2021-08-22 |
