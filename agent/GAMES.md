@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-22 09:16:12 KST
+Updated: 2026-12-22 22:41:01 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -351,11 +351,11 @@ Dates: KST. Detail: games/{id}.md
 | Hotline Miami | steam-219150 | Steam | 2/35 (6%) | N/A | 2013-07-12 |
 | Far Cry® 3 | steam-220240 | Steam | 0/44 (0%) | N/A | Unknown |
 | DmC Devil May Cry | steam-220440 | Steam | 24/58 (41%) | N/A | 2015-03-22 |
-| Resident Evil 6 | steam-221040 | Steam | 30/70 (43%) | N/A | 2026-12-21 |
+| Resident Evil 6 | steam-221040 | Steam | 31/70 (44%) | N/A | 2026-12-22 |
 | Rocksmith® 2014 Edition - Remastered | steam-221680 | Steam | 18/47 (38%) | N/A | 2015-04-26 |
 | The Book of Unwritten Tales: The Critter Chronicles | steam-221830 | Steam | 0/34 (0%) | N/A | Unknown |
 | The Stanley Parable | steam-221910 | Steam | 10/10 (100%) | N/A | 2015-03-01 |
-| Resident Evil Revelations | steam-222480 | Steam | 37/50 (74%) | N/A | 2026-12-16 |
+| Resident Evil Revelations | steam-222480 | Steam | 38/50 (76%) | N/A | 2026-12-22 |
 | Insurgency | steam-222880 | Steam | 0/100 (0%) | N/A | Unknown |
 | POSTAL 2 | steam-223470 | Steam | 0/89 (0%) | N/A | Unknown |
 | Miasmata | steam-223510 | Steam | 0/27 (0%) | N/A | Unknown |
