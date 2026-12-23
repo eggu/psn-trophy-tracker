@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-23T13:22:30.390Z",
-    "lastSuccessfulSync": "2026-12-23T13:22:30.390Z",
+    "generatedAt": "2026-12-23T22:48:12.610Z",
+    "lastSuccessfulSync": "2026-12-23T22:48:12.610Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-23T13:13:36.461Z"
+    "lastSuccessfulSync": "2026-12-23T22:38:51.848Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3860,
+      "earned": 3861,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-23T13:22:30.389Z"
+    "lastSuccessfulSync": "2026-12-23T22:48:12.610Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-18T06:33:04.000Z",
-      "lastPlayedAt": "2026-12-23T13:05:19.000Z",
+      "lastPlayedAt": "2026-12-23T16:02:36.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 33,
+        "earned": 34,
         "total": 70,
-        "percentage": 47
+        "percentage": 49
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-23T07:37:07.000Z",
-      "lastPlayedAt": "2026-12-23T13:05:13.000Z",
+      "lastTrophyAt": "2026-12-23T16:47:26.000Z",
+      "lastPlayedAt": "2026-12-23T20:22:35.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370496,9 +370496,9 @@
           "description": "Complete Chapter 3 in Ada's campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/f9edc5f3ece37b0645d8e0f55002070d64d0c4ec.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-23T16:47:26.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/af1e78277aeb7742708ebac2dea08ee38c2d8f11.jpg",
           "groupId": "default"
         },
         {
@@ -568945,7 +568945,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-23T06:15:59.000Z",
-      "lastPlayedAt": "2026-12-23T12:24:27.000Z",
+      "lastPlayedAt": "2026-12-23T15:26:21.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
