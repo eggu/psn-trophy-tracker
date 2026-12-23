@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-23T05:09:23.319Z",
-    "lastSuccessfulSync": "2026-12-23T05:09:23.319Z",
+    "generatedAt": "2026-12-23T13:22:30.390Z",
+    "lastSuccessfulSync": "2026-12-23T13:22:30.390Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-23T05:00:15.604Z"
+    "lastSuccessfulSync": "2026-12-23T13:13:36.461Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3858,
+      "earned": 3860,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-23T05:09:23.319Z"
+    "lastSuccessfulSync": "2026-12-23T13:22:30.389Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-18T06:33:04.000Z",
-      "lastPlayedAt": "2026-12-23T04:10:05.000Z",
+      "lastPlayedAt": "2026-12-23T13:05:19.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 32,
+        "earned": 33,
         "total": 70,
-        "percentage": 46
+        "percentage": 47
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-22T14:22:06.000Z",
-      "lastPlayedAt": "2026-12-23T04:55:11.000Z",
+      "lastTrophyAt": "2026-12-23T07:37:07.000Z",
+      "lastPlayedAt": "2026-12-23T13:05:13.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370479,9 +370479,9 @@
           "description": "Complete Chapter 2 in Ada's campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/61d8810ef02f1e0946cf73c6a6ecad2a2fc72e31.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-23T07:37:07.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/cf63e96647a54e9e6d803f06b956a9141cca5496.jpg",
           "groupId": "default"
         },
         {
@@ -568939,13 +568939,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/287290/header.jpg",
       "progress": {
-        "earned": 4,
+        "earned": 5,
         "total": 43,
-        "percentage": 9
+        "percentage": 12
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-23T02:46:39.000Z",
-      "lastPlayedAt": "2026-12-23T02:50:34.000Z",
+      "lastTrophyAt": "2026-12-23T06:15:59.000Z",
+      "lastPlayedAt": "2026-12-23T12:24:27.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -569107,9 +569107,9 @@
           "description": "Defeat 100 Afflicted in the main campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/d86b9af83d9b8a47f2a677cca1a34c7b70af0d7e.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-23T06:15:59.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/4dbd9ff795fb49b29f34c8bd941d7417b5c3c18b.jpg",
           "groupId": "default"
         },
         {

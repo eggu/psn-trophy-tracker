@@ -1,9 +1,11 @@
 # Recent Trophies
 
-Updated: 2026-12-23 14:09:23 KST
+Updated: 2026-12-23 22:22:30 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-23 16:37:07 KST | Resident Evil 6 | Counterintelligence | Achievement |
+| 2026-12-23 15:15:59 KST | Resident Evil Revelations 2 | 어플릭티드 치료제 | Achievement |
 | 2026-12-23 11:46:39 KST | Resident Evil Revelations 2 | 배리와 세 여자 | Achievement |
 | 2026-12-23 00:42:19 KST | Resident Evil Revelations 2 | 이런 게 바로 팀워크\! | Achievement |
 | 2026-12-22 23:22:06 KST | Resident Evil 6 | I Spy | Achievement |
@@ -52,5 +54,3 @@ Updated: 2026-12-23 14:09:23 KST
 | 2026-12-04 03:19:14 KST | Resident Evil Revelations | On Your Way | Achievement |
 | 2026-12-04 02:52:50 KST | Resident Evil Revelations | Bonus Enthusiast | Achievement |
 | 2026-12-04 02:25:54 KST | Resident Evil Revelations | Legendary Find | Achievement |
-| 2026-12-04 02:25:38 KST | Resident Evil Revelations | Three is the Magic Number | Achievement |
-| 2026-12-04 02:25:34 KST | Resident Evil Revelations | The Unbroken Thread | Achievement |
