@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-22T22:57:27.682Z",
-    "lastSuccessfulSync": "2026-12-22T22:57:27.682Z",
+    "generatedAt": "2026-12-23T05:09:23.319Z",
+    "lastSuccessfulSync": "2026-12-23T05:09:23.319Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-22T22:48:13.566Z"
+    "lastSuccessfulSync": "2026-12-23T05:00:15.604Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3857,
+      "earned": 3858,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-22T22:57:27.682Z"
+    "lastSuccessfulSync": "2026-12-23T05:09:23.319Z"
   },
   "games": [
     {
@@ -233994,7 +233994,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-18T06:33:04.000Z",
-      "lastPlayedAt": "2026-12-21T18:50:49.000Z",
+      "lastPlayedAt": "2026-12-23T04:10:05.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370158,7 +370158,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-22T14:22:06.000Z",
-      "lastPlayedAt": "2026-12-22T22:36:27.000Z",
+      "lastPlayedAt": "2026-12-23T04:55:11.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -568939,13 +568939,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/287290/header.jpg",
       "progress": {
-        "earned": 3,
+        "earned": 4,
         "total": 43,
-        "percentage": 7
+        "percentage": 9
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-22T15:42:19.000Z",
-      "lastPlayedAt": "2026-12-22T19:39:41.000Z",
+      "lastTrophyAt": "2026-12-23T02:46:39.000Z",
+      "lastPlayedAt": "2026-12-23T02:50:34.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -568981,9 +568981,9 @@
           "description": "Clear Episode One.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/61b5e044b8b80e2611ecd0c3b2e32103277b96d7.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-23T02:46:39.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/f69a3c288aeb0355f0e172dca579675276ef1318.jpg",
           "groupId": "default"
         },
         {
@@ -788297,10 +788297,10 @@
           "localized": {
             "en-US": {
               "name": "Happy Campers",
-              "description": "Take control of a Dark Zenith Encampment."
+              "description": "Swap the planets of two of your Apkallu structures."
             }
           },
-          "description": "Take control of a Dark Zenith Encampment.",
+          "description": "Swap the planets of two of your Apkallu structures.",
           "grade": "achievement",
           "hidden": false,
           "earned": false,
