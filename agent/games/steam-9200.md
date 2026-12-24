@@ -2,7 +2,7 @@
 
 ID: steam-9200
 Platform: Steam
-Updated: 2026-12-24 07:48:12 KST
+Updated: 2026-12-24 14:11:58 KST
 
 Progress: 16/60 (27%)
 Platinum: N/A
