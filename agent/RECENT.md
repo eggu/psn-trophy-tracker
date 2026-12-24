@@ -1,9 +1,10 @@
 # Recent Trophies
 
-Updated: 2026-12-24 14:11:58 KST
+Updated: 2026-12-24 22:30:23 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-24 20:19:13 KST | Resident Evil 6 | Ada's Demise | Achievement |
 | 2026-12-24 01:47:26 KST | Resident Evil 6 | This Takes Me Back | Achievement |
 | 2026-12-23 16:37:07 KST | Resident Evil 6 | Counterintelligence | Achievement |
 | 2026-12-23 15:15:59 KST | Resident Evil Revelations 2 | 어플릭티드 치료제 | Achievement |
@@ -53,4 +54,3 @@ Updated: 2026-12-24 14:11:58 KST
 | 2026-12-08 04:32:07 KST | Resident Evil Revelations 2 | 뭐 좋은 아이템 나왔나? | Achievement |
 | 2026-12-08 04:30:16 KST | Resident Evil Revelations 2 | 악을 레이드하는 자 | Achievement |
 | 2026-12-04 03:19:14 KST | Resident Evil Revelations | On Your Way | Achievement |
-| 2026-12-04 02:52:50 KST | Resident Evil Revelations | Bonus Enthusiast | Achievement |
