@@ -1,9 +1,13 @@
 # Recent Trophies
 
-Updated: 2026-12-24 22:30:23 KST
+Updated: 2026-12-25 07:42:58 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-25 04:06:45 KST | Resident Evil 6 | Heirlooms | Achievement |
+| 2026-12-25 00:50:37 KST | Resident Evil 6 | What's Next? | Achievement |
+| 2026-12-25 00:50:37 KST | Resident Evil 6 | Green around the Ears | Achievement |
+| 2026-12-25 00:50:37 KST | Resident Evil 6 | Normal Is Good | Achievement |
 | 2026-12-24 20:19:13 KST | Resident Evil 6 | Ada's Demise | Achievement |
 | 2026-12-24 01:47:26 KST | Resident Evil 6 | This Takes Me Back | Achievement |
 | 2026-12-23 16:37:07 KST | Resident Evil 6 | Counterintelligence | Achievement |
@@ -50,7 +54,3 @@ Updated: 2026-12-24 22:30:23 KST
 | 2026-12-09 01:22:18 KST | Resident Evil 5 | There's no "I" in Team | Achievement |
 | 2026-12-08 21:25:08 KST | Resident Evil 5 | It's All About the Points | Achievement |
 | 2026-12-08 16:16:57 KST | Resident Evil 6 | After Her\! | Achievement |
-| 2026-12-08 13:55:40 KST | Resident Evil 6 | J'avo Genocide | Achievement |
-| 2026-12-08 04:32:07 KST | Resident Evil Revelations 2 | 뭐 좋은 아이템 나왔나? | Achievement |
-| 2026-12-08 04:30:16 KST | Resident Evil Revelations 2 | 악을 레이드하는 자 | Achievement |
-| 2026-12-04 03:19:14 KST | Resident Evil Revelations | On Your Way | Achievement |
