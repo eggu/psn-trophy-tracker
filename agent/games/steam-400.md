@@ -2,7 +2,7 @@
 
 ID: steam-400
 Platform: Steam
-Updated: 2026-12-25 14:01:55 KST
+Updated: 2026-12-25 22:19:26 KST
 
 Progress: 9/15 (60%)
 Platinum: N/A
