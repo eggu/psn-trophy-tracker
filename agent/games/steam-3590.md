@@ -2,7 +2,7 @@
 
 ID: steam-3590
 Platform: Steam
-Updated: 2026-12-26 07:39:57 KST
+Updated: 2026-12-26 13:59:19 KST
 
 Progress: 11/21 (52%)
 Platinum: N/A
