@@ -2,7 +2,7 @@
 
 ID: steam-3170
 Platform: Steam
-Updated: 2026-12-26 21:42:19 KST
+Updated: 2026-12-27 06:37:03 KST
 
 Progress: 0/74 (0%)
 Platinum: N/A
