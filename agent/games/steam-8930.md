@@ -2,7 +2,7 @@
 
 ID: steam-8930
 Platform: Steam
-Updated: 2026-12-27 21:56:08 KST
+Updated: 2026-12-28 07:05:26 KST
 
 Progress: 85/286 (30%)
 Platinum: N/A
