@@ -2,7 +2,7 @@
 
 ID: steam-550
 Platform: Steam
-Updated: 2026-12-27 13:43:34 KST
+Updated: 2026-12-27 21:56:08 KST
 
 Progress: 1/101 (1%)
 Platinum: N/A
