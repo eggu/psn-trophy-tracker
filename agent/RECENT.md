@@ -1,6 +1,6 @@
 # Recent Trophies
 
-Updated: 2026-12-29 00:51:42 KST
+Updated: 2026-12-29 10:41:27 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
