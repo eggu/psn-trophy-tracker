@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-29T14:44:49.684Z",
-    "lastSuccessfulSync": "2026-12-29T14:44:49.684Z",
+    "generatedAt": "2026-12-29T23:21:31.511Z",
+    "lastSuccessfulSync": "2026-12-29T23:21:31.511Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,7 +22,7 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-29T14:40:12.384Z"
+    "lastSuccessfulSync": "2026-12-29T23:11:39.111Z"
   },
   "steam": {
     "steamId": "76561197989470864",
@@ -36,7 +36,7 @@
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-29T14:44:49.683Z"
+    "lastSuccessfulSync": "2026-12-29T23:21:31.510Z"
   },
   "games": [
     {
@@ -370158,7 +370158,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-24T19:06:45.000Z",
-      "lastPlayedAt": "2026-12-29T14:32:29.000Z",
+      "lastPlayedAt": "2026-12-29T19:10:07.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
