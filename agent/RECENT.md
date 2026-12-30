@@ -1,9 +1,10 @@
 # Recent Trophies
 
-Updated: 2026-12-30 14:22:40 KST
+Updated: 2026-12-30 22:53:38 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-30 20:53:27 KST | Resident Evil Revelations 2 | 손전등 업무 | Achievement |
 | 2026-12-25 04:06:45 KST | Resident Evil 6 | Heirlooms | Achievement |
 | 2026-12-25 00:50:37 KST | Resident Evil 6 | What's Next? | Achievement |
 | 2026-12-25 00:50:37 KST | Resident Evil 6 | Green around the Ears | Achievement |
@@ -53,4 +54,3 @@ Updated: 2026-12-30 14:22:40 KST
 | 2026-12-09 01:56:03 KST | Resident Evil Revelations | A Packaged Deal | Achievement |
 | 2026-12-09 01:22:18 KST | Resident Evil 5 | There's no "I" in Team | Achievement |
 | 2026-12-08 21:25:08 KST | Resident Evil 5 | It's All About the Points | Achievement |
-| 2026-12-08 16:16:57 KST | Resident Evil 6 | After Her\! | Achievement |

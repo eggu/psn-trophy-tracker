@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-30T05:22:40.395Z",
-    "lastSuccessfulSync": "2026-12-30T05:22:40.395Z",
+    "generatedAt": "2026-12-30T13:53:38.193Z",
+    "lastSuccessfulSync": "2026-12-30T13:53:38.193Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-30T05:14:54.290Z"
+    "lastSuccessfulSync": "2026-12-30T13:46:30.033Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3866,
+      "earned": 3867,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-30T05:22:40.395Z"
+    "lastSuccessfulSync": "2026-12-30T13:53:38.192Z"
   },
   "games": [
     {
@@ -370158,7 +370158,7 @@
       },
       "platinumEarned": false,
       "lastTrophyAt": "2026-12-24T19:06:45.000Z",
-      "lastPlayedAt": "2026-12-30T03:43:29.000Z",
+      "lastPlayedAt": "2026-12-30T10:08:03.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -568939,13 +568939,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/287290/header.jpg",
       "progress": {
-        "earned": 5,
+        "earned": 6,
         "total": 43,
-        "percentage": 12
+        "percentage": 14
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-23T06:15:59.000Z",
-      "lastPlayedAt": "2026-12-24T07:55:51.000Z",
+      "lastTrophyAt": "2026-12-30T11:53:27.000Z",
+      "lastPlayedAt": "2026-12-30T13:43:00.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -569233,9 +569233,9 @@
           "description": "Use Moira's light to stun 50 enemies in the main campaign.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/64e9f41ee8b4f238df623637b4efb348acf56b64.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-30T11:53:27.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287290/9ecb88ce67b1fbb0d68017b70f54f6c4a718e480.jpg",
           "groupId": "default"
         },
         {

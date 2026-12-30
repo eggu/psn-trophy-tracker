@@ -1,6 +1,6 @@
 # Games
 
-Updated: 2026-12-30 14:22:40 KST
+Updated: 2026-12-30 22:53:38 KST
 Dates: KST. Detail: games/{id}.md
 
 | Game | ID | Platform | Progress | Platinum | Last Trophy |
@@ -485,7 +485,7 @@ Dates: KST. Detail: games/{id}.md
 | Crimzon Clover  WORLD IGNITION | steam-285440 | Steam | 0/35 (0%) | N/A | Unknown |
 | Tabletop Simulator | steam-286160 | Steam | 1/26 (4%) | N/A | 2019-07-01 |
 | Metro 2033 Redux | steam-286690 | Steam | 0/49 (0%) | N/A | Unknown |
-| Resident Evil Revelations 2 | steam-287290 | Steam | 5/43 (12%) | N/A | 2026-12-23 |
+| Resident Evil Revelations 2 | steam-287290 | Steam | 6/43 (14%) | N/A | 2026-12-30 |
 | Metro: Last Light Redux | steam-287390 | Steam | 0/49 (0%) | N/A | Unknown |
 | METAL GEAR SOLID V: THE PHANTOM PAIN | steam-287700 | Steam | 0/42 (0%) | N/A | Unknown |
 | Mini Metro | steam-287980 | Steam | 4/73 (5%) | N/A | 2021-08-22 |
