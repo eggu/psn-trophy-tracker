@@ -1,25 +1,26 @@
 # Trophy Changes
 
-Current sync: 2026-12-30 22:53:38 KST
-Previous sync: 2026-12-30 14:22:40 KST
+Current sync: 2026-12-31 08:29:55 KST
+Previous sync: 2026-12-30 22:53:38 KST
 
 ## Summary
 
-Total +1
+Total +2
 Platinum +0
 Gold +0
 Silver +0
 Bronze +0
-Achievements +1
+Achievements +2
 
 ## New Trophies
 
 | Time | Game | Trophy | Grade |
 | --- | --- | --- | --- |
-| 2026-12-30 20:53:27 KST | [Resident Evil Revelations 2](games/steam-287290.md) | 손전등 업무 | Achievement |
+| 2026-12-31 04:20:06 KST | [Resident Evil 6](games/steam-221040.md) | Covered in Brass | Achievement |
+| 2026-12-31 01:17:43 KST | [Resident Evil 6](games/steam-221040.md) | Stuntman | Achievement |
 
 ## Changed Games
 
 | Game | ID | Previous | Current |
 | --- | --- | --- | --- |
-| Resident Evil Revelations 2 | [steam-287290](games/steam-287290.md) | 5/43 | 6/43 |
+| Resident Evil 6 | [steam-221040](games/steam-221040.md) | 39/70 | 41/70 |

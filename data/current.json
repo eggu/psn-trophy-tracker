@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-30T13:53:38.193Z",
-    "lastSuccessfulSync": "2026-12-30T13:53:38.193Z",
+    "generatedAt": "2026-12-30T23:29:55.764Z",
+    "lastSuccessfulSync": "2026-12-30T23:29:55.764Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-30T13:46:30.033Z"
+    "lastSuccessfulSync": "2026-12-30T23:20:34.998Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3867,
+      "earned": 3869,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-30T13:53:38.192Z"
+    "lastSuccessfulSync": "2026-12-30T23:29:55.764Z"
   },
   "games": [
     {
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 39,
+        "earned": 41,
         "total": 70,
-        "percentage": 56
+        "percentage": 59
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-24T19:06:45.000Z",
-      "lastPlayedAt": "2026-12-30T10:08:03.000Z",
+      "lastTrophyAt": "2026-12-30T19:20:06.000Z",
+      "lastPlayedAt": "2026-12-30T19:40:43.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370836,9 +370836,9 @@
           "description": "Defeat 20 enemies with the Hydra using a quick shot.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/8653199feda64935cd02935d25df887cc940f7f1.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-30T16:17:43.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/6256ca1a3d7292ff8abd22032b66d7525e7ceaf7.jpg",
           "groupId": "default"
         },
         {
@@ -371006,9 +371006,9 @@
           "description": "Earn 150 different medals.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/08ac813c9e7b6e24921b4494a23962d8337dfd4a.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-30T19:20:06.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/74c0a2a92510b17463d2d9d4ed3866cb1ae1a29f.jpg",
           "groupId": "default"
         },
         {

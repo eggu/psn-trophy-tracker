@@ -1,9 +1,11 @@
 # Recent Trophies
 
-Updated: 2026-12-30 22:53:38 KST
+Updated: 2026-12-31 08:29:55 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-31 04:20:06 KST | Resident Evil 6 | Covered in Brass | Achievement |
+| 2026-12-31 01:17:43 KST | Resident Evil 6 | Stuntman | Achievement |
 | 2026-12-30 20:53:27 KST | Resident Evil Revelations 2 | 손전등 업무 | Achievement |
 | 2026-12-25 04:06:45 KST | Resident Evil 6 | Heirlooms | Achievement |
 | 2026-12-25 00:50:37 KST | Resident Evil 6 | What's Next? | Achievement |
@@ -52,5 +54,3 @@ Updated: 2026-12-30 22:53:38 KST
 | 2026-12-09 17:46:57 KST | Resident Evil Revelations | The Storm is Gone | Achievement |
 | 2026-12-09 01:57:22 KST | Resident Evil Revelations | The Queen Zenobia | Achievement |
 | 2026-12-09 01:56:03 KST | Resident Evil Revelations | A Packaged Deal | Achievement |
-| 2026-12-09 01:22:18 KST | Resident Evil 5 | There's no "I" in Team | Achievement |
-| 2026-12-08 21:25:08 KST | Resident Evil 5 | It's All About the Points | Achievement |

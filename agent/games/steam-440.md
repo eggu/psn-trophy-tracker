@@ -2,7 +2,7 @@
 
 ID: steam-440
 Platform: Steam
-Updated: 2026-12-30 22:53:38 KST
+Updated: 2026-12-31 08:29:55 KST
 
 Progress: 83/520 (16%)
 Platinum: N/A
