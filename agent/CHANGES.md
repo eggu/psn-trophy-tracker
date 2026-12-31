@@ -1,7 +1,7 @@
 # Trophy Changes
 
-Current sync: 2026-12-31 23:07:19 KST
-Previous sync: 2026-12-31 14:25:52 KST
+Current sync: 2027-01-01 08:20:04 KST
+Previous sync: 2026-12-31 23:07:19 KST
 
 ## Summary
 
@@ -16,10 +16,10 @@ Achievements +1
 
 | Time | Game | Trophy | Grade |
 | --- | --- | --- | --- |
-| 2026-12-31 22:04:35 KST | [Resident Evil 6](games/steam-221040.md) | Flying Ace | Achievement |
+| 2027-01-01 01:37:02 KST | [Resident Evil 6](games/steam-221040.md) | B.O.W.s Are Ugly | Achievement |
 
 ## Changed Games
 
 | Game | ID | Previous | Current |
 | --- | --- | --- | --- |
-| Resident Evil 6 | [steam-221040](games/steam-221040.md) | 41/70 | 42/70 |
+| Resident Evil 6 | [steam-221040](games/steam-221040.md) | 42/70 | 43/70 |

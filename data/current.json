@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-31T14:07:19.040Z",
-    "lastSuccessfulSync": "2026-12-31T14:07:19.040Z",
+    "generatedAt": "2026-12-31T23:20:04.429Z",
+    "lastSuccessfulSync": "2026-12-31T23:20:04.429Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-31T13:59:25.653Z"
+    "lastSuccessfulSync": "2026-12-31T23:14:16.987Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3870,
+      "earned": 3871,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-31T14:07:19.039Z"
+    "lastSuccessfulSync": "2026-12-31T23:20:04.428Z"
   },
   "games": [
     {
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 42,
+        "earned": 43,
         "total": 70,
-        "percentage": 60
+        "percentage": 61
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-31T13:04:35.000Z",
-      "lastPlayedAt": "2026-12-31T13:48:23.000Z",
+      "lastTrophyAt": "2026-12-31T16:37:02.000Z",
+      "lastPlayedAt": "2026-12-31T19:01:34.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370921,9 +370921,9 @@
           "description": "Defeat 100 enemies that have come out of a chrysalid.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/d3f6ef885cc3fd6d1dcf31dcad4edac1ae35b482.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-31T16:37:02.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/ec2e410df9d9099d3883b5433cd86e3cbeaf460f.jpg",
           "groupId": "default"
         },
         {
