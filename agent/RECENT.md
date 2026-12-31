@@ -1,9 +1,10 @@
 # Recent Trophies
 
-Updated: 2026-12-31 14:25:52 KST
+Updated: 2026-12-31 23:07:19 KST
 
 | Earned | Game | Trophy | Grade |
 | --- | --- | --- | --- |
+| 2026-12-31 22:04:35 KST | Resident Evil 6 | Flying Ace | Achievement |
 | 2026-12-31 04:20:06 KST | Resident Evil 6 | Covered in Brass | Achievement |
 | 2026-12-31 01:17:43 KST | Resident Evil 6 | Stuntman | Achievement |
 | 2026-12-30 20:53:27 KST | Resident Evil Revelations 2 | 손전등 업무 | Achievement |
@@ -53,4 +54,3 @@ Updated: 2026-12-31 14:25:52 KST
 | 2026-12-09 17:57:17 KST | Resident Evil Revelations | The Shores of Purgatory | Achievement |
 | 2026-12-09 17:46:57 KST | Resident Evil Revelations | The Storm is Gone | Achievement |
 | 2026-12-09 01:57:22 KST | Resident Evil Revelations | The Queen Zenobia | Achievement |
-| 2026-12-09 01:56:03 KST | Resident Evil Revelations | A Packaged Deal | Achievement |

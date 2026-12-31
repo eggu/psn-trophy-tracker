@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": 2,
-    "generatedAt": "2026-12-31T05:25:52.935Z",
-    "lastSuccessfulSync": "2026-12-31T05:25:52.935Z",
+    "generatedAt": "2026-12-31T14:07:19.040Z",
+    "lastSuccessfulSync": "2026-12-31T14:07:19.040Z",
     "source": "playstation-network+steam"
   },
   "profile": {
@@ -22,21 +22,21 @@
       "total": 173,
       "completed": 7
     },
-    "lastSuccessfulSync": "2026-12-31T05:17:49.228Z"
+    "lastSuccessfulSync": "2026-12-31T13:59:25.653Z"
   },
   "steam": {
     "steamId": "76561197989470864",
     "displayName": "Eggu",
     "profileUrl": "https://steamcommunity.com/profiles/76561197989470864/",
     "achievements": {
-      "earned": 3869,
+      "earned": 3870,
       "total": 39175
     },
     "games": {
       "total": 666,
       "completed": 19
     },
-    "lastSuccessfulSync": "2026-12-31T05:25:52.934Z"
+    "lastSuccessfulSync": "2026-12-31T14:07:19.039Z"
   },
   "games": [
     {
@@ -370152,13 +370152,13 @@
       ],
       "imageUrl": "https://cdn.akamai.steamstatic.com/steam/apps/221040/header.jpg",
       "progress": {
-        "earned": 41,
+        "earned": 42,
         "total": 70,
-        "percentage": 59
+        "percentage": 60
       },
       "platinumEarned": false,
-      "lastTrophyAt": "2026-12-30T19:20:06.000Z",
-      "lastPlayedAt": "2026-12-31T04:51:44.000Z",
+      "lastTrophyAt": "2026-12-31T13:04:35.000Z",
+      "lastPlayedAt": "2026-12-31T13:48:23.000Z",
       "trophySummary": {
         "platinum": {
           "earned": 0,
@@ -370955,9 +370955,9 @@
           "description": "Pilot the VTOL without getting a scratch on it.",
           "grade": "achievement",
           "hidden": false,
-          "earned": false,
-          "earnedAt": null,
-          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/088ce5426e733e74021e11eb37d5ae863e9d83d5.jpg",
+          "earned": true,
+          "earnedAt": "2026-12-31T13:04:35.000Z",
+          "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/221040/4ba7fdf00620f46f77a074ae6345cf37c71746c0.jpg",
           "groupId": "default"
         },
         {
