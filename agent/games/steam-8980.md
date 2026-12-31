@@ -2,7 +2,7 @@
 
 ID: steam-8980
 Platform: Steam
-Updated: 2026-12-31 08:29:55 KST
+Updated: 2026-12-31 14:25:52 KST
 
 Progress: 55/80 (69%)
 Platinum: N/A

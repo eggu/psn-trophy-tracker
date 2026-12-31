@@ -2,7 +2,7 @@
 
 ID: steam-500
 Platform: Steam
-Updated: 2026-12-31 08:29:55 KST
+Updated: 2026-12-31 14:25:52 KST
 
 Progress: 12/73 (16%)
 Platinum: N/A
